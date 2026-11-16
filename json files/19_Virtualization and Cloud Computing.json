@@ -1,0 +1,864 @@
+{
+  "questions": [
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician installs a Type 2 hypervisor on a Windows 11 workstation, creates a virtual machine, and attempts to power it on. An error indicates that hardware acceleration is unavailable. What should the technician do FIRST to resolve this issue?",
+      "options": [
+        "A) Enable Intel VT-x or AMD-V in the BIOS/UEFI firmware",
+        "B) Convert the virtual disk from .vdi to .vhdx",
+        "C) Change the VM network adapter from NAT to Bridged",
+        "D) Allocate more than 50% of the host CPU cores to the VM"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Hardware-assisted virtualization features such as Intel VT-x or AMD-V must be explicitly enabled in the motherboard's BIOS/UEFI firmware before a Type 2 hypervisor can run virtual machines."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which type of hypervisor runs directly on the host computer's physical hardware without requiring an underlying host operating system?",
+      "options": [
+        "A) Type 1 (bare-metal)",
+        "B) Type 2 (hosted)",
+        "C) Client-side sandbox",
+        "D) Application emulator"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A Type 1 (native or bare-metal) hypervisor installs directly onto the physical hardware with no underlying host OS, offering higher performance for data centers and cloud servers."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A school computer lab needs every student to receive a clean, identical desktop image each time they log in, with all local changes wiped upon logout. Which VDI model best meets this requirement?",
+      "options": [
+        "A) Non-persistent VDI",
+        "B) Persistent VDI",
+        "C) Thick client virtualization",
+        "D) Cross-platform virtualization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Non-persistent VDI provides a fresh desktop from a master image at every login and discards user changes upon logout, making it ideal for school labs and high-security environments."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which of the following is the primary difference between a container and a traditional virtual machine (VM)?",
+      "options": [
+        "A) Containers share the host's OS kernel rather than including an entire guest OS",
+        "B) Containers require a Type 1 bare-metal hypervisor to execute",
+        "C) Containers emulate different CPU architectures for legacy software",
+        "D) Containers cannot save data using persistent volumes"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Containers package only the application user space (code, runtime, bins, and libraries) and share the host OS kernel, making them much lighter and faster to start than full VMs."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician needs to configure a virtual machine so that it receives its own IP address directly from the local network's DHCP server and can be accessed by other physical computers on the LAN. Which virtual networking mode should be selected?",
+      "options": [
+        "A) Bridged",
+        "B) NAT",
+        "C) Host-only",
+        "D) No networking"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Bridged networking connects the VM directly to the host's physical network adapter, allowing the VM to obtain its own IP address on the LAN and communicate directly with other network devices."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A security analyst receives a suspicious executable file and wants to run it to observe its behavior without risking infection to the host operating system. Which technology is best suited for this task?",
+      "options": [
+        "A) Sandbox",
+        "B) Bridged virtual switch",
+        "C) Zero client",
+        "D) Dynamic storage allocation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A sandbox provides a tightly controlled, disposable 'digital test tube' that isolates untrusted applications and discards any changes or malware when closed."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which of the following are examples of Type 2 (hosted) hypervisors? (Select TWO)",
+      "options": [
+        "A) Oracle VM VirtualBox",
+        "B) VMware Workstation",
+        "C) VMware ESXi",
+        "D) KVM",
+        "E) Microsoft Hyper-V on Windows Server"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Oracle VM VirtualBox and VMware Workstation run as applications inside an existing host operating system, classifying them as Type 2 hypervisors."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A software developer uses a utility on a Windows 11 PC to play classic Super Nintendo games compiled for different hardware without using a hypervisor. What technology is being used?",
+      "options": [
+        "A) Emulation",
+        "B) Bare-metal virtualization",
+        "C) Containerization",
+        "D) Persistent VDI"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Emulation uses software to reproduce different hardware and operating environments without a hypervisor, translating commands so software can run on hardware it was not designed for."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which virtual disk file extension is natively associated with Microsoft Hyper-V?",
+      "options": [
+        "A) .vhdx",
+        "B) .vmdk",
+        "C) .vdi",
+        "D) .iso"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Hyper-V uses the .vhdx format for virtual hard disks, whereas VMware uses .vmdk and VirtualBox uses .vdi."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician wants multiple virtual machines on a single workstation to communicate with each other and the host OS, while completely blocking them from accessing the internet or external LAN. Which network mode should be configured?",
+      "options": [
+        "A) Host-only",
+        "B) Bridged",
+        "C) NAT",
+        "D) External switch"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Host-only networking creates an isolated virtual private network on the host allowing VMs to communicate with each other and the host, without external network connectivity."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "What is the biggest operational risk when hosting multiple critical virtual machines on a single physical server?",
+      "options": [
+        "A) If the physical host fails, all virtual machines running on it immediately go offline",
+        "B) If one guest VM crashes, the physical host hardware will permanently fail",
+        "C) Guest VMs automatically share all files and malware with the host OS by default",
+        "D) A Type 1 hypervisor cannot be updated without reinstalling all guest OSs"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Because all guest VMs depend on the underlying physical hardware and host/hypervisor layer, a hardware or host OS failure brings down every VM on that server simultaneously."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician is configuring storage for a new virtual machine on a laptop with limited free hard drive space. Which virtual disk allocation method allows the disk file to start small and grow as data is added up to a specified limit?",
+      "options": [
+        "A) Dynamic configuration",
+        "B) Static configuration",
+        "C) Fixed-size partitioning",
+        "D) Persistent volume mapping"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Dynamic configuration saves space on the host drive by allowing the virtual disk file to grow only as needed, up to the maximum size configured."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which VDI endpoint device contains no local operating system of its own and is specifically designed to connect to a single VDI protocol?",
+      "options": [
+        "A) Zero client",
+        "B) Thick client",
+        "C) Thin client",
+        "D) Virtual workstation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A zero client has no local OS and relies entirely on specialized firmware/hardware built for a specific VDI protocol to connect to a remote server."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Before installing major updates inside a critical virtual machine, an administrator wants to preserve the VM's exact current state, data, and hardware configuration so it can be rolled back if the update fails. What feature should the administrator use?",
+      "options": [
+        "A) Snapshot / Checkpoint",
+        "B) Extensible switch",
+        "C) Emulation layer",
+        "D) Dynamic memory"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A Virtual Machine Snapshot (or Checkpoint in Hyper-V) captures a point-in-time copy of the VM's state, data, and hardware configuration for quick restoration."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which command-line utility in Windows allows a technician to verify whether CPU virtualization extensions and SLAT are supported and enabled for Hyper-V?",
+      "options": [
+        "A) systeminfo",
+        "B) ipconfig /all",
+        "C) msconfig",
+        "D) chkdsk"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Running systeminfo in Command Prompt or PowerShell displays a 'Hyper-V Requirements' section at the bottom indicating whether firmware virtualization and SLAT are enabled."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Why must anti-malware software be installed inside each individual guest virtual machine even when the host machine already runs enterprise antivirus?",
+      "options": [
+        "A) The host machine cannot scan inside the virtualized environments of running VMs for viruses",
+        "B) Guest VMs bypass the host's network interface card completely",
+        "C) Hypervisors automatically disable host antivirus while VMs are powered on",
+        "D) Malware inside a VM can only target the motherboard BIOS/UEFI"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Because VMs operate in isolated virtual environments, the host OS's anti-malware cannot scan inside guest OSs; each networked VM requires its own anti-malware, firewall, and updates."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which default VM networking mode allows a guest OS to access the internet using the host computer's IP address while keeping the guest on a separate private internal subnet?",
+      "options": [
+        "A) Network Address Translation (NAT)",
+        "B) Bridged networking",
+        "C) Host-only networking",
+        "D) Private virtual switch"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "NAT assigns the guest VM an IP address on an internal private network and translates outbound traffic so it appears to originate from the host's IP address."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "An organization uses both Oracle VirtualBox and VMware Workstation across different departments and requires technicians to share and run VM disk images across both platforms. What concept does this describe?",
+      "options": [
+        "A) Cross-platform virtualization",
+        "B) Bare-metal clustering",
+        "C) Non-persistent VDI",
+        "D) Hardware emulation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Cross-platform virtualization enables an organization using multiple virtualization programs to share images and run software across different hypervisors or OS platforms."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which of the following are recommended security best practices when hardening a virtual machine? (Select THREE)",
+      "options": [
+        "A) Disable unnecessary virtual hardware such as USB ports and optical drives",
+        "B) Apply the Principle of Least Privilege (POLP) to user accounts",
+        "C) Keep the hypervisor, host OS, and guest OS patched and updated",
+        "D) Allocate 100% of host CPU threads to the VM",
+        "E) Enable bridged networking on all VMs by default"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "multi_select": true,
+      "explanation": "Hardening VMs includes disabling unused virtual devices, enforcing POLP, and keeping the host, hypervisor, and guest OSs updated."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "What is the industry-standard tool used by developers and DevOps teams to build, package, and manage lightweight application containers?",
+      "options": [
+        "A) Docker",
+        "B) Snes9X",
+        "C) VirtualBox Extension Pack",
+        "D) GRUB"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Docker is the primary industry-standard platform for creating, deploying, and managing containers."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "When allocating CPU resources to a guest virtual machine on a workstation, what is the general rule of thumb to prevent the host and VM from competing for processing power?",
+      "options": [
+        "A) Do not allocate more than 50% of the host's CPU power to the VM",
+        "B) Always assign all available physical cores to the guest OS",
+        "C) Disable multi-threading in the host BIOS/UEFI",
+        "D) Limit every 64-bit guest OS to a single virtual thread"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Allocating no more than 50% of the host's CPU capacity ensures the host operating system retains sufficient resources to run smoothly without severe contention."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A user notices that when a single tab crashes in Google Chrome or Microsoft Edge, the rest of the browser windows remain open and responsive. Which virtualization/isolation concept makes this possible?",
+      "options": [
+        "A) Browser tab sandboxing",
+        "B) Type 1 hypervisor failover",
+        "C) Persistent VDI",
+        "D) Dynamic disk expansion"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Modern web browsers sandbox individual tabs so that a crash or malicious script in one tab is isolated from other tabs and the host file system."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which term is another name for a hypervisor?",
+      "options": [
+        "A) Virtual Machine Manager (VMM)",
+        "B) Virtual Desktop Infrastructure (VDI)",
+        "C) Virtual Private Cloud (VPC)",
+        "D) Extensible Virtual Switch"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A hypervisor is also formally known as a Virtual Machine Manager (VMM), the software layer that creates and manages virtual machines."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "What two essential components must be included in a complete virtual machine backup to ensure the VM can be fully restored?",
+      "options": [
+        "A) Configuration files and virtual disks",
+        "B) Host BIOS image and ISO installation media",
+        "C) Extensible switch logs and host pagefile",
+        "D) Guest anti-malware definitions and host registry"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A proper VM backup requires both the VM's configuration files (settings/hardware definitions) and its virtual disk files (stored OS and data)."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A remote employee uses a standard, full-featured laptop capable of running local office applications while also connecting to a corporate Virtual Desktop Infrastructure (VDI). How is this endpoint classified?",
+      "options": [
+        "A) Thick client",
+        "B) Thin client",
+        "C) Zero client",
+        "D) Bare-metal host"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A thick client is a standard, powerful PC with its own OS and local processing capabilities that is also used to access a VDI environment."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A startup company wants to deploy a custom web application without buying physical servers or managing the underlying operating systems, runtime environments, or hardware maintenance. Which cloud service model should they choose?",
+      "options": [
+        "A) Platform as a Service (PaaS)",
+        "B) Infrastructure as a Service (IaaS)",
+        "C) Software as a Service (SaaS)",
+        "D) On-premises private cloud"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "PaaS provides a cloud platform with hardware and software tools for developers to build, test, and deploy applications without managing the underlying OS or server infrastructure."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "Which NIST cloud characteristic describes a provider combining massive amounts of compute, storage, and network hardware behind the scenes to serve multiple customers dynamically?",
+      "options": [
+        "A) Resource pooling",
+        "B) On-demand self-service",
+        "C) Measured service",
+        "D) File synchronization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Resource pooling occurs when a cloud provider serves multiple consumers using a multi-tenant model where physical and virtual resources are pooled and dynamically assigned."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "An e-commerce company experiences massive traffic spikes during holiday sales and configures its cloud environment to automatically add virtual web servers during peak demand and scale them back down afterward. Which cloud concept does this illustrate?",
+      "options": [
+        "A) Rapid elasticity",
+        "B) Community cloud",
+        "C) Thick client provisioning",
+        "D) Static allocation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Rapid elasticity is the ability to quickly and efficiently scale cloud resources up or down to match changing workload demands."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A small business subscribes to Microsoft 365 and Google Workspace so employees can access email and documents directly through a web browser without installing software locally. Which cloud model is this?",
+      "options": [
+        "A) Software as a Service (SaaS)",
+        "B) Infrastructure as a Service (IaaS)",
+        "C) Platform as a Service (PaaS)",
+        "D) Bare-metal virtualization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "SaaS delivers complete, ready-to-use applications hosted and managed by a third-party provider and accessed by end users over the internet, typically via a web browser."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A healthcare network keeps sensitive patient databases on internal servers behind its own firewall while using Microsoft Azure to host public-facing appointment scheduling web servers. What cloud deployment model is this?",
+      "options": [
+        "A) Hybrid cloud",
+        "B) Public cloud",
+        "C) Community cloud",
+        "D) Private cloud"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A hybrid cloud combines private cloud (or on-premises) infrastructure with public cloud services, allowing workloads and data to span both environments."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "Which NIST cloud characteristic allows an administrator to log into a cloud portal and spin up a new virtual server in two minutes without contacting a salesperson or technician?",
+      "options": [
+        "A) On-demand self-service",
+        "B) Resource pooling",
+        "C) Community sharing",
+        "D) High availability"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "On-demand self-service enables users to provision computing capabilities automatically through a web portal without requiring human interaction with the service provider."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "Three regional universities collaborate on a joint climate research project and share the costs and infrastructure of a dedicated cloud environment built specifically for their shared goals. Which cloud deployment model are they using?",
+      "options": [
+        "A) Community cloud",
+        "B) Public cloud",
+        "C) Private cloud",
+        "D) SaaS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A community cloud is shared by several organizations that have common concerns, goals, or compliance requirements, splitting the infrastructure resources and costs."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A systems administrator rents virtual machines, virtual storage volumes, and virtual networks from AWS, and is responsible for installing and patching the operating systems on those VMs. Which cloud service model is being used?",
+      "options": [
+        "A) Infrastructure as a Service (IaaS)",
+        "B) Platform as a Service (PaaS)",
+        "C) Software as a Service (SaaS)",
+        "D) Virtual Desktop Infrastructure (VDI)"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "IaaS provides fundamental computing, storage, and networking resources on a pay-as-you-go basis while leaving OS and application management to the customer."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "Which cloud billing model tracks a customer's exact consumption of CPU cycles, storage, and bandwidth—similar to a residential electric bill—and charges strictly for what is used?",
+      "options": [
+        "A) Metered utilization",
+        "B) Fixed-tier licensing",
+        "C) Perpetual software licensing",
+        "D) Community cost-splitting"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Metered utilization (pay-per-use consumption) monitors resource usage closely and bills the organization based on the exact volume of resources consumed."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A government agency requires complete control over its physical hardware, strict compliance behind its own firewall, and exclusive access limited only to authorized agency personnel. Which cloud model best fits this scenario?",
+      "options": [
+        "A) Private cloud",
+        "B) Public cloud",
+        "C) Community cloud",
+        "D) Public SaaS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A private cloud is dedicated exclusively to a single organization, offering maximum administrative control and security behind the organization's own firewall."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "Which of the following are common disadvantages or tradeoffs an organization faces when migrating to a public SaaS solution? (Select TWO)",
+      "options": [
+        "A) Loss of strict administrative control over infrastructure",
+        "B) Potential security and privacy concerns regarding intellectual property",
+        "C) Requirement to manually install software patches on every desktop",
+        "D) High upfront capital expenditure for physical data center servers",
+        "E) Inability to access applications from mobile devices"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "While SaaS lowers maintenance and upfront hardware costs, organizations give up direct administrative control and must trust the third-party provider with sensitive data."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "What cloud feature ensures that a user's emails, calendar entries, and OneDrive documents remain automatically updated across their desktop PC, laptop, and smartphone?",
+      "options": [
+        "A) File synchronization",
+        "B) Resource pooling",
+        "C) Metered billing",
+        "D) Type 2 hypervision"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "File synchronization keeps files, emails, and application states consistent and accessible in real time across multiple client devices."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A cloud provider guarantees 99.999% uptime by automatically failing over virtual servers to redundant data centers if a hardware outage occurs. Which cloud concept does this represent?",
+      "options": [
+        "A) High availability (HA)",
+        "B) On-demand self-service",
+        "C) Metered utilization",
+        "D) Client-side virtualization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "High availability (HA) refers to designing cloud systems with redundancy so services remain accessible 24/7 with minimal downtime."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "In which cloud deployment model does a third-party provider own all the physical hardware and offer computing resources over the public internet to any individual or business that signs up?",
+      "options": [
+        "A) Public cloud",
+        "B) Private cloud",
+        "C) Community cloud",
+        "D) On-premises VDI"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In a public cloud (such as AWS, Google Cloud, or Microsoft Azure), the provider owns and maintains the hardware and delivers services to the general public over the internet."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "Which of the following factors most heavily influences an organization's decision when choosing between a public, private, or hybrid cloud model? (Select THREE)",
+      "options": [
+        "A) Available IT budget",
+        "B) Level of security and data control required",
+        "C) Availability of internal administrative staff",
+        "D) Color of the server rack enclosures",
+        "E) Desktop monitor refresh rates"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "multi_select": true,
+      "explanation": "Choosing a cloud deployment model depends on budget, required resource types, security/compliance needs, and the organization's administrative staffing."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A company pays for a fixed 50 Mbps cloud bandwidth plan, and the cloud provider monitors usage to ensure efficient delivery and allow plan upgrades to 100 Mbps when needed. What cloud characteristic describes this monitoring and billing capability?",
+      "options": [
+        "A) Measured service",
+        "B) Community cloud",
+        "C) Sandboxing",
+        "D) Cross-platform virtualization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Measured service means the cloud provider automatically monitors, controls, and reports resource usage (bandwidth, storage, active accounts) to optimize delivery and bill accurately."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician installs Hyper-V on a Windows 10 Pro desktop to test Linux distributions. Which category of virtualization does this setup represent?",
+      "options": [
+        "A) Client-side / Host-guest virtualization",
+        "B) Server-hosted bare-metal virtualization",
+        "C) Zero-client VDI",
+        "D) Community cloud orchestration"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Running virtual machines locally on a personal workstation or PC inside a host OS is categorized as client-side (or host/guest) virtualization."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which Hyper-V feature allows the operating system to monitor network traffic passing between virtual machines on a virtual switch?",
+      "options": [
+        "A) Extensible switch",
+        "B) Dynamic disk",
+        "C) Unattended install",
+        "D) Guest additions"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "An extensible switch enables the OS and security tools to inspect and monitor internal network traffic flowing between virtual machines."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A corporate user logs into their VDI session every morning and finds their custom desktop wallpaper, saved files, and installed shortcuts exactly as they left them the previous day. Which VDI configuration is in use?",
+      "options": [
+        "A) Persistent VDI",
+        "B) Non-persistent VDI",
+        "C) Disposable sandbox",
+        "D) Stateless container"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Persistent VDI assigns a dedicated virtual desktop to a user and saves the OS state, files, and settings across sessions."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "What type of file is typically downloaded from an OS vendor's website to serve as the virtual optical installation disc when creating a new virtual machine?",
+      "options": [
+        "A) .iso",
+        "B) .vmdk",
+        "C) .exe",
+        "D) .vhdx"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "An .iso file (ISO image) is a single archive file representing an entire optical disc (CD/DVD/BD) used to boot and install an OS onto a virtual machine."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "When calculating virtual CPU allocations for a virtual machine on a host with a 6-core processor that supports simultaneous multithreading, how many logical threads are available to the hypervisor?",
+      "options": [
+        "A) 12 threads",
+        "B) 6 threads",
+        "C) 3 threads",
+        "D) 24 threads"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A 6-core CPU with multithreading provides 2 threads per core, resulting in 12 total virtual threads available on the host."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "An organization wants to completely shut down its on-premises server room and offload all physical hardware maintenance, power, and cooling responsibilities to a third-party vendor. Which cloud model allows them to achieve this?",
+      "options": [
+        "A) Public cloud",
+        "B) On-premises private cloud",
+        "C) Local host/guest virtualization",
+        "D) Thick client VDI"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Migrating workloads to a public cloud shifts all physical hardware ownership, maintenance, and facility responsibilities to the cloud service provider."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A music streaming service like Spotify or a web-based email service like Gmail is an example of which cloud computing category?",
+      "options": [
+        "A) Software as a Service (SaaS)",
+        "B) Infrastructure as a Service (IaaS)",
+        "C) Platform as a Service (PaaS)",
+        "D) Type 1 hypervisor"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Consumer and business applications hosted by a provider and accessed over the internet without local server management are classified as SaaS."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A security administrator needs to test a completely offline legacy application in a virtual machine and wants zero risk of network traffic entering or leaving the VM. Which network setting should be selected in the hypervisor?",
+      "options": [
+        "A) No networking (Not attached)",
+        "B) NAT",
+        "C) Bridged",
+        "D) Host-only"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Selecting 'No networking' disables the virtual network adapter entirely, completely isolating the VM from both the host and external networks."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "Which cloud service model provides developers with automated tools, databases, and runtime frameworks over the internet so they do not have to act as system administrators for the underlying servers?",
+      "options": [
+        "A) Platform as a Service (PaaS)",
+        "B) Infrastructure as a Service (IaaS)",
+        "C) Software as a Service (SaaS)",
+        "D) Zero client VDI"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "PaaS abstracts away server and OS administration, allowing developers to focus strictly on writing, testing, and deploying application code."
+    }
+  ]
+}

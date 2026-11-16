@@ -1,0 +1,862 @@
+{
+  "questions": [
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A graphic design firm needs to purchase workstations for its video editing team. The team requires native support for ProRes workflows, tight integration with iPhones and iPads, and a Unix-based operating system. Which OS should the technician recommend?",
+      "options": [
+        "A) macOS",
+        "B) ChromeOS",
+        "C) Windows 11 Pro",
+        "D) Windows 10 Home"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "macOS is Apple's proprietary Unix-based desktop operating system designed specifically for Apple hardware, offering native ProRes video editing optimization and seamless ecosystem integration."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A K-12 school district needs low-cost laptops for students that boot in seconds, rely primarily on web-based applications and cloud storage, and can be centrally managed via a web console. Which operating system best fits this requirement?",
+      "options": [
+        "A) ChromeOS",
+        "B) Red Hat Enterprise Linux",
+        "C) Windows 11 Enterprise",
+        "D) iPadOS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "ChromeOS is a lightweight, Linux-kernel-based operating system built around the Chrome browser and cloud-based workflows, ideal for educational environments with centralized management."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A technician is deploying a Windows workstation that must join an on-premises Active Directory domain, support BitLocker full-disk encryption, and host local virtual machines using Hyper-V. Which MINIMUM Windows edition is required?",
+      "options": [
+        "A) Windows 11 Pro",
+        "B) Windows 11 Home",
+        "C) Windows 10 Home",
+        "D) Windows 11 S Mode"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows Pro (Windows 10/11 Pro) is the minimum edition that includes enterprise features such as Active Directory domain join, BitLocker, Group Policy management, and Hyper-V."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which of the following operating systems are considered open-source Linux distributions commonly used on servers and developer workstations? (Select TWO)",
+      "options": [
+        "A) Ubuntu",
+        "B) Fedora",
+        "C) macOS",
+        "D) iOS",
+        "E) Windows 11 Pro"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Ubuntu and Fedora are open-source Linux distributions, whereas macOS, iOS, and Windows are proprietary, closed-source operating systems."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A small business wants to deploy a dedicated file and print server that supports Active Directory Domain Services (AD DS), DHCP, and DNS roles for 75 employees. Which operating system is specifically designed for this purpose?",
+      "options": [
+        "A) Windows Server",
+        "B) Windows 11 Home",
+        "C) Android",
+        "D) ChromeOS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows Server is built specifically to host enterprise network infrastructure roles such as AD DS, DNS, DHCP, and centralized file/print sharing."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "What is the primary architectural difference between an x86 (32-bit) operating system and an x64 (64-bit) operating system?",
+      "options": [
+        "A) An x86 OS is limited to addressing 4 GB of RAM, whereas an x64 OS can address vastly larger amounts of memory",
+        "B) An x86 OS requires UEFI firmware, whereas an x64 OS requires Legacy BIOS",
+        "C) An x86 OS only runs on ARM processors, whereas an x64 OS runs on Intel and AMD CPUs",
+        "D) An x64 OS cannot run 32-bit legacy applications"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A 32-bit (x86) operating system can address a maximum of 2^32 bytes (4 GB) of RAM, while a 64-bit (x64) OS supports modern multi-gigabyte/terabyte memory configurations and can still run 32-bit apps via compatibility layers like WOW64."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A mobile technician is configuring company-owned tablets for field service workers who need Apple Pencil support, Split View multitasking, and access to enterprise iOS apps. Which OS runs on these devices?",
+      "options": [
+        "A) iPadOS",
+        "B) macOS",
+        "C) Android",
+        "D) ChromeOS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "iPadOS is Apple's dedicated tablet operating system derived from iOS, optimized for larger touchscreens, multitasking features like Split View, and Apple Pencil input."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which mobile operating system is built on a modified Linux kernel, allows manufacturers to customize the user interface, and distributes applications primarily through the Google Play Store or APK files?",
+      "options": [
+        "A) Android",
+        "B) iOS",
+        "C) iPadOS",
+        "D) Windows 11 IoT"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Android is an open-source-based mobile OS built on the Linux kernel, allowing OEM customization and app installation via Google Play or Android Package (APK) files."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A smart thermostat and an industrial assembly-line controller require a stripped-down, deterministic operating system designed to run a single dedicated task with minimal hardware resources. Which category of OS is used?",
+      "options": [
+        "A) Embedded OS",
+        "B) Desktop workstation OS",
+        "C) Type 2 hosted hypervisor",
+        "D) Enterprise server OS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "An embedded OS is a specialized, compact operating system built into non-PC devices (such as IoT appliances, medical equipment, and industrial controllers) to perform dedicated functions reliably."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which processor architecture is most commonly used in smartphones, tablets, and Apple Silicon Mac computers due to its high power efficiency and reduced instruction set?",
+      "options": [
+        "A) ARM",
+        "B) x86",
+        "C) x64",
+        "D) Itanium"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "ARM (Advanced RISC Machine) architecture uses a simplified instruction set that consumes significantly less power and generates less heat, making it standard for mobile devices and modern Apple Silicon systems."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "An enterprise IT department wants to deploy Windows 11 across 2,000 corporate laptops and needs AppLocker, DirectAccess, BranchCache, and Long-Term Servicing Channel (LTSC) options. Which Windows edition is designed for this scale?",
+      "options": [
+        "A) Windows 11 Enterprise",
+        "B) Windows 11 Pro",
+        "C) Windows 11 Home",
+        "D) Windows 11 Pro for Workstations"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows Enterprise builds upon Windows Pro by adding large-scale enterprise security and management tools such as AppLocker, BranchCache, Credential Guard, and volume licensing options."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "What does Vendor End-of-Life (EOL) mean for an operating system such as Windows 10?",
+      "options": [
+        "A) The vendor stops providing free security patches, bug fixes, and technical support, leaving systems vulnerable to newly discovered exploits",
+        "B) The operating system immediately stops booting on the specified EOL date",
+        "C) All local files stored on the hard drive become encrypted and inaccessible",
+        "D) The computer automatically upgrades itself to a Linux distribution"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "When an OS reaches End-of-Life (EOL), the vendor ceases releasing security updates and patches, creating severe cybersecurity and compliance risks if the system remains connected to a network."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A user complains that they cannot install a 32-bit legacy accounting program onto their new Mac running the latest version of macOS. What is the most likely reason?",
+      "options": [
+        "A) Modern versions of macOS dropped support for 32-bit applications and only execute 64-bit software",
+        "B) macOS requires BitLocker to be disabled before installing third-party software",
+        "C) The user is logged into a standard Apple ID instead of an Active Directory domain",
+        "D) macOS only supports applications compiled for x86 32-bit processors"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Beginning with macOS Catalina (10.15) and continuing through current releases, Apple completely removed 32-bit application support, requiring all native macOS software to be 64-bit."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which of the following are key characteristics of a Server OS compared to a Desktop/Workstation OS? (Select TWO)",
+      "options": [
+        "A) Optimized for background network services, high concurrent user connections, and large RAM/CPU capacities",
+        "B) Often managed remotely via command-line interfaces or headless consoles without a local GUI",
+        "C) Pre-installed with consumer gaming suites and parental control dashboards",
+        "D) Strictly limited to 16 GB of physical RAM and a single CPU socket",
+        "E) Designed exclusively for battery-powered portable devices"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Server operating systems prioritize background network services, multi-user concurrency, massive hardware scalability, and headless/remote administration rather than consumer desktop features."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A technician is troubleshooting a Windows 11 laptop that refuses to install a third-party executable downloaded from the vendor's website, displaying a message that only Microsoft Store apps are allowed. Which Windows configuration is enabled?",
+      "options": [
+        "A) Windows 11 in S Mode",
+        "B) Windows Safe Mode",
+        "C) BitLocker To Go",
+        "D) Windows Sandbox"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows in S Mode (Streamlined Mode) restricts software installations exclusively to verified apps from the Microsoft Store and enforces Microsoft Edge for improved security and performance."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which native file system is used by modern macOS installations on solid-state drives (SSDs) to provide strong encryption, snapshots, and fast directory sizing?",
+      "options": [
+        "A) APFS (Apple File System)",
+        "B) NTFS",
+        "C) ext4",
+        "D) FAT32"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "APFS (Apple File System) is the default file system for modern macOS, iOS, and iPadOS devices, optimized for flash/SSD storage with native encryption and space-sharing features."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A user wants to store a single 12 GB high-definition video file onto a USB flash drive that will be shared between a Windows PC and a Mac. Which file system should the technician format the USB drive with to support files larger than 4 GB on both OSs natively?",
+      "options": [
+        "A) exFAT",
+        "B) FAT32",
+        "C) ext4",
+        "D) APFS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "exFAT removes FAT32's 4 GB maximum individual file size limit while maintaining native read/write compatibility across both Windows and macOS."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which default file system is required on the system partition when installing Windows 10 or Windows 11?",
+      "options": [
+        "A) NTFS",
+        "B) FAT32",
+        "C) exFAT",
+        "D) ext4"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "NTFS (New Technology File System) is required for Windows OS system partitions because it supports file-level permissions (ACLs), journaling, compression, and Encryption File System (EFS)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which journaling file system is the standard default for most modern desktop and server Linux distributions such as Ubuntu?",
+      "options": [
+        "A) ext4",
+        "B) NTFS",
+        "C) HFS+",
+        "D) exFAT"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "ext4 (Fourth Extended File System) is the standard default journaling file system used across Ubuntu and most mainstream Linux distributions."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A scientific research lab uses dual-socket workstations with 512 GB of ECC RAM and high-speed NVMe RAID arrays to run heavy 3D simulations. Which Windows desktop edition is specifically engineered for this high-end hardware?",
+      "options": [
+        "A) Windows 11 Pro for Workstations",
+        "B) Windows 11 Home",
+        "C) Windows 11 SE",
+        "D) Windows 10 IoT Core"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows Pro for Workstations supports server-grade hardware including up to 4 physical CPUs, up to 6 TB of RAM, ReFS (Resilient File System), and SMB Direct."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "How does a Linux distribution differ from proprietary operating systems like Windows or macOS in terms of licensing and customization?",
+      "options": [
+        "A) Linux is open-source, allowing users and organizations to inspect, modify, and redistribute the source code freely",
+        "B) Linux requires an annual per-seat software license fee paid to the Linux Foundation",
+        "C) Linux can only be installed on virtual machines and never on bare-metal hardware",
+        "D) Linux does not support graphical user interfaces (GUIs)"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Linux is licensed under open-source licenses (such as the GPL), giving users full access to the source code and the freedom to customize desktop environments, kernels, and packages."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which mobile operating system is exclusively proprietary to Apple smartphones and restricts app installation primarily to the official Apple App Store unless managed via enterprise MDM?",
+      "options": [
+        "A) iOS",
+        "B) Android",
+        "C) ChromeOS",
+        "D) Ubuntu Touch"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "iOS is Apple's closed-source mobile OS for iPhone devices, enforcing strict app sandboxing and distributing applications through the curated App Store."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "A technician needs to check whether a Windows workstation is running a 32-bit or 64-bit version of the OS, as well as its exact build number and edition. Which built-in Windows GUI tool displays all of this information on one screen?",
+      "options": [
+        "A) msinfo32 (System Information)",
+        "B) devmgmt.msc (Device Manager)",
+        "C) diskmgmt.msc (Disk Management)",
+        "D) perfmon (Performance Monitor)"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "System Information (msinfo32.exe) provides a comprehensive summary of the OS Name, Version/Build, System Type (x64-based or x86-based PC), and installed hardware."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "Which Windows feature allows a user to run a separate, persistent Ubuntu Linux command-line environment directly inside Windows 11 without configuring a traditional virtual machine in VirtualBox or Hyper-V Manager?",
+      "options": [
+        "A) Windows Subsystem for Linux (WSL)",
+        "B) Windows Sandbox",
+        "C) Boot Camp",
+        "D) System Restore"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows Subsystem for Linux (WSL) enables developers and administrators to run native Linux distributions and Bash command-line tools directly on Windows."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "question": "What is the maximum number of simultaneous Remote Desktop Protocol (RDP) user sessions supported by a standard Windows 11 Pro workstation?",
+      "options": [
+        "A) 1 active session at a time",
+        "B) 2 active sessions simultaneously",
+        "C) 10 active sessions simultaneously",
+        "D) Unlimited active sessions"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Client editions of Windows (such as Windows 10/11 Pro) allow only one active user session at a time; connecting via RDP locks or disconnects the local console session."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician attempts to install Windows 11 on a custom-built desktop PC, but the installer reports that the PC does not meet the minimum system requirements. Upon checking the BIOS/UEFI, which TWO security features must be enabled for Windows 11 compatibility? (Select TWO)",
+      "options": [
+        "A) TPM 2.0 (Trusted Platform Module)",
+        "B) Secure Boot",
+        "C) Legacy CSM (Compatibility Support Module)",
+        "D) PXE Network Boot",
+        "E) Wake-on-LAN"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Windows 11 officially requires UEFI firmware with Secure Boot capability and Trusted Platform Module (TPM) version 2.0 enabled."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician wants to deploy a standardized Windows 11 image simultaneously to 80 newly purchased bare-metal computers over the local corporate network without using USB flash drives. Which installation method should be used?",
+      "options": [
+        "A) Network installation via PXE (Preboot Execution Environment)",
+        "B) In-place upgrade via Windows Update",
+        "C) Optical DVD media installation",
+        "D) Recovery partition factory reset"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "PXE (Preboot Execution Environment) allows computers to boot over the network interface card (NIC) and download an OS installation image from a deployment server (such as WDS or MDT)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "What is the primary difference between a Clean Install and an In-Place Upgrade of an operating system?",
+      "options": [
+        "A) A clean install wipes the target partition and installs a fresh OS without retaining existing apps or settings, whereas an in-place upgrade preserves user files, settings, and installed applications",
+        "B) A clean install can only be performed over a Wi-Fi connection, whereas an in-place upgrade requires a USB drive",
+        "C) An in-place upgrade allows switching from a 32-bit OS to a 64-bit OS without losing programs",
+        "D) A clean install preserves all registry entries and corrupted system drivers"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "An in-place upgrade installs the newer OS over the existing one while migrating user profiles, applications, and settings, whereas a clean install formats the OS partition for a completely fresh start."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician is installing Windows 11 on a new 4 TB NVMe SSD. Which partition style MUST be used so the OS can boot properly and utilize the entire 4 TB capacity?",
+      "options": [
+        "A) GPT (GUID Partition Table)",
+        "B) MBR (Master Boot Record)",
+        "C) FAT16",
+        "D) Dynamic Disk"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "MBR is limited to a maximum partition/disk size of 2 TB and supports up to 4 primary partitions, whereas GPT supports drives larger than 2 TB (up to 9.4 ZB), up to 128 primary partitions, and is required for UEFI booting."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "During a Windows installation on a RAID controller, the setup wizard states 'No drives were found. Click Load driver to provide a mass storage driver for installation.' What should the technician do?",
+      "options": [
+        "A) Insert a USB drive containing the extracted storage/RAID controller drivers and browse to them",
+        "B) Convert the target hard drive from NTFS to FAT32",
+        "C) Disable TPM 2.0 in the UEFI firmware",
+        "D) Enable S Mode in the Windows Setup screen"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "When Windows Setup lacks built-in drivers for specialized RAID or NVMe storage controllers, the technician must supply third-party mass storage drivers via USB media during installation."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A user has a computer running Windows 10 Home (32-bit) on a 64-bit-capable processor with 8 GB of RAM and wants to move to Windows 10 Pro (64-bit). Which installation path is required?",
+      "options": [
+        "A) Perform a clean installation of the 64-bit OS after backing up user data",
+        "B) Run an in-place upgrade directly from 32-bit to 64-bit",
+        "C) Enter a Windows 10 Pro product key in Activation settings to convert the architecture automatically",
+        "D) Run sfc /scannow from an elevated Command Prompt"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Microsoft does not support in-place upgrades across processor architectures (32-bit to 64-bit); a clean installation is mandatory after backing up data."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "An enterprise technician creates a customized Windows reference computer with all company applications installed and wants to capture its image to deploy onto 200 identical PCs. Which Windows utility must be run on the reference PC BEFORE capturing the image to remove unique Security Identifiers (SIDs)?",
+      "options": [
+        "A) sysprep (System Preparation Tool)",
+        "B) chkdsk",
+        "C) diskpart",
+        "D) gpupdate /force"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Sysprep generalizes a Windows installation by stripping computer-specific data such as the Security Identifier (SID), computer name, and activation state so the image can be safely cloned."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "Which type of Windows installation uses an XML answer file (such as unattend.xml) to automatically configure regional settings, disk partitioning, product keys, and user accounts without manual technician input?",
+      "options": [
+        "A) Unattended installation",
+        "B) Repair installation",
+        "C) Dual-boot installation",
+        "D) Live boot installation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "An unattended installation uses an answer file (unattend.xml) to automate all setup prompts, drastically speeding up deployments and eliminating human configuration errors."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician downloads an Ubuntu Linux ISO file and wants to test whether the laptop's Wi-Fi card, display, and audio work properly with Linux BEFORE modifying the internal hard drive. Which installation/boot feature allows this?",
+      "options": [
+        "A) Booting into a Live USB environment ('Try Ubuntu')",
+        "B) Performing a PXE thin-client netboot",
+        "C) Running an in-place upgrade over Windows",
+        "D) Enabling BitLocker recovery mode"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A Live USB (or Live CD) loads a complete, functional operating system directly into system RAM from external media without altering the internal storage drive."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A software developer wants to install both Windows 11 and Ubuntu Linux on separate partitions of the same SSD so they can choose which OS to run each time the PC powers on. What configuration is this?",
+      "options": [
+        "A) Dual-boot / Multi-boot",
+        "B) In-place upgrade",
+        "C) Thin client VDI",
+        "D) Unattended image cloning"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A dual-boot (or multi-boot) configuration installs two or more operating systems onto separate partitions and uses a boot manager (such as GRUB or Windows Boot Manager) to select the OS at startup."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "What are the minimum hardware requirements specified by Microsoft to install Windows 11 (64-bit)?",
+      "options": [
+        "A) 1 GHz 64-bit dual-core CPU, 4 GB RAM, 64 GB storage, UEFI with Secure Boot, and TPM 2.0",
+        "B) 1 GHz 32-bit single-core CPU, 1 GB RAM, 16 GB storage, and Legacy BIOS",
+        "C) 2.5 GHz quad-core CPU, 16 GB RAM, 256 GB NVMe SSD, and ECC memory",
+        "D) 1 GHz ARM CPU, 2 GB RAM, 32 GB storage, and MBR partition table"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Microsoft's official Windows 11 minimum requirements are a compatible 1 GHz or faster 64-bit processor with 2 or more cores, 4 GB of RAM, 64 GB of storage, UEFI firmware with Secure Boot, and TPM 2.0."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician needs to prepare a bootable USB flash drive from a downloaded Windows 11 ISO image on a Windows PC. Which of the following tools can accomplish this? (Select TWO)",
+      "options": [
+        "A) Microsoft Media Creation Tool",
+        "B) Rufus",
+        "C) Task Manager",
+        "D) Resource Monitor",
+        "E) BitLocker Drive Encryption"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Both the official Microsoft Media Creation Tool and third-party utilities like Rufus write OS ISO images onto USB flash drives and configure the proper bootable partition scheme."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A user accidentally deleted critical system files in Windows 11 and the OS will no longer boot to the desktop, though the recovery partition on the hard drive is intact. Which installation/recovery method restores the OS using built-in files stored on the drive?",
+      "options": [
+        "A) Recovery partition / Reset this PC",
+        "B) PXE network boot",
+        "C) Third-party optical disc boot",
+        "D) Upgrading from Home to Pro via Microsoft Store"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows Recovery Environment (WinRE) uses the local recovery partition to run 'Reset this PC,' reinstalling Windows while optionally preserving personal files."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "Before beginning an in-place OS upgrade on a user's workstation, which sequence of pre-installation steps should a technician perform FIRST?",
+      "options": [
+        "A) Back up all user data, verify hardware/application compatibility, and ensure the laptop is plugged into AC power",
+        "B) Format the primary partition using Disk Management and delete the recovery partition",
+        "C) Disable the network adapter and uninstall all motherboard chipset drivers",
+        "D) Convert the drive from GPT to MBR using diskpart"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Backing up user data, verifying minimum system/app compatibility, and ensuring continuous AC power prevent catastrophic data loss or bricked installations if an upgrade fails."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician inserts a bootable Windows installation USB drive into a desktop PC and powers it on, but the computer continues booting into the old corrupted OS on the internal SSD. What should the technician do?",
+      "options": [
+        "A) Enter the BIOS/UEFI setup or one-time boot menu and change the boot order priority to boot from the USB device first",
+        "B) Replace the CMOS battery on the motherboard",
+        "C) Unplug the monitor and reboot in Safe Mode",
+        "D) Format the USB drive using the exFAT file system"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "If the internal hard drive is listed above removable USB media in the BIOS/UEFI boot order, the system will bypass the USB installer until the boot order is adjusted."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "Which partition scheme limitation applies to Legacy BIOS systems using the Master Boot Record (MBR)?",
+      "options": [
+        "A) A single disk can have at most four primary partitions (or three primary partitions and one extended partition)",
+        "B) A single disk can support up to 128 primary partitions",
+        "C) Secure Boot must be enabled for MBR disks to initialize",
+        "D) MBR supports drives up to 18 exabytes in size"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "MBR partition tables support a maximum of 4 primary partitions (or 3 primary plus 1 extended partition containing logical drives) and cap disk size at 2 TB."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A company upgrades 15 workstations from Windows 10 Pro to Windows 11 Pro. One user reports that an older custom inventory app no longer works properly on Windows 11 and asks to revert to Windows 10 within 5 days of the upgrade. What is the fastest way to revert?",
+      "options": [
+        "A) Use the 'Go back' feature in Settings > System > Recovery, which uses the Windows.old folder",
+        "B) Run a clean install of Windows 10 and manually reinstall all apps from scratch",
+        "C) Delete the Windows.old folder using Disk Cleanup",
+        "D) Boot into Safe Mode with Networking and run chkdsk /r"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "During an in-place upgrade, Windows preserves the previous OS in the C:\\Windows.old folder for 10 days, allowing a quick rollback via Settings > System > Recovery > Go back."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "Which command-line tool in Windows can a technician use during OS setup (by pressing Shift + F10) to clean a drive, convert it to GPT, and create custom partitions?",
+      "options": [
+        "A) diskpart",
+        "B) ipconfig",
+        "C) netstat",
+        "D) taskkill"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Pressing Shift + F10 during Windows Setup opens Command Prompt, where diskpart can be used to select, clean, convert (convert gpt), and partition disks."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician needs to upgrade a workstation running Windows 11 Home to Windows 11 Pro to join it to an Active Directory domain. What is the fastest upgrade path that preserves all user files and applications?",
+      "options": [
+        "A) Enter a valid Windows 11 Pro product key in Settings > System > Activation to unlock Pro features without reinstalling",
+        "B) Wipe the drive and perform a clean install from a Windows 11 Pro ISO",
+        "C) Install Windows 11 Pro in a dual-boot partition alongside Windows 11 Home",
+        "D) Convert the file system from NTFS to ReFS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Upgrading from Windows Home to Windows Pro is an edition upgrade that requires only entering a valid Pro product key (or purchasing via Microsoft Store), followed by a quick reboot."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "What happens during a Repair Installation (In-Place Repair) of Windows using installation media while booted into the desktop?",
+      "options": [
+        "A) Core operating system files are reinstalled and repaired while keeping user accounts, files, and installed programs intact",
+        "B) All hard drive partitions are deleted and reformatted as FAT32",
+        "C) The computer is downgraded to the factory OEM Windows version and all user files are erased",
+        "D) BitLocker encryption keys are permanently wiped from the TPM chip"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Running setup.exe from matching Windows installation media inside an existing Windows session performs a repair install, replacing corrupted OS system files without deleting apps or personal data."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician installs a fresh copy of Ubuntu Desktop 24.04 LTS onto a virtual machine. During the disk setup step, selecting 'Erase disk and install Ubuntu' creates a root partition (/) formatted with which file system by default?",
+      "options": [
+        "A) ext4",
+        "B) NTFS",
+        "C) APFS",
+        "D) exFAT"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Ubuntu Desktop's default automatic partitioning formats the primary root (/) partition using the ext4 file system."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "Which macOS recovery feature allows a technician to reinstall macOS over the internet directly from Apple's servers when the Mac's internal SSD has been completely replaced with a blank drive?",
+      "options": [
+        "A) macOS Internet Recovery",
+        "B) Time Machine local snapshot",
+        "C) Boot Camp Assistant",
+        "D) AirDrop"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "macOS Internet Recovery boots directly from firmware over Wi-Fi or Ethernet to download and reinstall macOS from Apple's servers even when the local recovery partition is missing or the SSD is blank."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "After completing a clean installation of Windows 11 on a custom desktop, a technician opens Device Manager and sees several yellow exclamation marks next to 'PCI Device' and 'SM Bus Controller.' What is the technician's NEXT step?",
+      "options": [
+        "A) Download and install the latest motherboard chipset and device drivers from the manufacturer's website",
+        "B) Reinstall Windows 11 using an MBR partition scheme",
+        "C) Disable Secure Boot in the UEFI firmware",
+        "D) Format the secondary storage drive as exFAT"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Yellow exclamation marks on PCI and SM Bus devices after a clean OS install indicate missing motherboard chipset drivers, which must be installed post-setup so Windows can properly communicate with onboard hardware."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "Which term describes deploying a pre-configured, standardized disk image (containing the OS, drivers, and core applications) onto multiple computers simultaneously using software like Clonezilla or Microsoft Deployment Toolkit?",
+      "options": [
+        "A) Image deployment / Drive cloning",
+        "B) In-place feature update",
+        "C) Browser tab sandboxing",
+        "D) Hardware emulation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Image deployment (or drive cloning) copies a master system image onto target drives, allowing IT teams to provision dozens or hundreds of identical systems rapidly."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "question": "A technician is troubleshooting a failed Windows 10-to-Windows 11 in-place upgrade that rolled back with a low disk space error. At least how much free storage space is required on the system drive to install Windows 11?",
+      "options": [
+        "A) 64 GB",
+        "B) 16 GB",
+        "C) 20 GB",
+        "D) 32 GB"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows 11 requires a minimum of 64 GB of storage space (compared to 16 GB/20 GB for early 32-bit/64-bit Windows 10 builds) to accommodate the OS and future feature updates."
+    }
+  ]
+}
