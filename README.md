@@ -11,6 +11,7 @@ This project creates a desktop practice exam for CompTIA A+ Core 1 (220-1201) an
 - Results dashboard with pass/fail indicator and domain breakdowns
 - Detailed review explanations for each question
 - Interactive PBQs for ordering, one-to-one matching, and drag-and-drop classification, scored all-or-nothing
+- Selectable interface language: English, Spanish, French, German, Japanese, Portuguese, Thai, Arabic, and Hebrew. Imported question content is kept as provided.
 
 ## Running the app
 

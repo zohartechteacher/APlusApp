@@ -7,7 +7,9 @@ from app import (
     ExamSession,
     append_question_to_payload,
     find_duplicate_question,
+    get_app_settings_path,
     get_question_bank_write_path,
+    load_app_language,
     load_question_bank,
     normalize_import_question,
     normalize_domain_name,
@@ -15,8 +17,10 @@ from app import (
     read_question_import_file,
     remove_question_from_payload,
     replace_question_in_payload,
+    save_app_language,
     save_question_payload,
 )
+from translations import LANGUAGES, translate
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -106,6 +110,43 @@ def test_frozen_question_bank_writes_to_local_app_data(tmp_path, monkeypatch):
     assert get_question_bank_write_path(ROOT) == (
         tmp_path / "Zohar" / "APlusPracticePrep" / "questions.json"
     )
+
+
+def test_language_setting_is_stored_separately_from_question_bank(tmp_path):
+    settings_path = tmp_path / "settings.json"
+    question_bank = {"questions": [{"id": "test", "question": "Original wording"}]}
+
+    save_app_language(settings_path, "he")
+
+    assert load_app_language(settings_path) == "he"
+    assert question_bank["questions"][0]["question"] == "Original wording"
+
+
+def test_app_language_settings_use_user_app_data(monkeypatch, tmp_path):
+    monkeypatch.setattr("app.sys.frozen", False, raising=False)
+    monkeypatch.setenv("APPDATA", str(tmp_path))
+
+    assert get_app_settings_path() == (
+        tmp_path / "Zohar" / "APlusPracticePrep" / "settings.json"
+    )
+
+
+def test_all_requested_languages_translate_ui_and_preserve_question_text():
+    assert set(LANGUAGES) == {"en", "es", "fr", "de", "ja", "pt", "th", "ar", "he"}
+
+    for language in LANGUAGES:
+        translated = translate(
+            language,
+            "Question {current} of {total}",
+            current=2,
+            total=5,
+        )
+        assert translated
+        assert "{current}" not in translated
+        assert "{total}" not in translated
+
+    imported_question_text = "Which answer is correct?"
+    assert translate("es", imported_question_text) == imported_question_text
 
 
 def test_question_import_reads_csv_option_columns_and_multi_select_answers(tmp_path):

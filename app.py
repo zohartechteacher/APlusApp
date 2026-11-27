@@ -11,6 +11,7 @@ from ctypes import wintypes
 from pathlib import Path
 
 import customtkinter as ctk
+from translations import LANGUAGES, translate
 
 
 try:
@@ -23,6 +24,39 @@ except ImportError:  # pragma: no cover
 APP_TITLE = "Zohar's A+ Practice Prep - BETA"
 CONTACT_EMAIL = "zohartechteacher@gmail.com"
 LINKEDIN_URL = "https://www.linkedin.com/in/zohar-laor-202772/"
+
+
+def get_app_settings_path() -> Path:
+    if getattr(sys, "frozen", False):
+        app_data = Path(
+            os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local")
+        )
+    else:
+        app_data = Path(
+            os.environ.get("APPDATA", Path.home() / "AppData" / "Roaming")
+        )
+    return app_data / "Zohar" / "APlusPracticePrep" / "settings.json"
+
+
+def load_app_language(path: Path) -> str:
+    if not path.exists():
+        return "en"
+    settings = load_json(path)
+    language = settings.get("language") if isinstance(settings, dict) else None
+    if not isinstance(language, str) or language not in LANGUAGES:
+        raise ValueError(f"Invalid language setting in {path}.")
+    return language
+
+
+def save_app_language(path: Path, language: str):
+    if not isinstance(language, str) or language not in LANGUAGES:
+        raise ValueError(f"Unsupported language: {language}")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary_path = path.with_suffix(path.suffix + ".tmp")
+    with temporary_path.open("w", encoding="utf-8") as handle:
+        json.dump({"language": language}, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+    temporary_path.replace(path)
 
 
 def get_base_dir() -> Path:
@@ -667,6 +701,16 @@ class APlusPracticeApp(ctk.CTk):
         super().__init__()
         ctk.set_appearance_mode("dark")
         ctk.set_default_color_theme("dark-blue")
+        self.settings_path = get_app_settings_path()
+        try:
+            self.language = load_app_language(self.settings_path)
+        except (OSError, UnicodeError, json.JSONDecodeError, ValueError) as error:
+            self.language = "en"
+            messagebox.showwarning(
+                "Language settings unavailable",
+                f"The saved language setting could not be loaded. English will be used.\n\n{error}",
+                parent=self,
+            )
         self.title(APP_TITLE)
         self.geometry("1280x860")
         self.minsize(1100, 700)
@@ -700,6 +744,55 @@ class APlusPracticeApp(ctk.CTk):
         self.feedback_label = None
 
         self.setup_frames()
+        self.show_setup_screen()
+
+    def t(self, text, **values):
+        return translate(self.language, text, **values)
+
+    def change_language(self, language_name):
+        selected_language = next(
+            (code for code, name in LANGUAGES.items() if name == language_name),
+            None,
+        )
+        if selected_language is None or selected_language == self.language:
+            return
+
+        old_language = self.language
+        setup_state = {
+            "exam": self.exam_var.get(),
+            "objective_mode": self.objective_mode_var.get(),
+            "timer": self.timer_var.get(),
+            "study_mode": self.study_mode_var.get(),
+            "question_count": self.question_count_var.get(),
+            "selected_objectives": set(self.get_selected_objectives()),
+        }
+        if setup_state["exam"] == translate(old_language, "Combined / Practice Both"):
+            setup_state["exam"] = self.t("Combined / Practice Both")
+
+        self.language = selected_language
+        try:
+            save_app_language(self.settings_path, selected_language)
+        except OSError as error:
+            messagebox.showerror(
+                self.t("Could not save language preference"),
+                self.t("The language changed for this session, but could not be saved: {error}", error=error),
+                parent=self,
+            )
+
+        self.title(APP_TITLE)
+        self.root_container.destroy()
+        self.setup_frames()
+        self.exam_var.set(setup_state["exam"])
+        self.objective_mode_var.set(setup_state["objective_mode"])
+        self.timer_var.set(setup_state["timer"])
+        self.study_mode_var.set(setup_state["study_mode"])
+        self.question_count_var.set(setup_state["question_count"])
+        self.populate_objective_options()
+        for checkbox in self.objective_checkboxes:
+            if checkbox.cget("text") not in setup_state["selected_objectives"]:
+                checkbox.deselect()
+        self.update_question_count_limits()
+        self.update_question_count_label(self.question_count_var.get())
         self.show_setup_screen()
 
     def set_taskbar_icon(self):
@@ -826,7 +919,7 @@ class APlusPracticeApp(ctk.CTk):
         ).pack(anchor="w")
         ctk.CTkLabel(
             brand_copy,
-            text="A focused practice room for building real exam confidence.",
+            text=self.t("A focused practice room for building real exam confidence."),
             text_color="#AFC1D8",
             font=ctk.CTkFont(family="Aptos Display", size=14),
         ).pack(anchor="w", pady=(5, 0))
@@ -835,9 +928,26 @@ class APlusPracticeApp(ctk.CTk):
         brand_stats.pack(side="right", padx=18, pady=14)
         self.bank_count_label = ctk.CTkLabel(brand_stats, text=f"{len(self.bank):,}", text_color="#FCD34D", font=ctk.CTkFont(family="Aptos Display", size=24, weight="bold"))
         self.bank_count_label.pack(padx=20, pady=(12, 0))
-        ctk.CTkLabel(brand_stats, text="practice questions", text_color="#AFC1D8", font=ctk.CTkFont(size=11)).pack(padx=20, pady=(0, 6))
-        ctk.CTkButton(brand_stats, text="Add question", command=self.open_question_editor, width=150, height=32, fg_color="#0E7490", hover_color="#155E75").pack(padx=12, pady=(0, 12))
-        ctk.CTkButton(brand_stats, text="Edit questions", command=self.open_question_manager, width=150, height=32).pack(padx=12, pady=(0, 12))
+        ctk.CTkLabel(brand_stats, text=self.t("practice questions"), text_color="#AFC1D8", font=ctk.CTkFont(size=11)).pack(padx=20, pady=(0, 6))
+        ctk.CTkButton(brand_stats, text=self.t("Add question"), command=self.open_question_editor, width=150, height=32, fg_color="#0E7490", hover_color="#155E75").pack(padx=12, pady=(0, 12))
+        ctk.CTkButton(brand_stats, text=self.t("Edit questions"), command=self.open_question_manager, width=150, height=32).pack(padx=12, pady=(0, 12))
+        language_picker = ctk.CTkFrame(brand_header, fg_color="transparent")
+        language_picker.pack(side="right", padx=(0, 14), pady=16)
+        ctk.CTkLabel(
+            language_picker,
+            text=self.t("Language"),
+            text_color="#AFC1D8",
+            font=ctk.CTkFont(size=12, weight="bold"),
+        ).pack(anchor="w", padx=2, pady=(0, 4))
+        self.language_var = ctk.StringVar(value=LANGUAGES[self.language])
+        ctk.CTkOptionMenu(
+            language_picker,
+            values=list(LANGUAGES.values()),
+            variable=self.language_var,
+            command=self.change_language,
+            width=130,
+            height=32,
+        ).pack()
 
         main = ctk.CTkFrame(self.setup_frame, fg_color="transparent")
         main.pack(fill="both", expand=True, padx=20, pady=(0, 12))
@@ -847,12 +957,12 @@ class APlusPracticeApp(ctk.CTk):
         right = ctk.CTkFrame(main, corner_radius=18, border_width=1)
         right.pack(side="left", fill="both", expand=True, ipadx=14, ipady=8)
 
-        ctk.CTkLabel(left, text="Build your session", text_color="#67E8F9", font=ctk.CTkFont(family="Aptos Display", size=18, weight="bold")).pack(anchor="w", padx=16, pady=(16, 10))
-        ctk.CTkLabel(left, text="Exam selection", text_color="#AFC1D8", font=ctk.CTkFont(size=12, weight="bold")).pack(anchor="w", padx=16, pady=(0, 8))
+        ctk.CTkLabel(left, text=self.t("Build your session"), text_color="#67E8F9", font=ctk.CTkFont(family="Aptos Display", size=18, weight="bold")).pack(anchor="w", padx=16, pady=(16, 10))
+        ctk.CTkLabel(left, text=self.t("Exam selection"), text_color="#AFC1D8", font=ctk.CTkFont(size=12, weight="bold")).pack(anchor="w", padx=16, pady=(0, 8))
         self.exam_var = ctk.StringVar(value="220-1201")
         ctk.CTkOptionMenu(
             left,
-            values=["220-1201", "220-1202", "Combined / Practice Both"],
+            values=["220-1201", "220-1202", self.t("Combined / Practice Both")],
             variable=self.exam_var,
             width=220,
             height=36,
@@ -860,21 +970,21 @@ class APlusPracticeApp(ctk.CTk):
             command=lambda *_: self.on_exam_selection_changed(),
         ).pack(anchor="w", padx=16, pady=(0, 16))
 
-        ctk.CTkLabel(left, text="Timer config", font=ctk.CTkFont(size=18, weight="bold")).pack(anchor="w", padx=16, pady=(8, 8))
+        ctk.CTkLabel(left, text=self.t("Timer config"), font=ctk.CTkFont(size=18, weight="bold")).pack(anchor="w", padx=16, pady=(8, 8))
         self.timer_var = ctk.StringVar(value="90m")
-        for label, value in (("No Timer", "untimed"), ("30 Seconds per Question", "30s"), ("90 Minutes", "90m")):
+        for label, value in ((self.t("No Timer"), "untimed"), (self.t("30 Seconds per Question"), "30s"), (self.t("90 Minutes"), "90m")):
             ctk.CTkRadioButton(left, text=label, variable=self.timer_var, value=value, font=ctk.CTkFont(size=13)).pack(anchor="w", padx=18, pady=4)
 
-        ctk.CTkLabel(left, text="Practice mode", font=ctk.CTkFont(size=18, weight="bold")).pack(anchor="w", padx=16, pady=(14, 8))
+        ctk.CTkLabel(left, text=self.t("Practice mode"), font=ctk.CTkFont(size=18, weight="bold")).pack(anchor="w", padx=16, pady=(14, 8))
         self.study_mode_var = ctk.StringVar(value="exam")
-        ctk.CTkRadioButton(left, text="Exam Mode", variable=self.study_mode_var, value="exam", font=ctk.CTkFont(size=13)).pack(anchor="w", padx=18, pady=4)
-        ctk.CTkRadioButton(left, text="Study Mode (reveal answers)", variable=self.study_mode_var, value="study", font=ctk.CTkFont(size=13)).pack(anchor="w", padx=18, pady=4)
+        ctk.CTkRadioButton(left, text=self.t("Exam Mode"), variable=self.study_mode_var, value="exam", font=ctk.CTkFont(size=13)).pack(anchor="w", padx=18, pady=4)
+        ctk.CTkRadioButton(left, text=self.t("Study Mode (reveal answers)"), variable=self.study_mode_var, value="study", font=ctk.CTkFont(size=13)).pack(anchor="w", padx=18, pady=4)
 
-        ctk.CTkLabel(right, text="Tune your focus", text_color="#67E8F9", font=ctk.CTkFont(family="Aptos Display", size=18, weight="bold")).pack(anchor="w", padx=16, pady=(16, 8))
-        ctk.CTkLabel(right, text="Objective filter", text_color="#AFC1D8", font=ctk.CTkFont(size=12, weight="bold")).pack(anchor="w", padx=16, pady=(0, 2))
+        ctk.CTkLabel(right, text=self.t("Tune your focus"), text_color="#67E8F9", font=ctk.CTkFont(family="Aptos Display", size=18, weight="bold")).pack(anchor="w", padx=16, pady=(16, 8))
+        ctk.CTkLabel(right, text=self.t("Objective filter"), text_color="#AFC1D8", font=ctk.CTkFont(size=12, weight="bold")).pack(anchor="w", padx=16, pady=(0, 2))
         self.objective_mode_var = ctk.StringVar(value="official")
-        ctk.CTkRadioButton(right, text="Official Exam Format", variable=self.objective_mode_var, value="official", command=self.populate_objective_options).pack(anchor="w", padx=18, pady=4)
-        ctk.CTkRadioButton(right, text="Specific objectives only", variable=self.objective_mode_var, value="specific", command=self.populate_objective_options).pack(anchor="w", padx=18, pady=(4, 12))
+        ctk.CTkRadioButton(right, text=self.t("Official Exam Format"), variable=self.objective_mode_var, value="official", command=self.populate_objective_options).pack(anchor="w", padx=18, pady=4)
+        ctk.CTkRadioButton(right, text=self.t("Specific objectives only"), variable=self.objective_mode_var, value="specific", command=self.populate_objective_options).pack(anchor="w", padx=18, pady=(4, 12))
 
         self.objective_options_frame = ctk.CTkScrollableFrame(right, width=560, height=340)
         self.objective_options_frame.pack(fill="both", expand=True, padx=16, pady=(0, 12))
@@ -883,15 +993,15 @@ class APlusPracticeApp(ctk.CTk):
         info.pack(fill="x", padx=16, pady=(0, 10))
         question_count_header = ctk.CTkFrame(info, fg_color="transparent")
         question_count_header.pack(fill="x", padx=16, pady=(10, 4))
-        ctk.CTkLabel(question_count_header, text="Question count", font=ctk.CTkFont(size=18, weight="bold")).pack(side="left")
-        ctk.CTkButton(question_count_header, text="Begin practice  >", command=self.start_exam, width=190, height=36, fg_color="#0E7490", hover_color="#155E75", font=ctk.CTkFont(family="Aptos Display", size=14, weight="bold")).pack(side="right")
+        ctk.CTkLabel(question_count_header, text=self.t("Question count"), font=ctk.CTkFont(size=18, weight="bold")).pack(side="left")
+        ctk.CTkButton(question_count_header, text=self.t("Begin practice  >"), command=self.start_exam, width=190, height=36, fg_color="#0E7490", hover_color="#155E75", font=ctk.CTkFont(family="Aptos Display", size=14, weight="bold")).pack(side="right")
 
         self.question_count_var = ctk.IntVar(value=25)
         self.question_count_slider = ctk.CTkSlider(info, from_=10, to=1000, number_of_steps=990, variable=self.question_count_var, width=440)
         self.question_count_slider.pack(anchor="w", padx=16, pady=(0, 6))
-        self.question_count_value = ctk.CTkLabel(info, text="25 questions", font=ctk.CTkFont(size=13))
+        self.question_count_value = ctk.CTkLabel(info, text=self.t("{count} questions", count=25), font=ctk.CTkFont(size=13))
         self.question_count_value.pack(anchor="w", padx=16, pady=(0, 6))
-        self.pool_count_label = ctk.CTkLabel(info, text="Available in pool: 0 questions", font=ctk.CTkFont(size=12), text_color="#93C5FD")
+        self.pool_count_label = ctk.CTkLabel(info, text=self.t("Available in pool: {count} questions", count=0), font=ctk.CTkFont(size=12), text_color="#93C5FD")
         self.pool_count_label.pack(anchor="w", padx=16, pady=(0, 12))
         self.question_count_slider.configure(command=self.update_question_count_label)
         self.populate_objective_options()
@@ -906,7 +1016,11 @@ class APlusPracticeApp(ctk.CTk):
 
     def import_questions_from_file(self, parent, refresh_callback):
         if filedialog is None:
-            messagebox.showerror("Import unavailable", "The file picker is not available.", parent=parent)
+            messagebox.showerror(
+                self.t("Import unavailable"),
+                self.t("The file picker is not available."),
+                parent=parent,
+            )
             return
 
         selected_path = filedialog.askopenfilename(
@@ -920,7 +1034,7 @@ class APlusPracticeApp(ctk.CTk):
         try:
             imported_questions = read_question_import_file(Path(selected_path))
         except (OSError, UnicodeError, csv.Error, json.JSONDecodeError, ValueError) as error:
-            messagebox.showerror("Could not import questions", str(error), parent=parent)
+            messagebox.showerror(self.t("Could not import questions"), str(error), parent=parent)
             return
 
         questions_to_add, duplicate_count = prepare_questions_for_import(
@@ -929,16 +1043,22 @@ class APlusPracticeApp(ctk.CTk):
 
         if not questions_to_add:
             messagebox.showinfo(
-                "No new questions",
-                f"The file had no new questions. Skipped {duplicate_count} duplicate question(s).",
+                self.t("No new questions"),
+                self.t(
+                    "The file had no new questions. Skipped {count} duplicate question(s).",
+                    count=duplicate_count,
+                ),
                 parent=parent,
             )
             return
 
-        confirmation = f"Import {len(questions_to_add)} question(s)?"
+        confirmation = self.t("Import {count} question(s)?", count=len(questions_to_add))
         if duplicate_count:
-            confirmation += f"\n\n{duplicate_count} duplicate question(s) will be skipped."
-        if not messagebox.askyesno("Confirm import", confirmation, parent=parent):
+            confirmation += self.t(
+                "\n\n{count} duplicate question(s) will be skipped.",
+                count=duplicate_count,
+            )
+        if not messagebox.askyesno(self.t("Confirm import"), confirmation, parent=parent):
             return
 
         appended_ids = []
@@ -953,22 +1073,26 @@ class APlusPracticeApp(ctk.CTk):
                     remove_question_from_payload(self.question_data, question_id)
                 except ValueError:
                     pass
-            messagebox.showerror("Could not save imported questions", str(error), parent=parent)
+            messagebox.showerror(self.t("Could not save imported questions"), str(error), parent=parent)
             return
 
         self.bank_count_label.configure(text=f"{len(self.bank):,}")
         self.populate_objective_options()
         refresh_callback()
         messagebox.showinfo(
-            "Import complete",
-            f"Imported {len(questions_to_add)} question(s)."
-            + (f" Skipped {duplicate_count} duplicate question(s)." if duplicate_count else ""),
+            self.t("Import complete"),
+            self.t("Imported {count} question(s).", count=len(questions_to_add))
+            + (
+                self.t("Skipped {count} duplicate question(s).", count=duplicate_count)
+                if duplicate_count
+                else ""
+            ),
             parent=parent,
         )
 
     def show_question_import_format(self, parent):
         dialog = ctk.CTkToplevel(parent)
-        dialog.title("Question import format")
+        dialog.title(self.t("Question import format"))
         dialog.geometry("820x760")
         dialog.minsize(680, 600)
         dialog.transient(parent)
@@ -976,12 +1100,12 @@ class APlusPracticeApp(ctk.CTk):
 
         ctk.CTkLabel(
             dialog,
-            text="Question import format",
+            text=self.t("Question import format"),
             font=ctk.CTkFont(family="Aptos Display", size=22, weight="bold"),
         ).pack(anchor="w", padx=22, pady=(18, 4))
         ctk.CTkLabel(
             dialog,
-            text="All question types require exam, domain, objective, question, and answer. Multiple-choice questions also need options; PBQs use ordering, matching, or drag-and-drop fields. IDs and explanations are optional.",
+            text=self.t("All question types require exam, domain, objective, question, and answer. Multiple-choice questions also need options; PBQs use ordering, matching, or drag-and-drop fields. IDs and explanations are optional."),
             text_color="#AFC1D8",
             wraplength=760,
             justify="left",
@@ -1051,7 +1175,7 @@ class APlusPracticeApp(ctk.CTk):
         def add_example(title, content, copy_label):
             ctk.CTkLabel(
                 examples,
-                text=title,
+                text=self.t(title),
                 font=ctk.CTkFont(size=14, weight="bold"),
             ).pack(anchor="w", padx=6, pady=(10, 4))
             height = 110 if title == "CSV" else 520 if title == "PBQ JSON" else 310
@@ -1066,7 +1190,7 @@ class APlusPracticeApp(ctk.CTk):
 
             ctk.CTkButton(
                 examples,
-                text=copy_label,
+                text=self.t(copy_label),
                 width=130,
                 command=copy_example,
             ).pack(anchor="e", padx=6, pady=(5, 2))
@@ -1074,13 +1198,13 @@ class APlusPracticeApp(ctk.CTk):
         add_example("CSV", csv_text, "Copy CSV example")
         add_example("JSON", json_text, "Copy JSON example")
         add_example("PBQ JSON", pbq_json_text, "Copy PBQ examples")
-        ctk.CTkButton(dialog, text="Close", command=dialog.destroy, width=100).pack(
+        ctk.CTkButton(dialog, text=self.t("Close"), command=dialog.destroy, width=100).pack(
             anchor="e", padx=22, pady=(0, 18)
         )
 
     def open_question_manager(self):
         dialog = ctk.CTkToplevel(self)
-        dialog.title("Edit questions")
+        dialog.title(self.t("Edit questions"))
         dialog.geometry("900x720")
         dialog.minsize(680, 520)
         dialog.transient(self)
@@ -1088,7 +1212,7 @@ class APlusPracticeApp(ctk.CTk):
 
         ctk.CTkLabel(
             dialog,
-            text="Edit a question",
+            text=self.t("Edit a question"),
             font=ctk.CTkFont(family="Aptos Display", size=24, weight="bold"),
         ).pack(anchor="w", padx=22, pady=(18, 3))
 
@@ -1096,26 +1220,26 @@ class APlusPracticeApp(ctk.CTk):
         filters.pack(fill="x", padx=22, pady=(8, 6))
         search_entry = ctk.CTkEntry(
             filters,
-            placeholder_text="Search question, objective, domain, or ID",
+            placeholder_text=self.t("Search question, objective, domain, or ID"),
         )
         search_entry.pack(side="left", fill="x", expand=True, padx=(0, 10))
-        exam_var = ctk.StringVar(value="All exams")
+        exam_var = ctk.StringVar(value=self.t("All exams"))
         ctk.CTkOptionMenu(
             filters,
-            values=["All exams", "220-1201", "220-1202"],
+            values=[self.t("All exams"), "220-1201", "220-1202"],
             variable=exam_var,
             width=150,
             command=lambda *_: refresh_questions(),
         ).pack(side="right")
         ctk.CTkButton(
             filters,
-            text="Import",
+            text=self.t("Import"),
             width=100,
             command=lambda: self.import_questions_from_file(dialog, refresh_questions),
         ).pack(side="right", padx=(0, 8))
         format_link = ctk.CTkLabel(
             filters,
-            text="Format",
+            text=self.t("Format"),
             text_color="#67E8F9",
             font=ctk.CTkFont(family="Aptos Display", size=12, underline=True),
             cursor="hand2",
@@ -1148,8 +1272,12 @@ class APlusPracticeApp(ctk.CTk):
             question_id = question.get("id", "No ID")
             prompt = question.get("question", "")[:220]
             confirmed = messagebox.askyesno(
-                "Delete question",
-                f"Delete {question_id}?\n\n{prompt}\n\nThis cannot be undone.",
+                self.t("Delete question"),
+                self.t(
+                    "Delete {id}?\n\n{question}\n\nThis cannot be undone.",
+                    id=question_id,
+                    question=prompt,
+                ),
                 parent=dialog,
             )
             if not confirmed:
@@ -1170,7 +1298,7 @@ class APlusPracticeApp(ctk.CTk):
                     metadata = self.question_data.get("metadata") if isinstance(self.question_data, dict) else None
                     if isinstance(metadata, dict) and "total_questions" in metadata:
                         metadata["total_questions"] = len(self.bank)
-                messagebox.showerror("Could not delete question", str(error), parent=dialog)
+                messagebox.showerror(self.t("Could not delete question"), str(error), parent=dialog)
                 refresh_questions()
                 return
 
@@ -1178,8 +1306,12 @@ class APlusPracticeApp(ctk.CTk):
             self.populate_objective_options()
             refresh_questions()
             messagebox.showinfo(
-                "Question deleted",
-                f"Question {removed_question.get('id', question_id)} was deleted.",
+                self.t("Question deleted"),
+                self.t(
+                    "Question {id} {status}.",
+                    id=removed_question.get("id", question_id),
+                    status=self.t("deleted"),
+                ),
                 parent=dialog,
             )
 
@@ -1191,7 +1323,7 @@ class APlusPracticeApp(ctk.CTk):
             matches = [
                 question
                 for question in reversed(self.bank)
-                if (selected_exam == "All exams" or question.get("exam") == selected_exam)
+                if (selected_exam == self.t("All exams") or question.get("exam") == selected_exam)
                 and (
                     not query
                     or query
@@ -1202,8 +1334,8 @@ class APlusPracticeApp(ctk.CTk):
                 )
             ]
             result_count.configure(
-                text=f"{len(matches):,} matching questions"
-                + ("; showing the first 100" if len(matches) > 100 else "")
+                text=self.t("{count} matching questions", count=len(matches))
+                + (self.t("; showing the first 100") if len(matches) > 100 else "")
             )
             for question in matches[:100]:
                 row = ctk.CTkFrame(results_frame, corner_radius=8)
@@ -1228,7 +1360,7 @@ class APlusPracticeApp(ctk.CTk):
                 ).grid(row=0, column=0, sticky="ew", padx=(0, 8))
                 ctk.CTkButton(
                     actions,
-                    text="Delete",
+                    text=self.t("Delete"),
                     width=76,
                     height=34,
                     fg_color="#7F1D1D",
@@ -1238,13 +1370,13 @@ class APlusPracticeApp(ctk.CTk):
             if not matches:
                 ctk.CTkLabel(
                     results_frame,
-                    text="No questions match those filters.",
+                    text=self.t("No questions match those filters."),
                     text_color="#AFC1D8",
                 ).pack(anchor="w", padx=12, pady=16)
 
         search_entry.bind("<KeyRelease>", refresh_questions)
         refresh_questions()
-        ctk.CTkButton(dialog, text="Close", command=dialog.destroy, width=110).pack(
+        ctk.CTkButton(dialog, text=self.t("Close"), command=dialog.destroy, width=110).pack(
             anchor="e", padx=22, pady=(0, 18)
         )
 
@@ -1253,7 +1385,7 @@ class APlusPracticeApp(ctk.CTk):
     ):
         is_editing = existing_question is not None
         dialog = ctk.CTkToplevel(self)
-        dialog.title("Edit question" if is_editing else "Add a question")
+        dialog.title(self.t("Edit question") if is_editing else self.t("Add a question"))
         dialog.geometry("880x800")
         dialog.minsize(700, 620)
         dialog.transient(self)
@@ -1261,12 +1393,12 @@ class APlusPracticeApp(ctk.CTk):
 
         ctk.CTkLabel(
             dialog,
-            text="Edit a practice question" if is_editing else "Add a practice question",
+            text=self.t("Edit a practice question") if is_editing else self.t("Add a practice question"),
             font=ctk.CTkFont(family="Aptos Display", size=24, weight="bold"),
         ).pack(anchor="w", padx=22, pady=(18, 2))
         ctk.CTkLabel(
             dialog,
-            text="Questions are saved to your local question bank.",
+            text=self.t("Questions are saved to your local question bank."),
             text_color="#AFC1D8",
         ).pack(anchor="w", padx=22, pady=(0, 12))
 
@@ -1306,7 +1438,7 @@ class APlusPracticeApp(ctk.CTk):
             if domain_var.get() not in values:
                 domain_var.set(values[0])
 
-        add_field_label("Exam")
+        add_field_label(self.t("Exam"))
         ctk.CTkOptionMenu(
             form,
             values=metadata_exams,
@@ -1314,23 +1446,26 @@ class APlusPracticeApp(ctk.CTk):
             width=220,
             command=update_domain_options,
         ).pack(anchor="w", padx=6)
-        add_field_label("Domain")
+        add_field_label(self.t("Domain"))
         domain_menu = ctk.CTkOptionMenu(form, values=domain_values, variable=domain_var, width=360)
         domain_menu.pack(anchor="w", padx=6)
 
-        add_field_label("Objective")
-        objective_entry = ctk.CTkEntry(form, placeholder_text="For example: 3.2 Install and configure storage devices")
+        add_field_label(self.t("Objective"))
+        objective_entry = ctk.CTkEntry(
+            form,
+            placeholder_text=self.t("For example: 3.2 Install and configure storage devices"),
+        )
         objective_entry.pack(fill="x", padx=6)
         if is_editing:
             objective_entry.insert(0, existing_question.get("objective", ""))
 
-        add_field_label("Question")
+        add_field_label(self.t("Question"))
         question_box = ctk.CTkTextbox(form, height=105, wrap="word")
         question_box.pack(fill="x", padx=6)
         if is_editing:
             question_box.insert("1.0", existing_question.get("question", ""))
 
-        add_field_label("Question type")
+        add_field_label(self.t("Question type"))
         current_type = existing_question.get("type", "multiple_choice") if is_editing else "multiple_choice"
         question_type_var = ctk.StringVar(value=current_type)
         ctk.CTkOptionMenu(
@@ -1363,12 +1498,12 @@ class APlusPracticeApp(ctk.CTk):
         multiple_answers_var = ctk.BooleanVar(value=is_multi_select)
         ctk.CTkCheckBox(
             multiple_choice_frame,
-            text="Allow multiple correct answers",
+            text=self.t("Allow multiple correct answers"),
             variable=multiple_answers_var,
         ).pack(anchor="w", padx=6, pady=(0, 6))
         ctk.CTkLabel(
             multiple_choice_frame,
-            text="Answer choices",
+            text=self.t("Answer choices"),
             font=ctk.CTkFont(size=13, weight="bold"),
         ).pack(anchor="w", padx=6, pady=(10, 5))
         options_frame = ctk.CTkFrame(multiple_choice_frame, fg_color="transparent")
@@ -1392,12 +1527,15 @@ class APlusPracticeApp(ctk.CTk):
             row = ctk.CTkFrame(options_frame, fg_color="transparent")
             row.pack(fill="x", pady=3)
             ctk.CTkLabel(row, text=f"{chr(ord('A') + index)})", width=28).pack(side="left")
-            entry = ctk.CTkEntry(row, placeholder_text=f"Choice {chr(ord('A') + index)}")
+            entry = ctk.CTkEntry(
+                row,
+                placeholder_text=self.t("Choice {letter}", letter=chr(ord("A") + index)),
+            )
             entry.pack(side="left", fill="x", expand=True, padx=(0, 12))
             if value:
                 entry.insert(0, value)
             correct_var = ctk.BooleanVar(value=is_correct)
-            ctk.CTkCheckBox(row, text="Correct", variable=correct_var, width=90).pack(side="right")
+            ctk.CTkCheckBox(row, text=self.t("Correct"), variable=correct_var, width=90).pack(side="right")
             option_rows.append((row, entry, correct_var))
 
         def remove_option():
@@ -1410,8 +1548,8 @@ class APlusPracticeApp(ctk.CTk):
             add_option(value, letter in correct_letters)
         option_actions = ctk.CTkFrame(multiple_choice_frame, fg_color="transparent")
         option_actions.pack(anchor="w", padx=6, pady=(5, 0))
-        ctk.CTkButton(option_actions, text="Add choice", width=110, command=add_option).pack(side="left")
-        ctk.CTkButton(option_actions, text="Remove last", width=110, command=remove_option).pack(side="left", padx=8)
+        ctk.CTkButton(option_actions, text=self.t("Add choice"), width=110, command=add_option).pack(side="left")
+        ctk.CTkButton(option_actions, text=self.t("Remove last"), width=110, command=remove_option).pack(side="left", padx=8)
 
         pbq_frame = ctk.CTkFrame(answer_fields, fg_color="transparent")
         ordering_frame = ctk.CTkFrame(pbq_frame, fg_color="transparent")
@@ -1434,23 +1572,23 @@ class APlusPracticeApp(ctk.CTk):
         )
         ordering_items_box = add_pbq_text_field(
             ordering_frame,
-            "Items (one per line)",
+            self.t("Items (one per line)"),
             "\n".join(ordering_items_value),
         )
         ordering_answer_box = add_pbq_text_field(
             ordering_frame,
-            "Correct order (one item per line)",
+            self.t("Correct order (one item per line)"),
             "\n".join(ordering_answer_value),
         )
 
         left_items_value = existing_question.get("left_items", []) if is_editing else []
         right_items_value = existing_question.get("right_items", []) if is_editing else []
         matching_answer_value = existing_answer if current_type == "matching" and isinstance(existing_answer, dict) else {}
-        left_items_box = add_pbq_text_field(matching_frame, "Items to match (one per line)", "\n".join(left_items_value))
-        right_items_box = add_pbq_text_field(matching_frame, "Available matches (one per line)", "\n".join(right_items_value))
+        left_items_box = add_pbq_text_field(matching_frame, self.t("Items to match (one per line)"), "\n".join(left_items_value))
+        right_items_box = add_pbq_text_field(matching_frame, self.t("Available matches (one per line)"), "\n".join(right_items_value))
         matching_answer_box = add_pbq_text_field(
             matching_frame,
-            "Correct matches (one 'left item => right item' pair per line)",
+            self.t("Correct matches (one 'left item => right item' pair per line)"),
             "\n".join(f"{left} => {right}" for left, right in matching_answer_value.items()),
         )
 
@@ -1461,17 +1599,17 @@ class APlusPracticeApp(ctk.CTk):
         )
         drag_drop_items_box = add_pbq_text_field(
             drag_drop_frame,
-            "Draggable items (one per line)",
+            self.t("Draggable items (one per line)"),
             "\n".join(drag_drop_items_value),
         )
         drag_drop_targets_box = add_pbq_text_field(
             drag_drop_frame,
-            "Drop targets (one per line)",
+            self.t("Drop targets (one per line)"),
             "\n".join(drag_drop_targets_value),
         )
         drag_drop_answer_box = add_pbq_text_field(
             drag_drop_frame,
-            "Correct assignments (one 'item => target' pair per line)",
+            self.t("Correct assignments (one 'item => target' pair per line)"),
             "\n".join(f"{item} => {target}" for item, target in drag_drop_answer_value.items()),
         )
 
@@ -1495,7 +1633,7 @@ class APlusPracticeApp(ctk.CTk):
         question_type_var.trace_add("write", update_question_type_fields)
         update_question_type_fields()
 
-        add_field_label("Explanation (optional)")
+        add_field_label(self.t("Explanation (optional)"))
         explanation_box = ctk.CTkTextbox(form, height=80, wrap="word")
         explanation_box.pack(fill="x", padx=6, pady=(0, 8))
         if is_editing:
@@ -1518,7 +1656,11 @@ class APlusPracticeApp(ctk.CTk):
             objective = objective_entry.get().strip()
             prompt = question_box.get("1.0", "end").strip()
             if not objective or not prompt:
-                messagebox.showwarning("Question details needed", "Enter both an objective and a question.", parent=dialog)
+                messagebox.showwarning(
+                    self.t("Question details needed"),
+                    self.t("Enter both an objective and a question."),
+                    parent=dialog,
+                )
                 return
             exam = exam_var.get()
             question = {
@@ -1536,13 +1678,25 @@ class APlusPracticeApp(ctk.CTk):
                     index for index, (_, _, correct_var) in enumerate(option_rows) if correct_var.get()
                 ]
                 if any(not option for option in options):
-                    messagebox.showwarning("Incomplete choices", "Fill in every answer choice before saving.", parent=dialog)
+                    messagebox.showwarning(
+                        self.t("Incomplete choices"),
+                        self.t("Fill in every answer choice before saving."),
+                        parent=dialog,
+                    )
                     return
                 if not correct_indexes:
-                    messagebox.showwarning("Correct answer needed", "Mark at least one choice as correct.", parent=dialog)
+                    messagebox.showwarning(
+                        self.t("Correct answer needed"),
+                        self.t("Mark at least one choice as correct."),
+                        parent=dialog,
+                    )
                     return
                 if not multiple_answers_var.get() and len(correct_indexes) != 1:
-                    messagebox.showwarning("Choose one answer", "Mark exactly one correct choice, or enable multiple correct answers.", parent=dialog)
+                    messagebox.showwarning(
+                        self.t("Choose one answer"),
+                        self.t("Mark exactly one correct choice, or enable multiple correct answers."),
+                        parent=dialog,
+                    )
                     return
                 answer_letters = [chr(ord("A") + index) for index in correct_indexes]
                 question.update(
@@ -1603,7 +1757,7 @@ class APlusPracticeApp(ctk.CTk):
                 question = normalize_import_question(question, 1)
                 question["id"] = existing_question.get("id", "") if is_editing else ""
             except ValueError as error:
-                messagebox.showwarning("Invalid question", str(error), parent=dialog)
+                messagebox.showwarning(self.t("Invalid question"), str(error), parent=dialog)
                 return
 
             duplicate = find_duplicate_question(
@@ -1614,8 +1768,12 @@ class APlusPracticeApp(ctk.CTk):
             if duplicate is not None:
                 duplicate_id = duplicate.get("id", "an existing question")
                 messagebox.showwarning(
-                    "Duplicate question",
-                    f"This prompt already exists for {exam} (ID: {duplicate_id}).",
+                    self.t("Duplicate question"),
+                    self.t(
+                        "This prompt already exists for {exam} (ID: {id}).",
+                        exam=exam,
+                        id=duplicate_id,
+                    ),
                     parent=dialog,
                 )
                 return
@@ -1646,7 +1804,7 @@ class APlusPracticeApp(ctk.CTk):
                         pass
                 elif self.bank and self.bank[-1] is question:
                     self.bank.pop()
-                messagebox.showerror("Could not save question", str(error), parent=dialog)
+                messagebox.showerror(self.t("Could not save question"), str(error), parent=dialog)
                 return
 
             close_editor()
@@ -1654,15 +1812,19 @@ class APlusPracticeApp(ctk.CTk):
             self.populate_objective_options()
             status = "updated" if is_editing else "added"
             messagebox.showinfo(
-                "Question updated" if is_editing else "Question added",
-                f"Question {question['id']} {status}.",
+                self.t("Question updated") if is_editing else self.t("Question added"),
+                self.t(
+                    "Question {id} {status}.",
+                    id=question["id"],
+                    status=self.t(status),
+                ),
                 parent=return_to_manager or self,
             )
 
-        ctk.CTkButton(footer, text="Cancel", command=close_editor, width=110).pack(side="right")
+        ctk.CTkButton(footer, text=self.t("Cancel"), command=close_editor, width=110).pack(side="right")
         ctk.CTkButton(
             footer,
-            text="Save changes" if is_editing else "Save question",
+            text=self.t("Save changes") if is_editing else self.t("Save question"),
             command=save_question,
             width=150,
             fg_color="#0E7490",
@@ -1678,7 +1840,7 @@ class APlusPracticeApp(ctk.CTk):
         if self.objective_mode_var.get() == "official":
             labels = []
             selected_exam = self.exam_var.get()
-            if selected_exam == "Combined / Practice Both":
+            if selected_exam == self.t("Combined / Practice Both"):
                 exams = ["220-1201", "220-1202"]
             else:
                 exams = [selected_exam]
@@ -1686,7 +1848,7 @@ class APlusPracticeApp(ctk.CTk):
                 for domain in self.metadata.get(exam, {}).get("objective_domains", []):
                     labels.append(f"{exam} • {normalize_domain_name(domain)}")
             if not labels:
-                labels = ["No official domains available"]
+                labels = [self.t("No official domains available")]
             for label in labels:
                 row = ctk.CTkCheckBox(self.objective_options_frame, text=label, variable=ctk.BooleanVar(value=True), onvalue=True, offvalue=False)
                 row.pack(anchor="w", padx=14, pady=4)
@@ -1696,7 +1858,7 @@ class APlusPracticeApp(ctk.CTk):
 
         available = []
         selected_exam = self.exam_var.get()
-        exams = ["220-1201", "220-1202"] if selected_exam == "Combined / Practice Both" else [selected_exam]
+        exams = ["220-1201", "220-1202"] if selected_exam == self.t("Combined / Practice Both") else [selected_exam]
         for exam in exams:
             seen = set()
             for question in self.bank:
@@ -1708,7 +1870,7 @@ class APlusPracticeApp(ctk.CTk):
                     available.append(f"{exam} • {domain} • {objective}")
                     seen.add(objective)
         if not available:
-            available = ["No objectives available for this exam selection"]
+            available = [self.t("No objectives available for this exam selection")]
         for label in available:
             row = ctk.CTkCheckBox(self.objective_options_frame, text=label, variable=ctk.BooleanVar(value=True), onvalue=True, offvalue=False)
             row.pack(anchor="w", padx=14, pady=4)
@@ -1716,7 +1878,9 @@ class APlusPracticeApp(ctk.CTk):
         self.update_question_count_limits()
 
     def update_question_count_label(self, value):
-        self.question_count_value.configure(text=f"{int(value)} questions")
+        self.question_count_value.configure(
+            text=self.t("{count} questions", count=int(value))
+        )
 
     def update_question_count_limits(self):
         if not hasattr(self, "question_count_slider") or not hasattr(self, "question_count_var"):
@@ -1729,10 +1893,16 @@ class APlusPracticeApp(ctk.CTk):
         if current_value > max_questions:
             self.question_count_var.set(max_questions)
         if pool_size > 0:
-            self.pool_count_label.configure(text=f"Available in pool: {pool_size} questions")
+            self.pool_count_label.configure(
+                text=self.t("Available in pool: {count} questions", count=pool_size)
+            )
         else:
-            self.pool_count_label.configure(text="Available in pool: 0 questions")
-        self.question_count_value.configure(text=f"{int(self.question_count_var.get())} questions")
+            self.pool_count_label.configure(
+                text=self.t("Available in pool: {count} questions", count=0)
+            )
+        self.question_count_value.configure(
+            text=self.t("{count} questions", count=int(self.question_count_var.get()))
+        )
 
     def get_selected_objectives(self):
         selected = []
@@ -1743,7 +1913,7 @@ class APlusPracticeApp(ctk.CTk):
 
     def filtered_questions(self):
         selected_exam = self.exam_var.get()
-        exams = ["220-1201", "220-1202"] if selected_exam == "Combined / Practice Both" else [selected_exam]
+        exams = ["220-1201", "220-1202"] if selected_exam == self.t("Combined / Practice Both") else [selected_exam]
         selected_filters = self.get_selected_objectives()
 
         if not selected_filters:
@@ -1825,14 +1995,19 @@ class APlusPracticeApp(ctk.CTk):
     def start_exam(self):
         candidates = self.filtered_questions()
         if not candidates:
-            messagebox.showwarning("No Questions", "No question pool matches the selected filters.")
+            messagebox.showwarning(
+                self.t("No Questions"),
+                self.t("No question pool matches the selected filters."),
+            )
             return
 
         requested = int(self.question_count_var.get())
         if requested > len(candidates):
             requested = len(candidates)
             self.question_count_var.set(requested)
-            self.question_count_value.configure(text=f"{requested} questions")
+            self.question_count_value.configure(
+                text=self.t("{count} questions", count=requested)
+            )
 
         if self.objective_mode_var.get() == "official":
             chosen = self.select_weighted_questions(candidates, requested)
@@ -1842,7 +2017,10 @@ class APlusPracticeApp(ctk.CTk):
             chosen = chosen[:requested]
 
         if len(chosen) < 10:
-            messagebox.showwarning("Very Small Pool", "The current filters produced fewer than 10 questions. Consider selecting more exam objectives.")
+            messagebox.showwarning(
+                self.t("Very Small Pool"),
+                self.t("The current filters produced fewer than 10 questions. Consider selecting more exam objectives."),
+            )
 
         self.current_session = ExamSession(chosen, self.timer_var.get(), self.study_mode_var.get() == "study")
         self.show_exam_screen()
@@ -1871,7 +2049,7 @@ class APlusPracticeApp(ctk.CTk):
         top_bar = ctk.CTkFrame(self.exam_frame, fg_color="transparent")
         top_bar.pack(fill="x", padx=18, pady=(18, 12))
 
-        self.exam_title = ctk.CTkLabel(top_bar, text="Zohar's A+ Practice Prep  - BETA /  Practice Room", font=ctk.CTkFont(size=22, weight="bold"))
+        self.exam_title = ctk.CTkLabel(top_bar, text=f"Zohar's A+ Practice Prep  - BETA /  {self.t('Practice Room')}", font=ctk.CTkFont(size=22, weight="bold"))
         self.exam_title.pack(side="left")
 
         self.timer_label = ctk.CTkLabel(top_bar, text="--:--", font=ctk.CTkFont(size=18, weight="bold"), text_color="#FCD34D")
@@ -1884,17 +2062,17 @@ class APlusPracticeApp(ctk.CTk):
         palette_frame.pack(side="left", fill="y", padx=(0, 14))
         palette_frame.pack_propagate(False)
 
-        ctk.CTkLabel(palette_frame, text="Question Palette", font=ctk.CTkFont(size=16, weight="bold")).pack(anchor="w", padx=14, pady=(14, 8))
+        ctk.CTkLabel(palette_frame, text=self.t("Question Palette"), font=ctk.CTkFont(size=16, weight="bold")).pack(anchor="w", padx=14, pady=(14, 8))
         self.palette_container = ctk.CTkScrollableFrame(palette_frame, width=200, height=600)
         self.palette_container.pack(fill="both", expand=True, padx=12, pady=(0, 12))
 
         main_card = ctk.CTkFrame(content, corner_radius=18, border_width=1)
         main_card.pack(side="left", fill="both", expand=True)
 
-        self.progress_label = ctk.CTkLabel(main_card, text="Question 1 of 1", font=ctk.CTkFont(size=15, weight="bold"))
+        self.progress_label = ctk.CTkLabel(main_card, text=self.t("Question {current} of {total}", current=1, total=1), font=ctk.CTkFont(size=15, weight="bold"))
         self.progress_label.pack(anchor="w", padx=18, pady=(18, 10))
 
-        self.domain_label = ctk.CTkLabel(main_card, text="Domain: ", font=ctk.CTkFont(size=14, weight="bold"), text_color="#93C5FD")
+        self.domain_label = ctk.CTkLabel(main_card, text=self.t("Domain: {domain} • {objective}", domain="", objective=""), font=ctk.CTkFont(size=14, weight="bold"), text_color="#93C5FD")
         self.domain_label.pack(anchor="w", padx=18, pady=(0, 12))
 
         self.question_content_frame = ctk.CTkScrollableFrame(
@@ -1903,7 +2081,7 @@ class APlusPracticeApp(ctk.CTk):
         )
         self.question_content_frame.pack(fill="both", expand=True, padx=12)
 
-        self.question_label = ctk.CTkLabel(self.question_content_frame, text="Question text…", justify="left", wraplength=700, font=ctk.CTkFont(size=18, weight="bold"))
+        self.question_label = ctk.CTkLabel(self.question_content_frame, text=self.t("Question"), justify="left", wraplength=700, font=ctk.CTkFont(size=18, weight="bold"))
         self.question_label.pack(anchor="w", padx=18, pady=(0, 20))
 
         self.options_frame = ctk.CTkFrame(self.question_content_frame, fg_color="transparent")
@@ -1915,14 +2093,14 @@ class APlusPracticeApp(ctk.CTk):
         bottom_bar = ctk.CTkFrame(main_card, fg_color="transparent")
         bottom_bar.pack(fill="x", padx=18, pady=(18, 18))
 
-        ctk.CTkButton(bottom_bar, text="Previous", command=self.previous_question, width=120).pack(side="left")
-        self.flag_button = ctk.CTkButton(bottom_bar, text="Flag for Review", command=self.toggle_flag, width=160)
+        ctk.CTkButton(bottom_bar, text=self.t("Previous"), command=self.previous_question, width=120).pack(side="left")
+        self.flag_button = ctk.CTkButton(bottom_bar, text=self.t("Flag for Review"), command=self.toggle_flag, width=160)
         self.flag_button.pack(side="left", padx=12)
-        ctk.CTkButton(bottom_bar, text="Next", command=self.next_question, width=120).pack(side="right")
-        ctk.CTkButton(bottom_bar, text="Submit Exam", command=self.submit_exam, width=140).pack(side="right", padx=(0, 12))
+        ctk.CTkButton(bottom_bar, text=self.t("Next"), command=self.next_question, width=120).pack(side="right")
+        ctk.CTkButton(bottom_bar, text=self.t("Submit Exam"), command=self.submit_exam, width=140).pack(side="right", padx=(0, 12))
 
     def build_results_screen(self):
-        title = ctk.CTkLabel(self.results_frame, text="Zohar's A+ Practice Prep - BETA  /  Progress Review", font=ctk.CTkFont(size=26, weight="bold"))
+        title = ctk.CTkLabel(self.results_frame, text=f"Zohar's A+ Practice Prep - BETA  /  {self.t('Progress Review')}", font=ctk.CTkFont(size=26, weight="bold"))
         title.pack(anchor="w", padx=20, pady=(18, 8))
 
         summary = ctk.CTkFrame(self.results_frame, corner_radius=16, border_width=1)
@@ -1942,7 +2120,7 @@ class APlusPracticeApp(ctk.CTk):
 
         actions = ctk.CTkFrame(self.results_frame, fg_color="transparent")
         actions.pack(fill="x", padx=20, pady=(0, 16))
-        ctk.CTkButton(actions, text="Retake Exam", command=self.show_setup_screen, width=180).pack(side="right")
+        ctk.CTkButton(actions, text=self.t("Retake Exam"), command=self.show_setup_screen, width=180).pack(side="right")
 
     def render_question(self):
         if self.current_session is None:
@@ -1953,8 +2131,20 @@ class APlusPracticeApp(ctk.CTk):
             return
 
         self.question_content_frame._parent_canvas.yview_moveto(0)
-        self.progress_label.configure(text=f"Question {self.current_session.current_index + 1} of {self.current_session.total_questions}")
-        self.domain_label.configure(text=f"Domain: {question['domain']} • {question['objective']}")
+        self.progress_label.configure(
+            text=self.t(
+                "Question {current} of {total}",
+                current=self.current_session.current_index + 1,
+                total=self.current_session.total_questions,
+            )
+        )
+        self.domain_label.configure(
+            text=self.t(
+                "Domain: {domain} • {objective}",
+                domain=question["domain"],
+                objective=question["objective"],
+            )
+        )
         self.question_label.configure(text=question["question"], width=680)
 
         for child in self.options_frame.winfo_children():
@@ -2026,7 +2216,11 @@ class APlusPracticeApp(ctk.CTk):
         elif self.feedback_label is not None:
             self.feedback_label.configure(text="")
 
-        self.flag_button.configure(text="Unflag" if self.current_session.is_flagged(self.current_session.current_index) else "Flag for Review")
+        self.flag_button.configure(
+            text=self.t("Unflag")
+            if self.current_session.is_flagged(self.current_session.current_index)
+            else self.t("Flag for Review")
+        )
         self.update_palette()
         self.update_timer_display()
 
@@ -2034,7 +2228,7 @@ class APlusPracticeApp(ctk.CTk):
         ordering = list(selected_answer) if isinstance(selected_answer, list) else list(question["items"])
         ctk.CTkLabel(
             self.options_frame,
-            text="Arrange the items in the correct order using the arrow buttons.",
+            text=self.t("Arrange the items in the correct order using the arrow buttons."),
             text_color="#AFC1D8",
         ).pack(anchor="w", pady=(0, 8))
         rows = ctk.CTkFrame(self.options_frame, fg_color="transparent")
@@ -2081,7 +2275,7 @@ class APlusPracticeApp(ctk.CTk):
         matching_controls = []
         ctk.CTkLabel(
             self.options_frame,
-            text="Match each item on the left with one item on the right.",
+            text=self.t("Match each item on the left with one item on the right."),
             text_color="#AFC1D8",
         ).pack(anchor="w", pady=(0, 8))
         for left_item in question["left_items"]:
@@ -2089,10 +2283,10 @@ class APlusPracticeApp(ctk.CTk):
             row.pack(fill="x", pady=4)
             ctk.CTkLabel(row, text=left_item, anchor="w", width=230).pack(side="left", padx=(4, 12))
             chosen = matches.get(left_item, "")
-            variable = ctk.StringVar(value=chosen or "Choose a match")
+            variable = ctk.StringVar(value=chosen or self.t("Choose a match"))
             menu = ctk.CTkOptionMenu(
                 row,
-                values=["Choose a match", *question["right_items"]],
+                values=[self.t("Choose a match"), *question["right_items"]],
                 variable=variable,
                 command=lambda value, selected=left_item: record_match(selected, value),
                 width=280,
@@ -2102,7 +2296,7 @@ class APlusPracticeApp(ctk.CTk):
         self.option_buttons.extend(menu for _, menu, _ in matching_controls)
 
         def record_match(left_item, right_item):
-            if right_item == "Choose a match":
+            if right_item == self.t("Choose a match"):
                 matches.pop(left_item, None)
             else:
                 matches[left_item] = right_item
@@ -2113,9 +2307,9 @@ class APlusPracticeApp(ctk.CTk):
                     for item in question["right_items"]
                     if item not in used_by_others or item == matches.get(selected_left)
                 ]
-                menu.configure(values=["Choose a match", *available])
+                menu.configure(values=[self.t("Choose a match"), *available])
                 if not variable.get() or variable.get() not in available:
-                    variable.set("Choose a match")
+                    variable.set(self.t("Choose a match"))
             self.current_session.record_answer(dict(matches))
             if self.current_session.study_mode and len(matches) == len(question["left_items"]):
                 self.show_study_feedback(question, matches, disable_controls=False)
@@ -2127,7 +2321,7 @@ class APlusPracticeApp(ctk.CTk):
         assignments = dict(selected_answer) if isinstance(selected_answer, dict) else {}
         ctk.CTkLabel(
             self.options_frame,
-            text="Drag each item into its target. Drag an item back to Available items to undo.",
+            text=self.t("Drag each item into its target. Drag an item back to Available items to undo."),
             text_color="#AFC1D8",
             justify="left",
         ).pack(anchor="w", pady=(0, 8))
@@ -2156,7 +2350,7 @@ class APlusPracticeApp(ctk.CTk):
         zone_frames[None] = available_zone
         ctk.CTkLabel(
             available_zone,
-            text="Available items",
+            text=self.t("Available items"),
             font=ctk.CTkFont(size=14, weight="bold"),
         ).pack(anchor="w", padx=10, pady=(8, 4))
 
@@ -2217,7 +2411,7 @@ class APlusPracticeApp(ctk.CTk):
 
                 def start_drag(event, selected=item):
                     drag_state["item"] = selected
-                    drag_status.configure(text=f"Dragging: {selected}")
+                    drag_status.configure(text=self.t("Dragging: {item}", item=selected))
                     event.widget.configure(fg_color="#2563EB")
 
                 def move_drag(event):
@@ -2228,11 +2422,11 @@ class APlusPracticeApp(ctk.CTk):
                         )
                     selected = drag_state["item"]
                     if selected_target is outside_zones:
-                        drag_status.configure(text=f"Dragging: {selected}")
+                        drag_status.configure(text=self.t("Dragging: {item}", item=selected))
                     elif selected_target is None:
-                        drag_status.configure(text=f"Drop {selected} back into Available items")
+                        drag_status.configure(text=self.t("Drop {item} back into Available items", item=selected))
                     else:
-                        drag_status.configure(text=f"Drop {selected} into {selected_target}")
+                        drag_status.configure(text=self.t("Drop {item} into {target}", item=selected, target=selected_target))
 
                 def finish_drag(event, selected=item):
                     target = find_drop_zone(event.x_root, event.y_root)
@@ -2304,28 +2498,38 @@ class APlusPracticeApp(ctk.CTk):
             expected = "\n".join(
                 f"{index + 1}. {item}" for index, item in enumerate(question["answer"])
             )
-            result = "Correct" if is_correct else f"Incorrect. Correct order:\n{expected}"
+            result = self.t("Correct") if is_correct else self.t(
+                "Incorrect. Correct order:\n{answer}", answer=expected
+            )
         elif question_type == "matching":
             is_correct = ExamSession.is_response_correct(question, selected)
             expected = "\n".join(
                 f"{left} → {right}" for left, right in question["answer"].items()
             )
-            result = "Correct" if is_correct else f"Incorrect. Correct matches:\n{expected}"
+            result = self.t("Correct") if is_correct else self.t(
+                "Incorrect. Correct matches:\n{answer}", answer=expected
+            )
         elif question_type == "drag_drop":
             is_correct = ExamSession.is_response_correct(question, selected)
             expected = "\n".join(
                 f"{item} → {target}" for item, target in question["answer"].items()
             )
-            result = "Correct" if is_correct else f"Incorrect. Correct assignments:\n{expected}"
+            result = self.t("Correct") if is_correct else self.t(
+                "Incorrect. Correct assignments:\n{answer}", answer=expected
+            )
         elif question.get("multi_select"):
             correct_answers = ExamSession.normalize_answer_set(question["answer"])
             chosen_answers = ExamSession.normalize_answer_set(selected)
             is_correct = chosen_answers == correct_answers
             expected_label = ", ".join(sorted(correct_answers)) if correct_answers else "None"
-            result = "Correct" if is_correct else f"Incorrect. Correct answer(s): {expected_label}"
+            result = self.t("Correct") if is_correct else self.t(
+                "Incorrect. Correct answer(s): {answer}", answer=expected_label
+            )
         else:
             is_correct = ExamSession.answer_letter(selected) == ExamSession.answer_letter(question["answer"])
-            result = "Correct" if is_correct else f"Incorrect. Correct answer: {question['answer']}"
+            result = self.t("Correct") if is_correct else self.t(
+                "Incorrect. Correct answer: {answer}", answer=question["answer"]
+            )
         color = "#86EFAC" if is_correct else "#FCA5A5"
         self.feedback_label.configure(text=f"{result}\n{question['explanation']}", text_color=color)
         if disable_controls:
@@ -2337,7 +2541,9 @@ class APlusPracticeApp(ctk.CTk):
             return
         flagged = self.current_session.is_flagged(self.current_session.current_index)
         self.current_session.mark_flagged(not flagged)
-        self.flag_button.configure(text="Unflag" if not flagged else "Flag for Review")
+        self.flag_button.configure(
+            text=self.t("Unflag") if not flagged else self.t("Flag for Review")
+        )
         self.update_palette()
 
     def next_question(self):
@@ -2378,7 +2584,7 @@ class APlusPracticeApp(ctk.CTk):
 
             btn = ctk.CTkButton(
                 self.palette_container,
-                text=f"{idx + 1} {state}",
+                text=f"{idx + 1} {self.t(state)}",
                 width=165,
                 height=26,
                 fg_color=color,
@@ -2399,7 +2605,7 @@ class APlusPracticeApp(ctk.CTk):
         if self.current_session is None:
             return
         if self.current_session.timer_mode == "untimed":
-            self.timer_label.configure(text="Untimed")
+            self.timer_label.configure(text=self.t("Untimed"))
             return
 
         self.timer_after_id = self.after(1000, self.tick_timer)
@@ -2431,7 +2637,7 @@ class APlusPracticeApp(ctk.CTk):
         if self.current_session is None:
             return
         if self.current_session.timer_mode == "untimed":
-            self.timer_label.configure(text="Untimed")
+            self.timer_label.configure(text=self.t("Untimed"))
             return
 
         remaining = self.current_session.remaining_seconds
@@ -2457,19 +2663,40 @@ class APlusPracticeApp(ctk.CTk):
             return
         results = self.last_results
         exam_label = self.exam_var.get()
-        threshold = 675 if exam_label in ("220-1201", "Combined / Practice Both") else 700
+        threshold = 675 if exam_label in ("220-1201", self.t("Combined / Practice Both")) else 700
         passed = results["scaled_score"] >= threshold
 
-        pass_text = "PASS" if passed else "FAIL"
-        self.summary_label.configure(text=f"{pass_text} • {results['correct']} / {results['total']} correct")
-        self.score_label.configure(text=f"Scaled score: {results['scaled_score']} | Percent correct: {results['raw_percent']:.1f}% | Exam: {exam_label} | Pass threshold: {threshold}")
+        pass_text = self.t("PASS") if passed else self.t("FAIL")
+        self.summary_label.configure(
+            text=self.t(
+                "{status} • {correct} / {total} correct",
+                status=pass_text,
+                correct=results["correct"],
+                total=results["total"],
+            )
+        )
+        self.score_label.configure(
+            text=self.t(
+                "Scaled score: {score} | Percent correct: {percent:.1f}% | Exam: {exam} | Pass threshold: {threshold}",
+                score=results["scaled_score"],
+                percent=results["raw_percent"],
+                exam=exam_label,
+                threshold=threshold,
+            )
+        )
         self.summary_label.configure(text_color="#86EFAC" if passed else "#FCA5A5")
 
         objective_results = results.get("objective_results", {})
         study_report = results.get("study_report", [])
         if study_report:
             summary_lines = [
-                f"• {entry['objective']}: {entry['correct']} / {entry['total']} correct ({entry['percent']:.1f}%)"
+                self.t(
+                    "• {objective}: {correct} / {total} correct ({percent:.1f}%)",
+                    objective=entry["objective"],
+                    correct=entry["correct"],
+                    total=entry["total"],
+                    percent=entry["percent"],
+                )
                 for entry in study_report
             ]
             primary_objective = study_report[0]["objective"]
@@ -2478,11 +2705,20 @@ class APlusPracticeApp(ctk.CTk):
             primary_percent = study_report[0]["percent"]
             self.recommendation_label.configure(
                 text=(
-                    f"Recommended focus: {primary_objective}\n"
-                    f"You scored {primary_score} / {primary_total} ({primary_percent:.1f}%).\n"
-                    "Study report:\n"
+                    self.t("Recommended focus: {objective}", objective=primary_objective)
+                    + "\n"
+                    + self.t(
+                        "You scored {correct} / {total} ({percent:.1f}%).",
+                        correct=primary_score,
+                        total=primary_total,
+                        percent=primary_percent,
+                    )
+                    + "\n"
+                    + self.t("Study report:")
+                    + "\n"
                     + "\n".join(summary_lines)
-                    + "\nReview the lowest-scoring objectives above before your next exam."
+                    + "\n"
+                    + self.t("Review the lowest-scoring objectives above before your next exam.")
                 ),
                 text_color="#FCD34D",
             )
@@ -2494,14 +2730,24 @@ class APlusPracticeApp(ctk.CTk):
             weakest_percent = (weakest_stats["correct"] / weakest_stats["total"]) * 100
             self.recommendation_label.configure(
                 text=(
-                    f"Recommended focus: {weakest_objective}\n"
-                    f"You scored {weakest_stats['correct']} / {weakest_stats['total']} ({weakest_percent:.1f}%). "
-                    "Review this objective and practice it again before your next exam."
+                    self.t("Recommended focus: {objective}", objective=weakest_objective)
+                    + "\n"
+                    + self.t(
+                        "You scored {correct} / {total} ({percent:.1f}%).",
+                        correct=weakest_stats["correct"],
+                        total=weakest_stats["total"],
+                        percent=weakest_percent,
+                    )
+                    + " "
+                    + self.t("Review this objective and practice it again before your next exam.")
                 ),
                 text_color="#FCD34D",
             )
         else:
-            self.recommendation_label.configure(text="Recommended focus: No objective data available.", text_color="#FCD34D")
+            self.recommendation_label.configure(
+                text=self.t("Recommended focus: No objective data available."),
+                text_color="#FCD34D",
+            )
 
         for child in self.breakdown_panel.winfo_children():
             child.destroy()
@@ -2513,7 +2759,7 @@ class APlusPracticeApp(ctk.CTk):
             domain_rows.append((domain, percent, stats["correct"], total))
 
         if not domain_rows:
-            domain_rows = [("No objective data", 0, 0, 0)]
+            domain_rows = [(self.t("No objective data"), 0, 0, 0)]
 
         for domain, percent, correct, total in domain_rows:
             row = ctk.CTkFrame(self.breakdown_panel, corner_radius=12, border_width=1, fg_color="#111827")
@@ -2522,29 +2768,45 @@ class APlusPracticeApp(ctk.CTk):
             progress = ctk.CTkProgressBar(row, mode="determinate", width=420)
             progress.set(max(0.0, min(1.0, percent / 100)))
             progress.pack(anchor="w", padx=12, pady=(0, 8))
-            ctk.CTkLabel(row, text=f"{correct} / {total} correct ({percent:.1f}%)", font=ctk.CTkFont(size=12)).pack(anchor="w", padx=12, pady=(0, 10))
+            ctk.CTkLabel(
+                row,
+                text=self.t(
+                    "{correct} / {total} correct ({percent:.1f}%)",
+                    correct=correct,
+                    total=total,
+                    percent=percent,
+                ),
+                font=ctk.CTkFont(size=12),
+            ).pack(anchor="w", padx=12, pady=(0, 10))
 
         review_frame = ctk.CTkFrame(self.breakdown_panel, corner_radius=12, border_width=1, fg_color="#111827")
         review_frame.pack(fill="x", padx=10, pady=14)
-        ctk.CTkLabel(review_frame, text="Review Answers", font=ctk.CTkFont(size=16, weight="bold")).pack(anchor="w", padx=12, pady=(10, 8))
+        ctk.CTkLabel(review_frame, text=self.t("Review Answers"), font=ctk.CTkFont(size=16, weight="bold")).pack(anchor="w", padx=12, pady=(10, 8))
         for index, item in enumerate(results["details"], start=1):
             q = item["question"]
             selected = self.format_review_response(q, item["selected"])
             correct = self.format_review_response(q, item["correct"])
-            status = "Correct" if item["is_correct"] else "Incorrect"
+            status = self.t("Correct") if item["is_correct"] else self.t("Incorrect")
             card = ctk.CTkFrame(review_frame, corner_radius=12, border_width=1, fg_color="#0F172A")
             card.pack(fill="x", padx=12, pady=8)
             ctk.CTkLabel(
                 card,
-                text=f"Question {index}: {status}\n{q['question']}\n\nYour answer: {selected}\nCorrect answer: {correct}\n\nExplanation: {q['explanation']}",
+                text=self.t(
+                    "Question {index}: {status}\n{question}\n\nYour answer: {selected}\nCorrect answer: {correct}\n\nExplanation: {explanation}",
+                    index=index,
+                    status=status,
+                    question=q["question"],
+                    selected=selected,
+                    correct=correct,
+                    explanation=q["explanation"],
+                ),
                 justify="left",
                 wraplength=1000,
             ).pack(anchor="w", padx=12, pady=12)
 
-    @staticmethod
-    def format_review_response(question, response):
+    def format_review_response(self, question, response):
         if response in (None, "", [], {}):
-            return "No answer selected"
+            return self.t("No answer selected")
         question_type = question.get("type", "multiple_choice")
         if question_type == "ordering":
             return "\n".join(
