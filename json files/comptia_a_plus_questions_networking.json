@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Devices",
+      "id": "1201-BANK-NETWORKING-001",
       "question": "Which network device operates primarily at Layer 2 of the OSI model and uses MAC addresses to forward frames only to the port connected to the destination device?",
       "options": [
         "A) Hub",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Routing and Switching",
+      "id": "1201-BANK-NETWORKING-002",
       "question": "An administrator wants to segment a physical switch into multiple isolated virtual networks to separate departmental traffic without buying extra hardware. What feature should be configured?",
       "options": [
         "A) VLAN (Virtual Local Area Network)",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 Network Addressing",
+      "id": "1201-BANK-NETWORKING-003",
       "question": "A user runs ipconfig and sees an IP address of 169.254.10.5 on their workstation, and they cannot reach the internet or local file shares. What does this address indicate?",
       "options": [
         "A) The computer has successfully connected to the default gateway.",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-004",
       "question": "A technician receives a ticket stating that users can successfully ping external IP addresses like 8.8.8.8, but web browsers cannot load websites by domain name (e.g., www.comptia.org). Which troubleshooting step or tool should be used FIRST?",
       "options": [
         "A) Verify the default gateway configuration using ipconfig /all.",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-005",
       "question": "Which of the following UTP copper cable categories officially supports 10 Gbps speeds up to 100 meters while mitigating alien crosstalk?",
       "options": [
         "A) Cat 5",
@@ -89,6 +94,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-006",
       "question": "What type of tool is required to permanently attach an RJ45 modular connector onto the end of a twisted-pair network cable?",
       "options": [
         "A) Punchdown tool",
@@ -106,6 +112,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 Network Services",
+      "id": "1201-BANK-NETWORKING-007",
       "question": "Which network service automatically assigns IP addresses, subnet masks, default gateways, and DNS server addresses to client devices upon booting?",
       "options": [
         "A) DNS",
@@ -123,6 +130,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-008",
       "question": "A technician needs to check the complete TCP/IP configuration details on a Windows workstation, including the physical MAC address, DHCP server IP, and DNS servers. Which command should be run?",
       "options": [
         "A) ping /all",
@@ -140,6 +148,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Devices",
+      "id": "1201-BANK-NETWORKING-009",
       "question": "Which networking device operates at Layer 3 (Network layer) of the OSI model to forward packets between different IP subnets?",
       "options": [
         "A) Layer 2 Switch",
@@ -157,6 +166,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Routing and Switching",
+      "id": "1201-BANK-NETWORKING-010",
       "question": "What is the primary function of Network Address Translation (NAT) on a SOHO router?",
       "options": [
         "A) Translates private internal IP addresses into a single public IP address for internet access.",
@@ -174,6 +184,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-011",
       "question": "A network administrator wants to view active network connections, listening ports, and protocol statistics on a Windows server. Which command-line utility should be used?",
       "options": [
         "A) netstat",
@@ -191,6 +202,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Wireless Networking",
+      "id": "1201-BANK-NETWORKING-012",
       "question": "A wireless network in an office building is experiencing severe interference because multiple nearby access points are broadcasting on overlapping channels. Which Wi-Fi channels on the 2.4 GHz band are completely non-overlapping?",
       "options": [
         "A) Channels 1, 6, and 11",
@@ -208,6 +220,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-013",
       "question": "A technician needs to trace the exact path and router hops a packet takes from a local computer to a remote destination across the internet. Which Windows command tool is designed for this?",
       "options": [
         "A) ping",
@@ -225,6 +238,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-014",
       "question": "Which tool is used to punch down solid copper wire into 110-block wall jacks or patch panels while simultaneously trimming excess wire?",
       "options": [
         "A) Crimper",
@@ -242,6 +256,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Wireless Networking",
+      "id": "1201-BANK-NETWORKING-015",
       "question": "Which wireless security protocol introduced robust encryption via CCMP/AES and solved the critical vulnerabilities of legacy WEP?",
       "options": [
         "A) WEP",
@@ -259,6 +274,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-016",
       "question": "An employee reports intermittent network drops and slow connection speeds. The technician suspects physical cable damage or excessive length within a drop-ceiling. Which specialized diagnostic tool can measure cable length and locate physical breaks or faults (TDR)?",
       "options": [
         "A) Tone generator and probe",
@@ -276,6 +292,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-017",
       "question": "What type of optical fiber connector features a push-pull latching mechanism and is widely used in modern high-density data center networking?",
       "options": [
         "A) SC",
@@ -293,6 +310,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-018",
       "question": "A technician is trying to locate an unidentified network cable drop running into a crowded patch panel in the telecommunications closet. Which tool combination should be used?",
       "options": [
         "A) Multimeter and loopback plug",
@@ -310,6 +328,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Types",
+      "id": "1201-BANK-NETWORKING-019",
       "question": "Which network topology connects all devices to a central switch or hub, such that if one cable fails, only that specific device is disconnected from the network?",
       "options": [
         "A) Bus topology",
@@ -327,6 +346,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-020",
       "question": "A computer's network interface card shows link lights, but the user cannot communicate with any other devices on the local subnet. The technician wants to check the local ARP table to see if the MAC address of the default gateway is resolved. Which command should be used?",
       "options": [
         "A) arp -a",
@@ -344,6 +364,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Wireless Networking",
+      "id": "1201-BANK-NETWORKING-021",
       "question": "An enterprise wireless network needs to authenticate individual users against an Active Directory database using 802.1X instead of sharing a single pre-shared key (PSK). Which security mode should be configured?",
       "options": [
         "A) WPA2/WPA3-Personal",
@@ -361,6 +382,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-022",
       "question": "Why is Shielded Twisted Pair (STP) cable used instead of Unshielded Twisted Pair (UTP) in industrial environments?",
       "options": [
         "A) STP supports significantly longer unrepeated distance limits.",
@@ -378,6 +400,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-023",
       "question": "A technician needs to manually clear the local DNS resolver cache on a Windows workstation after updating server records. Which command should be executed?",
       "options": [
         "A) ipconfig /release",
@@ -395,6 +418,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 Network Services",
+      "id": "1201-BANK-NETWORKING-024",
       "question": "What is the primary purpose of a DNS (Domain Name System) server in an IP network?",
       "options": [
         "A) Translates human-readable domain names into numeric IP addresses.",
@@ -412,6 +436,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Types",
+      "id": "1201-BANK-NETWORKING-025",
       "question": "Which networking architecture connects multiple computers and peripherals within a single room, home, or office building?",
       "options": [
         "A) WAN",
@@ -429,6 +454,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-026",
       "question": "A technician tests a newly terminated patch cable with a basic continuity cable tester and notices that the LED for Pin 3 does not light up on the remote end. What type of cable fault does this indicate?",
       "options": [
         "A) Short circuit",
@@ -446,6 +472,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Wireless Networking",
+      "id": "1201-BANK-NETWORKING-027",
       "question": "Which wireless antenna type focuses radio frequency energy into a tight, highly directional beam, making it ideal for point-to-point bridges between two buildings?",
       "options": [
         "A) Omnidirectional antenna",
@@ -463,6 +490,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Devices",
+      "id": "1201-BANK-NETWORKING-028",
       "question": "Which networking device is used to connect completely different network architectures (such as linking a local Ethernet network to an ISP's fiber optic line)?",
       "options": [
         "A) Media converter",
@@ -480,6 +508,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-029",
       "question": "A user complains that their workstation loses connection to the network whenever someone passes by a specific cable run. Upon inspection, the RJ45 plastic locking tab is broken off, causing the plug to wiggle loose. What is the best and most permanent fix?",
       "options": [
         "A) Secure the connector with electrical tape.",
@@ -497,6 +526,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 Network Services",
+      "id": "1201-BANK-NETWORKING-030",
       "question": "Which protocol is used by network devices to synchronize their system clocks with a centralized time server over UDP Port 123?",
       "options": [
         "A) DHCP",
@@ -514,6 +544,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-031",
       "question": "What is the primary advantage of single-mode fiber optic cable over multi-mode fiber optic cable?",
       "options": [
         "A) Single-mode uses cheaper LED transmitters.",
@@ -531,6 +562,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-032",
       "question": "A technician needs to test continuous connectivity to a gateway IP address (192.168.1.1) from a Windows command prompt without stopping until manually interrupted. Which command switch should be used?",
       "options": [
         "A) ping -n 192.168.1.1",
@@ -548,6 +580,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Routing and Switching",
+      "id": "1201-BANK-NETWORKING-033",
       "question": "What network device feature allows an administrator to mirror all incoming and outgoing traffic from a specific switch port to a diagnostic port for packet analysis?",
       "options": [
         "A) Port Forwarding",
@@ -565,6 +598,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 Network Services",
+      "id": "1201-BANK-NETWORKING-034",
       "question": "Which protocol is used by network management systems to monitor, configure, and gather statistics from network devices such as routers and switches?",
       "options": [
         "A) SNMP (Simple Network Management Protocol)",
@@ -582,6 +616,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-035",
       "question": "A technician sets up a new SOHO wireless router, but wireless devices cannot connect to the internet. Wired computers connected to the router work fine. Upon checking the wireless settings, the technician notices that MAC filtering is enabled and only specific pre-registered devices are allowed. What troubleshooting step should be taken?",
       "options": [
         "A) Replace the wireless router antenna.",
@@ -599,6 +634,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-036",
       "question": "Which networking standard defines Power over Ethernet (PoE), supplying electrical power alongside data over twisted-pair copper cabling to devices like IP cameras and access points?",
       "options": [
         "A) IEEE 802.3af / 802.3at",
@@ -616,6 +652,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-037",
       "question": "A user reports that their corporate laptop can access local file shares while docked in the office, but when they take the laptop home, web pages fail to load. The technician checks the IP settings and notes a static IP address and manual DNS server configured for the office subnet. What is the solution?",
       "options": [
         "A) Replace the home Wi-Fi router.",
@@ -633,6 +670,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Types",
+      "id": "1201-BANK-NETWORKING-038",
       "question": "Which expansive network type spans multiple cities, countries, or global regions, connecting disparate LANs together?",
       "options": [
         "A) LAN",
@@ -650,6 +688,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-039",
       "question": "A technician connects a network cable to a wall jack, but neither the link LED nor the activity LED on the PC's network card lights up at all. What should the technician check FIRST?",
       "options": [
         "A) Verify if both ends of the patch cable are securely plugged into the workstation and the active switch port.",
@@ -667,6 +706,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Wireless Networking",
+      "id": "1201-BANK-NETWORKING-040",
       "question": "What is the primary function of a wireless access point (WAP) in a corporate network infrastructure?",
       "options": [
         "A) Bridges wireless clients onto the wired Ethernet local area network.",
@@ -684,6 +724,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-041",
       "question": "An administrator wants to query a specific DNS server to resolve a host record and troubleshoot name resolution problems interactively. Which command-line tool should be launched?",
       "options": [
         "A) ping",
@@ -701,6 +742,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-042",
       "question": "Which coaxial cable type is commonly used for broadband cable internet and cable television (CATV) installations, terminating with F-type connectors?",
       "options": [
         "A) RG-58",
@@ -718,6 +760,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-043",
       "question": "A user states that their internet connection is extremely slow and web pages time out frequently. The technician runs a ping test to 8.8.8.8 and notices high latency spikes and 30% packet loss. What is the most likely cause?",
       "options": [
         "A) Corrupt web browser cache.",
@@ -735,6 +778,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Types",
+      "id": "1201-BANK-NETWORKING-044",
       "question": "Which personal-scale network technology connects wireless peripherals such as Bluetooth mice, keyboards, and headsets to a smartphone or laptop?",
       "options": [
         "A) LAN",
@@ -752,6 +796,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-045",
       "question": "A technician replaces a faulty network switch in a small office. After reconnection, computers cannot communicate with each other. The technician checks the switch and notices the link lights are off. What should the technician verify NEXT?",
       "options": [
         "A) Verify that the switch is powered on and the main uplink cable from the router is connected.",
@@ -769,6 +814,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Routing and Switching",
+      "id": "1201-BANK-NETWORKING-046",
       "question": "What is the primary purpose of configuring port security on an enterprise network switch?",
       "options": [
         "A) Restricts access on a switch port by limiting which MAC addresses are allowed to connect.",
@@ -786,6 +832,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting NetworkIssues",
+      "id": "1201-BANK-NETWORKING-047",
       "question": "A user reports that they cannot access a shared printer on the network. Other users can print without issue. The technician verifies the printer is online and pings its IP address successfully. What is the most likely cause of the issue on this user's machine?",
       "options": [
         "A) The network switch is offline.",
@@ -803,6 +850,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-NETWORKING-048",
       "question": "When terminating a UTP Ethernet cable with RJ45 connectors according to standard TIA/568B, what are the exact pin 1 and pin 2 wire color standards?",
       "options": [
         "A) White/Orange, Orange",
@@ -820,6 +868,7 @@
       "exam": "220-1201",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1201-BANK-NETWORKING-049",
       "question": "A network administrator needs to release an old IP lease and request a fresh IP address from the DHCP server on a Windows computer. Which command sequence should be executed?",
       "options": [
         "A) ipconfig /flushdns then ipconfig /registerdns",
@@ -837,6 +886,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Wireless Networking",
+      "id": "1201-BANK-NETWORKING-050",
       "question": "Which wireless standard operates exclusively in the 6 GHz frequency band to deliver ultra-high throughput and minimal interference?",
       "options": [
         "A) 802.11n (Wi-Fi 4)",

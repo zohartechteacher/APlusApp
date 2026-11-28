@@ -1,6 +1,14 @@
 {
+  "metadata": {
+    "generated_date": "2026-11-28",
+    "version": "1.0",
+    "author": "Zohar",
+    "source_objective": "3.2 Given a scenario, install and configure storage devices.",
+    "total_questions": 50
+  },
   "questions": [
     {
+      "id": "1201-3.2-RAID-001",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -18,6 +26,7 @@
       "explanation": "RAID 0 (Disk Striping) distributes data across two or more disks without parity or mirroring, providing maximum read/write performance and 100% usable capacity, but zero fault tolerance."
     },
     {
+      "id": "1201-3.2-RAID-002",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -35,6 +44,7 @@
       "explanation": "RAID 1 (Disk Mirroring) duplicates data across a minimum of two disks, providing full redundancy against a single drive failure with a 50% storage overhead."
     },
     {
+      "id": "1201-3.2-RAID-003",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -52,6 +62,7 @@
       "explanation": "RAID 5 uses distributed parity and reserves the capacity equivalent of one drive for fault tolerance. Usable capacity formula is (N - 1) * Drive Capacity = (4 - 1) * 4TB = 12TB."
     },
     {
+      "id": "1201-3.2-RAID-004",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -69,6 +80,7 @@
       "explanation": "RAID 10 (RAID 1+0) combines disk mirroring (RAID 1) and disk striping (RAID 0), delivering high read/write speed alongside robust fault tolerance."
     },
     {
+      "id": "1201-3.2-RAID-005",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -86,6 +98,7 @@
       "explanation": "RAID 10 requires a minimum of four disks (two striped pairs of mirrored disks)."
     },
     {
+      "id": "1201-3.2-RAID-006",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -103,6 +116,7 @@
       "explanation": "RAID 5 requires a minimum of three disks to distribute data striping and parity information across all member drives."
     },
     {
+      "id": "1201-3.2-RAID-007",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -120,6 +134,7 @@
       "explanation": "RAID 10 mirrors data across pairs of drives, resulting in 50% capacity efficiency. Four 2TB drives total 8TB raw capacity, yielding 4TB of usable storage."
     },
     {
+      "id": "1201-3.2-RAID-008",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -137,6 +152,7 @@
       "explanation": "Because RAID 0 lacks parity or mirroring, the failure of any single drive results in complete array failure and total loss of all stored data."
     },
     {
+      "id": "1201-3.2-RAID-009",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -154,6 +170,7 @@
       "explanation": "RAID 0 has 100% storage efficiency with no parity or redundancy overhead. Three 1TB drives yield 3TB of usable space."
     },
     {
+      "id": "1201-3.2-RAID-010",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -171,6 +188,7 @@
       "explanation": "When one drive fails in a RAID 5 array, the array remains operational in a degraded state by dynamically calculating missing data using parity blocks."
     },
     {
+      "id": "1201-3.2-RAID-011",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -188,6 +206,7 @@
       "explanation": "RAID 6 extends RAID 5 by adding a second distributed parity block, enabling the array to withstand up to two concurrent drive failures."
     },
     {
+      "id": "1201-3.2-RAID-012",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -205,6 +224,7 @@
       "explanation": "RAID 6 requires a minimum of four disks to hold data striping alongside its dual distributed parity calculations."
     },
     {
+      "id": "1201-3.2-RAID-013",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -222,6 +242,7 @@
       "explanation": "A RAID controller BBU or flash cache protects pending data in the volatile RAM cache (Write-Back cache) from corruption or loss if main server power fails."
     },
     {
+      "id": "1201-3.2-RAID-014",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -239,6 +260,7 @@
       "explanation": "A hot spare is an idle disk pre-installed in the enclosure that automatically takes over for a degraded or failed disk in a redundant RAID array to restore full tolerance without delay."
     },
     {
+      "id": "1201-3.2-RAID-015",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -256,6 +278,7 @@
       "explanation": "RAID 5 distributes parity information across all drives in the array rather than maintaining a single dedicated parity disk."
     },
     {
+      "id": "1201-3.2-RAID-016",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -273,6 +296,7 @@
       "explanation": "In RAID 1 mirroring, data is mirrored identically between drives, so usable capacity equals the size of one drive (2TB)."
     },
     {
+      "id": "1201-3.2-RAID-017",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -290,6 +314,7 @@
       "explanation": "Hot-swapping allows removing and replacing hardware components (like hard drives) while the machine remains fully powered and operational."
     },
     {
+      "id": "1201-3.2-RAID-018",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -307,6 +332,7 @@
       "explanation": "When mixing disk capacities in a hardware or software RAID volume, the array scales down to match the capacity of the smallest disk in the set (1TB per drive)."
     },
     {
+      "id": "1201-3.2-RAID-019",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -324,6 +350,7 @@
       "explanation": "Hardware RAID uses a dedicated storage controller processor and cache memory to manage RAID calculations, freeing host system CPU resources."
     },
     {
+      "id": "1201-3.2-RAID-020",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -343,6 +370,7 @@
       "explanation": "Both RAID 0 (striping) and JBOD (spanning) lack parity or mirroring features; losing a single disk leads to total or partial volume data loss without redundancy."
     },
     {
+      "id": "1201-3.2-RAID-021",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -360,6 +388,7 @@
       "explanation": "RAID 5 across 5 drives provides 80% usable storage efficiency while maintaining single-drive fault tolerance via distributed parity."
     },
     {
+      "id": "1201-3.2-RAID-022",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -377,6 +406,7 @@
       "explanation": "In RAID 0, capacity equals the sum of all member drives: 4 * 1TB = 4TB."
     },
     {
+      "id": "1201-3.2-RAID-023",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -394,6 +424,7 @@
       "explanation": "In a degraded RAID 5 array, reading blocks from the missing drive requires real-time mathematical calculations using data and parity from surviving disks, causing a performance drop."
     },
     {
+      "id": "1201-3.2-RAID-024",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -411,6 +442,7 @@
       "explanation": "Windows Disk Management (via dynamic disks) and Windows Storage Spaces enable creating software-based RAID volumes natively in the OS."
     },
     {
+      "id": "1201-3.2-RAID-025",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -428,6 +460,7 @@
       "explanation": "RAID 6 reserves the capacity equivalent of two drives for dual parity. Usable space = (N - 2) * Drive Size = (6 - 2) * 2TB = 8TB."
     },
     {
+      "id": "1201-3.2-RAID-026",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -445,6 +478,7 @@
       "explanation": "Hardware RAID controllers display a banner during POST prompting key combinations (such as Ctrl+R, Ctrl+I, Ctrl+A, or F8) to enter firmware setup."
     },
     {
+      "id": "1201-3.2-RAID-027",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -462,6 +496,7 @@
       "explanation": "Rebuilding a RAID 10 array involves copying data directly from its mirrored partner, avoiding the high CPU and disk I/O calculations required for RAID 5 parity rebuilds."
     },
     {
+      "id": "1201-3.2-RAID-028",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -481,6 +516,7 @@
       "explanation": "RAID 1 operates on drive pairs (2 disks). RAID 10 operates on striped sets of mirrored pairs, requiring an even number of disks (4, 6, 8, etc.)."
     },
     {
+      "id": "1201-3.2-RAID-029",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -498,6 +534,7 @@
       "explanation": "RAID provides high availability and drive hardware redundancy, but file corruption, user error, malware, or physical disasters will replicate across array disks or destroy the system."
     },
     {
+      "id": "1201-3.2-RAID-030",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -515,6 +552,7 @@
       "explanation": "In RAID 1, replacing a drive requires resynchronizing (rebuilding) the mirror by copying all data from the active drive to the new drive."
     },
     {
+      "id": "1201-3.2-RAID-031",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -532,6 +570,7 @@
       "explanation": "RAID 6 tolerates two drive failures while reserving only 2 disks worth of capacity for dual parity (yielding 6/8 or 75% capacity efficiency in an 8-drive array, higher than RAID 10's 50%)."
     },
     {
+      "id": "1201-3.2-RAID-032",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -549,6 +588,7 @@
       "explanation": "Stripe size (or block size) specifies the chunk size of data written across array disks during striping operations."
     },
     {
+      "id": "1201-3.2-RAID-033",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -566,6 +606,7 @@
       "explanation": "Write-Back caching acknowledges write completion to the OS as soon as data hits the controller RAM. Without a Battery Backup Unit (BBU), power loss before flushing RAM to disk causes data loss."
     },
     {
+      "id": "1201-3.2-RAID-034",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -583,6 +624,7 @@
       "explanation": "Write-Through caching writes data directly to physical disks before notifying the OS that write completion occurred, making it safer against power failure but slower."
     },
     {
+      "id": "1201-3.2-RAID-035",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -600,6 +642,7 @@
       "explanation": "A solid or blinking amber/yellow LED on a server drive bay backplane indicates a disk fault, failure, or degraded status needing attention."
     },
     {
+      "id": "1201-3.2-RAID-036",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -617,6 +660,7 @@
       "explanation": "RAID 10 can survive multiple drive failures ONLY IF they occur in separate mirrored sets. Losing both drives in a single mirrored pair destroys the array."
     },
     {
+      "id": "1201-3.2-RAID-037",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -634,6 +678,7 @@
       "explanation": "Onboard motherboard RAID (firmware/fake RAID) for SATA or NVMe SSDs is configured in UEFI/BIOS setup prior to OS installation."
     },
     {
+      "id": "1201-3.2-RAID-038",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -651,6 +696,7 @@
       "explanation": "Mixing different disk speeds (e.g., 5400 RPM with 10,000 RPM, or HDD with SSD) forces the RAID controller to operate at the speed of the slowest disk."
     },
     {
+      "id": "1201-3.2-RAID-039",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -668,6 +714,7 @@
       "explanation": "RAID 1 trades half its raw capacity (2TB usable from 4TB total) to provide mirroring redundancy, whereas RAID 0 gives 100% capacity (4TB usable) with zero redundancy."
     },
     {
+      "id": "1201-3.2-RAID-040",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -685,6 +732,7 @@
       "explanation": "Online Capacity Expansion (OCE) / Re-striping allows expanding an existing hardware RAID volume by recalculating and spreading parity and data across the new drive."
     },
     {
+      "id": "1201-3.2-RAID-041",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -702,6 +750,7 @@
       "explanation": "RAID 5 is standardly known as block-level striping with distributed parity."
     },
     {
+      "id": "1201-3.2-RAID-042",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -719,6 +768,7 @@
       "explanation": "RAID 10 combines RAID 1 (mirroring) nested inside a RAID 0 (striping) layout."
     },
     {
+      "id": "1201-3.2-RAID-043",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -736,6 +786,7 @@
       "explanation": "RAID 1 uses two drives to mirror the OS and web files, offering excellent read speeds and single-drive fault tolerance."
     },
     {
+      "id": "1201-3.2-RAID-044",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -753,6 +804,7 @@
       "explanation": "RAID 5 can only tolerate ONE drive failure. If a second drive fails before the rebuild finishes, parity calculations fail and the array collapses."
     },
     {
+      "id": "1201-3.2-RAID-045",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -770,6 +822,7 @@
       "explanation": "On non-hot-swappable hardware, replacing a drive requires shutting down the host system completely (cold swapping)."
     },
     {
+      "id": "1201-3.2-RAID-046",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -789,6 +842,7 @@
       "explanation": "RAID 5 requires a minimum of 3 drives. RAID 6 requires a minimum of 4 drives (which meets the 'at least 3' criteria). RAID 10 requires at least 4 drives."
     },
     {
+      "id": "1201-3.2-RAID-047",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -806,6 +860,7 @@
       "explanation": "Proactively swapping out a drive showing S.M.A.R.T. degradation prevents unexpected degraded array states and reduces stress on remaining disks."
     },
     {
+      "id": "1201-3.2-RAID-048",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -823,6 +878,7 @@
       "explanation": "Hardware RAID metadata is written in proprietary controller formats. Recovering the volume requires replacing the controller with an identical or compatible model and importing disk metadata."
     },
     {
+      "id": "1201-3.2-RAID-049",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
@@ -840,6 +896,7 @@
       "explanation": "RAID 0 stripes across both 1TB SSDs to create a single 2TB volume focused strictly on maximum capacity and speed."
     },
     {
+      "id": "1201-3.2-RAID-050",
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",

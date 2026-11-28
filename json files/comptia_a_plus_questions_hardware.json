@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-001",
       "question": "Which motherboard form factor is the largest standard size for desktop computers, offering the most expansion slots and I/O ports?",
       "options": [
         "A) Micro-ATX",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-002",
       "question": "A customer wants to build a compact Home Theater PC (HTPC) inside a small media cabinet while maintaining standard PCIe expansion slots. Which motherboard form factor should be selected?",
       "options": [
         "A) ATX",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-003",
       "question": "What type of CPU socket architecture features hundreds of tiny, delicate spring pins located directly inside the motherboard socket, while the processor chip itself has flat gold contact pads on its underside?",
       "options": [
         "A) PGA (Pin Grid Array)",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Power Supplies",
+      "id": "1201-BANK-HARDWARE-004",
       "question": "Which internal computer hardware component is directly responsible for converting high-voltage alternating current (AC) power from a wall outlet into low-voltage direct current (DC) power usable by the PC motherboard and internal devices?",
       "options": [
         "A) Inverter",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 RAM",
+      "id": "1201-BANK-HARDWARE-005",
       "question": "What is the primary function of Error-Correcting Code (ECC) memory in enterprise workstations and servers?",
       "options": [
         "A) Increases core clock speeds for gaming performance",
@@ -89,6 +94,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-006",
       "question": "Which drive interface and form factor protocol offers the fastest data transfer speeds by interfacing directly over high-speed PCIe bus lanes rather than legacy SATA controllers?",
       "options": [
         "A) SATA III 2.5-inch SSD",
@@ -106,6 +112,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-007",
       "question": "An office worker reports that their desktop computer suddenly powers down completely without warning after 15 to 20 minutes of heavy processing. There are no blue screens or error codes; the machine simply goes black. If allowed to cool down, it boots back up normally before repeating the failure. What is the most likely cause?",
       "options": [
         "A) Corrupt MBR sector on the hard drive",
@@ -123,6 +130,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-008",
       "question": "A user states that every single time they turn off their desktop computer for the night, the system time and date reset back to January 1, 2015, when they boot the machine the next morning. Which internal component needs to be replaced?",
       "options": [
         "A) The main OS storage drive",
@@ -140,6 +148,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-009",
       "question": "Which motherboard expansion slot standard provides high-speed, serial point-to-point lanes used for modern high-bandwidth graphics cards and 10G network cards?",
       "options": [
         "A) PCI",
@@ -157,6 +166,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-010",
       "question": "A technician is troubleshooting a desktop computer that fails to boot. When the power button is pressed, internal fans spin up at maximum speed, but the monitor remains completely black and the motherboard emits a sequence of three short beep sounds. Where should the technician look to decipher this error code?",
       "options": [
         "A) Windows Event Viewer logs",
@@ -174,6 +184,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-011",
       "question": "Which RAID level stripes data across at least three physical drives along with distributed parity blocks, allowing the array to survive the failure of a single drive without data loss?",
       "options": [
         "A) RAID 0",
@@ -191,6 +202,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-012",
       "question": "What is a major advantage of RAID 10 (RAID 1+0) over RAID 5?",
       "options": [
         "A) RAID 10 requires only two total disks.",
@@ -208,6 +220,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays and Laptops",
+      "id": "1201-BANK-HARDWARE-013",
       "question": "A technician is troubleshooting a laptop that displays a completely dark screen. When shining a bright flashlight directly at the LCD panel from an angle, the Windows desktop icons become faintly visible. Which component has failed?",
       "options": [
         "A) Graphics processing unit (GPU)",
@@ -225,6 +238,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Connectors",
+      "id": "1201-BANK-HARDWARE-014",
       "question": "Which interface standard supports high-speed data transfer (up to 40 Gbps), power delivery, multi-display video outputs, and PCIe data tunneling over a single reversible Type-C connector?",
       "options": [
         "A) USB 2.0 Type-A",
@@ -242,6 +256,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-015",
       "question": "A customer states that they plugged a brand new external USB 3.0 hard drive into their computer's front panel port, but the drive clicks repeatedly and fails to mount. When plugged into a rear motherboard USB port, it works perfectly. What is the most likely cause?",
       "options": [
         "A) The external hard drive has bad sectors.",
@@ -259,6 +274,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-016",
       "question": "What is the primary purpose of a pre-installed metal heatsink block over an M.2 NVMe SSD slot on a modern motherboard?",
       "options": [
         "A) Electromagnetic interference (EMI) shielding",
@@ -276,6 +292,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-017",
       "question": "An employee reports that their office desktop computer turns on and internal fans spin, but the system continuously reboots every 5 to 10 seconds before displaying anything. The technician notes the user recently cleaned inside the case with compressed air. What should the technician check FIRST?",
       "options": [
         "A) Verify whether RAM modules were loosened or unseated during air dusting.",
@@ -293,6 +310,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 RAM",
+      "id": "1201-BANK-HARDWARE-018",
       "question": "A 3D modeling technician experiences severe performance lag whenever rendering high-polygon assets. Memory capacity is maxed out, and the motherboard supports quad-channel memory but has only one single 32GB RAM stick installed. What should the technician do?",
       "options": [
         "A) Replace the single stick with a faster 10,000 RPM mechanical drive.",
@@ -310,6 +328,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Power Supplies",
+      "id": "1201-BANK-HARDWARE-019",
       "question": "A technician is assembling a custom mining rig with four high-power graphics cards (250 Watts each) plus a 150-Watt CPU/motherboard combination. What is the minimum recommended PSU wattage rating, incorporating a safe operational buffer?",
       "options": [
         "A) 500 Watts",
@@ -327,6 +346,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-020",
       "question": "A retail storefront experiences a severe power surge during an electrical storm. A desktop attached to a standard outlet immediately shuts down and will not power back on. Replacing the internal PSU with a known-good unit still results in a completely dead state with no POST codes. Which component was likely destroyed alongside the original PSU?",
       "options": [
         "A) The main storage drive",
@@ -344,6 +364,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays and Laptops",
+      "id": "1201-BANK-HARDWARE-021",
       "question": "A customer brings in a laptop whose display flickers intensely whenever the lid is moved or adjusted physically. If left at a specific angle, the image is stable. What is the most likely cause?",
       "options": [
         "A) Failing GPU",
@@ -361,6 +382,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Connectors",
+      "id": "1201-BANK-HARDWARE-022",
       "question": "Which legacy video connector is a 15-pin, three-row D-subminiature port that transmits analog video signals to older CRT or early LCD monitors?",
       "options": [
         "A) HDMI",
@@ -378,6 +400,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-023",
       "question": "A desktop workstation experiences a hard freeze immediately upon executing heavy 3D rendering tasks. Removing the side panel reveals a thick cake of dust sealing the fins of the CPU's aluminum heatsink. Which thermal transfer method has been blocked?",
       "options": [
         "A) Active liquid circulation",
@@ -395,6 +418,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-024",
       "question": "What type of memory module is designed specifically for laptops and compact form factor PCs due to its smaller physical dimensions?",
       "options": [
         "A) DIMM",
@@ -412,6 +436,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-025",
       "question": "Which enterprise storage drive interface natively supports hot-swapping and higher signaling speeds than standard SATA, using a physical connector that combines data and power?",
       "options": [
         "A) IDE (PATA)",
@@ -429,6 +454,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Connectors",
+      "id": "1201-BANK-HARDWARE-026",
       "question": "Which legacy parallel port standard (IEEE 1284) was traditionally used to connect older dot-matrix and laser printers to desktop PCs?",
       "options": [
         "A) DB-25 Parallel Port",
@@ -446,6 +472,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-027",
       "question": "A field technician is diagnosing a desktop computer that randomly displays a Blue Screen of Death (BSOD) reading MEMORY_MANAGEMENT during everyday operations. Which diagnostic tool should the technician run to isolate faulty RAM?",
       "options": [
         "A) chkdsk /f",
@@ -463,6 +490,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-028",
       "question": "What is the primary function of the chipset on a computer motherboard?",
       "options": [
         "A) To store the operating system files permanently.",
@@ -480,6 +508,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-029",
       "question": "What technology is used by solid-state drives (SSDs) to ensure even wear distribution across flash memory cells, preventing premature drive failure?",
       "options": [
         "A) Disk defragmentation",
@@ -497,6 +526,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays and Laptops",
+      "id": "1201-BANK-HARDWARE-030",
       "question": "A user wants to connect a laptop to an external high-definition display and transmit both uncompressed digital video and multi-channel audio over a single cable. Which interface should be used?",
       "options": [
         "A) VGA",
@@ -514,6 +544,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-031",
       "question": "A technician installs a secondary mechanical hard drive into an existing computer. Upon powering on the PC, Windows boots normally, but the new drive does not show up inside File Explorer. What is the FIRST administrative tool the technician should open in Windows?",
       "options": [
         "A) Device Manager",
@@ -531,6 +562,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-032",
       "question": "What is the primary difference between mechanical Hard Disk Drives (HDDs) and Solid-State Drives (SSDs)?",
       "options": [
         "A) HDDs use spinning magnetic platters and read/write heads, while SSDs use non-volatile flash memory chips with no moving parts.",
@@ -548,6 +580,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-033",
       "question": "What is the purpose of applying thermal paste between a CPU IHS (Integrated Heat Spreader) and a heatsink base?",
       "options": [
         "A) To glue the CPU permanently to the motherboard socket",
@@ -565,6 +598,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-034",
       "question": "A technician builds a new gaming PC. When powering it on, all case fans spin and RGB lights glow, but no video signal appears on the monitor, and the CPU fan pulses up and down. What is a common hardware cause to check?",
       "options": [
         "A) The 8-pin CPU supplementary power cable from the PSU is unplugged from the motherboard.",
@@ -582,6 +616,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-035",
       "question": "What does the acronym SMART stand for in the context of hard drive and SSD health monitoring?",
       "options": [
         "A) System Memory Access Recovery Technique",
@@ -599,6 +634,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboard, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-036",
       "question": "What is multi-threading (or Hyper-Threading) in modern computer processors?",
       "options": [
         "A) Allowing a single physical CPU core to execute two separate execution threads simultaneously.",
@@ -616,6 +652,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-037",
       "question": "A user reports that their desktop computer randomly freezes or restarts when playing high-end video games. The technician checks CPU and GPU temperatures and notes they exceed 95°C under load. What should the technician inspect and service?",
       "options": [
         "A) CPU cooler mounting, thermal paste application, and case dust buildup",
@@ -633,6 +670,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Connectors",
+      "id": "1201-BANK-HARDWARE-038",
       "question": "Which expansion card interface was historically used to connect dedicated legacy hardware accelerators for 3D video games before PCIe existed?",
       "options": [
         "A) AGP (Accelerated Graphics Port)",
@@ -650,6 +688,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-039",
       "question": "What is the primary characteristic of volatile memory (like RAM) compared to non-volatile storage (like an SSD)?",
       "options": [
         "A) Volatile memory loses all stored data when electrical power is turned off.",
@@ -667,6 +706,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-040",
       "question": "A technician is troubleshooting a desktop computer that experiences random Blue Screens of Death with varying bug check codes. The technician swaps the RAM and tests the hard drive, but the errors persist. What core hardware component should be suspected next?",
       "options": [
         "A) The Power Supply Unit (PSU) delivering unstable voltages across power rails.",
@@ -684,6 +724,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-041",
       "question": "What is the function of the Unified Extensible Firmware Interface (UEFI) compared to legacy BIOS?",
       "options": [
         "A) UEFI supports modern GUI interfaces, mouse input, secure boot, and drives larger than 2.2TB via GPT partitioning.",
@@ -701,6 +742,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-042",
       "question": "What is the disk partitioning standard required by UEFI to boot from drives larger than 2.2 Terabytes?",
       "options": [
         "A) MBR (Master Boot Record)",
@@ -718,6 +760,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-043",
       "question": "A user reports that their laptop battery drains completely within 30 minutes. Upon inspection, the battery is a lithium-ion pack. What is the most effective troubleshooting and repair action?",
       "options": [
         "A) Replace the degraded internal lithium-ion battery pack.",
@@ -735,6 +778,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-044",
       "question": "What is the function of the Northbridge in legacy motherboard architectures (superseded by modern integrated memory controllers)?",
       "options": [
         "A) Connected high-speed components like CPU, RAM, and PCIe graphics cards.",
@@ -752,6 +796,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Connectors",
+      "id": "1201-BANK-HARDWARE-045",
       "question": "Which display port standard uses a small latching connector and was designed primarily for computer monitors, supporting high refresh rates and daisy-chaining?",
       "options": [
         "A) VGA",
@@ -769,6 +814,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-046",
       "question": "A technician turns on a desktop computer, but nothing happens at all—no fans spin, no lights blink, and no sound is emitted. The wall outlet is verified working with a lamp. Using a multimeter or dedicated PSU tester, what should the technician check?",
       "options": [
         "A) Internal DC voltage output rails on the power supply unit",
@@ -786,6 +832,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-047",
       "question": "What is the primary function of a Trusted Platform Module (TPM) chip on a modern motherboard?",
       "options": [
         "A) To store cryptographic keys securely for hardware-based encryption (such as BitLocker) and authentication.",
@@ -803,6 +850,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-HARDWARE-048",
       "question": "What is a hybrid drive (SSHD)?",
       "options": [
         "A) A drive combining a traditional mechanical HDD spinning platter with a small block of high-speed NAND flash cache memory.",
@@ -820,6 +868,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-HARDWARE-049",
       "question": "A user reports that whenever they plug a USB mouse into their computer, a Windows pop-up warns of a 'USB Device Over Current Status Detected' and the system shuts down immediately. What is the most likely cause?",
       "options": [
         "A) A short circuit in the USB port wiring or a damaged peripheral drawing excessive current.",
@@ -837,6 +886,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards, Processors, and Add-in Cards",
+      "id": "1201-BANK-HARDWARE-050",
       "question": "What is the advantage of liquid cooling loops over traditional air heatsinks in high-performance overclocked PCs?",
       "options": [
         "A) Liquid coolant absorbs and transfers thermal energy away from the CPU block to a remote radiator more efficiently than air alone.",

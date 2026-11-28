@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-001",
       "question": "Which of the following are key advantages of Solid-State Drives (SSDs) compared to traditional mechanical hard drives? (Choose two)",
       "options": [
         "A) Faster data access speeds",
@@ -22,6 +23,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-002",
       "question": "Which of the following RAID levels provide fault tolerance or redundancy? (Choose two)",
       "options": [
         "A) RAID 0",
@@ -40,6 +42,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-003",
       "question": "Which of the following storage interfaces connect internal magnetic hard drives (HDDs), solid-state drives (SSDs), and optical disc drives? (Choose two)",
       "options": [
         "A) SATA",
@@ -58,6 +61,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-004",
       "question": "To interface completely with a computer system, a standard internal 2.5-inch or 3.5-inch SATA drive utilizes which two physical connections?",
       "options": [
         "A) 7-pin data port",
@@ -76,6 +80,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-005",
       "question": "Which of the following describe valid form factor widths for standard storage drives and media? (Choose two)",
       "options": [
         "A) 2.5-inch",
@@ -94,6 +99,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-006",
       "question": "What are the primary benefits of serial communication over legacy parallel buses in storage design? (Choose two)",
       "options": [
         "A) Fewer physical I/O lines and narrower cables that improve internal airflow",
@@ -112,6 +118,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-007",
       "question": "Which of the following are valid spindle rotational speeds for mechanical hard drives? (Choose two)",
       "options": [
         "A) 7,200 RPM",
@@ -130,6 +137,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-008",
       "question": "Which of the following actions are recommended or required when handling external USB flash drives? (Choose two)",
       "options": [
         "A) Always use the operating system's safe remove/eject utility before unplugging",
@@ -148,6 +156,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-009",
       "question": "Which of the following statements regarding Solid-State Hybrid Drives (SSHDs) are correct? (Choose two)",
       "options": [
         "A) They combine a traditional mechanical HDD with a built-in solid-state flash memory cache.",
@@ -166,6 +175,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-010",
       "question": "Which of the following statements about NVMe (Non-Volatile Memory Express) are true? (Choose two)",
       "options": [
         "A) It is an ultra-low latency protocol designed for non-volatile flash storage.",
@@ -184,6 +194,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-011",
       "question": "Which of the following characteristics apply to RAID 0? (Choose two)",
       "options": [
         "A) Requires a minimum of two drives",
@@ -202,6 +213,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-012",
       "question": "Which of the following are true regarding SD card specifications and standards? (Choose two)",
       "options": [
         "A) SDXC stands for SD eXtended Capacity and supports up to 2 TB.",
@@ -220,6 +232,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-013",
       "question": "Which of the following are valid guidelines when implementing a hardware RAID array? (Choose two)",
       "options": [
         "A) Build arrays using identical drives (same capacity, model, and speed) for optimal performance.",
@@ -238,6 +251,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-014",
       "question": "What are the primary functions of the TRIM command and SSD maintenance practices? (Choose two)",
       "options": [
         "A) TRIM tells the SSD controller which deleted data blocks are no longer needed for background wiping.",
@@ -256,6 +270,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-015",
       "question": "Which of the following are physical internal geometry terms associated with mechanical Hard Disk Drives? (Choose two)",
       "options": [
         "A) Platter",
@@ -274,6 +289,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-016",
       "question": "Which SATA standard revisions correspond to the correct maximum data transfer rates? (Choose two)",
       "options": [
         "A) SATA Revision 3.0 supports 6 Gb/s (600 MB/s)",
@@ -292,6 +308,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-017",
       "question": "Which of the following describe features of RAID 5? (Choose two)",
       "options": [
         "A) Requires a minimum of 3 drives",
@@ -310,6 +327,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-018",
       "question": "What steps are involved when configuring hardware RAID before installing an operating system? (Choose two)",
       "options": [
         "A) Enable the storage controller and change mode from AHCI to RAID in BIOS/UEFI",
@@ -328,6 +346,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-019",
       "question": "Which of the following are common SSD form factors? (Choose two)",
       "options": [
         "A) 2.5-inch SATA",
@@ -346,6 +365,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-020",
       "question": "Which of the following statements about file recovery and management on storage drives are accurate? (Choose two)",
       "options": [
         "A) Accidentally deleted files can often be restored directly from the Recycle Bin.",
@@ -364,6 +384,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-021",
       "question": "Which of the following describe RAID 10 (RAID 1+0)? (Choose two)",
       "options": [
         "A) It is a nested RAID level often described as a \"stripe of mirrors\".",
@@ -382,6 +403,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-022",
       "question": "What are the characteristics of flash memory media? (Choose two)",
       "options": [
         "A) Non-volatile electronic storage that retains data without power",
@@ -400,6 +422,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-023",
       "question": "Which of the following are true regarding mechanical hard drive geometry and structure? (Choose two)",
       "options": [
         "A) Actuator arms move read/write heads across spinning platters.",
@@ -418,6 +441,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-024",
       "question": "Which of the following interfaces support native hot-swapping in mainstream operating systems? (Choose two)",
       "options": [
         "A) USB",
@@ -436,6 +460,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-025",
       "question": "What is the distinction between disk and disc terminology according to CompTIA guidelines? (Choose two)",
       "options": [
         "A) \"Disk\" refers to magnetic media storage such as an HDD.",
@@ -454,6 +479,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-026",
       "question": "Which of the following are valid SD card capacity classifications? (Choose two)",
       "options": [
         "A) SDHC (SD High Capacity)",
@@ -472,6 +498,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-027",
       "question": "Which of the following factors explain why higher spindle rotational speeds improve mechanical HDD performance? (Choose two)",
       "options": [
         "A) They drastically reduce rotational latency.",
@@ -490,6 +517,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-028",
       "question": "Which of the following statements about RAID redundancy and backups are correct? (Choose two)",
       "options": [
         "A) RAID IS NOT A BACKUP SOLUTION.",
@@ -508,6 +536,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-029",
       "question": "Which of the following describe software-based RAID versus hardware-based RAID? (Choose two)",
       "options": [
         "A) Software RAID is managed directly by the computer's operating system.",
@@ -526,6 +555,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-030",
       "question": "What are the primary roles of USB flash drives in IT environments? (Choose two)",
       "options": [
         "A) Quick data transfer between systems",
@@ -544,6 +574,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-031",
       "question": "Which of the following are true regarding mechanical hard drive fragmentation? (Choose two)",
       "options": [
         "A) It occurs when individual files are broken into pieces and stored in non-contiguous clusters.",
@@ -562,6 +593,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-032",
       "question": "Which of the following describe NVMe architectural advantages over SATA SSDs? (Choose two)",
       "options": [
         "A) Bypasses legacy SATA controller limits of 600 MB/s",
@@ -580,6 +612,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-033",
       "question": "What are the benefits of using a Solid-State Hybrid Drive (SSHD)? (Choose two)",
       "options": [
         "A) Near-SSD boot speeds and responsiveness for core files",
@@ -598,6 +631,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-034",
       "question": "Which of the following are valid SD card physical size classifications? (Choose two)",
       "options": [
         "A) Standard SD",
@@ -616,6 +650,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-035",
       "question": "Which of the following statements about RAID 1 are correct? (Choose two)",
       "options": [
         "A) It performs disk mirroring or duplexing.",
@@ -634,6 +669,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-036",
       "question": "What are the roles of parity bits and error checking in data storage? (Choose two)",
       "options": [
         "A) Parity is an extra bit that indicates whether information is missing or corrupted.",
@@ -652,6 +688,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-037",
       "question": "Which of the following steps are part of installing a desktop 2.5-inch SSD? (Choose two)",
       "options": [
         "A) Mount the SSD into an adapter bracket and secure it into a spare drive bay.",
@@ -670,6 +707,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-038",
       "question": "Which of the following describe enterprise storage server practices? (Choose two)",
       "options": [
         "A) Utilizing hot-swappable internal SATA and SAS bays",
@@ -688,6 +726,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-039",
       "question": "Which of the following are true about SSD flash memory behavior? (Choose two)",
       "options": [
         "A) Flash cells cannot overwrite data directly and must erase entire blocks before writing new data.",
@@ -706,6 +745,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-040",
       "question": "Which of the following are valid characteristics of serial communication? (Choose two)",
       "options": [
         "A) Sends one bit at a time",
@@ -724,6 +764,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-041",
       "question": "What are the primary functions of SD card speed class ratings? (Choose two)",
       "options": [
         "A) Indicating minimum sustained write speeds, such as V30 for 30 MB/s",
@@ -742,6 +783,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-042",
       "question": "Which of the following describe potential consequences of pulling out an external USB drive without using the OS eject utility? (Choose two)",
       "options": [
         "A) Severe data corruption",
@@ -760,6 +802,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-043",
       "question": "Which of the following are true regarding M.2 and PCIe storage solutions? (Choose two)",
       "options": [
         "A) M.2 is a slim, rectangular expansion card form factor mounting flat on motherboards.",
@@ -778,6 +821,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-044",
       "question": "Which RAID levels require a minimum of four hard drives? (Choose two)",
       "options": [
         "A) RAID 10 (RAID 1+0)",
@@ -796,6 +840,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-045",
       "question": "Which of the following are valid characteristics of eSATA storage connections? (Choose two)",
       "options": [
         "A) Provides external SATA connectivity",
@@ -814,6 +859,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-046",
       "question": "Which of the following statements about disk fragmentation maintenance tools are true? (Choose two)",
       "options": [
         "A) Windows utilities like Disk Defragmenter and Optimize Drives help rearrange fragmented files on HDDs.",
@@ -832,6 +878,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-047",
       "question": "Which of the following describe potential drive failure tolerances across different RAID levels? (Choose two)",
       "options": [
         "A) RAID 1 can sustain the failure of 1 drive.",
@@ -850,6 +897,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-048",
       "question": "Which of the following are true regarding mSATA storage devices? (Choose two)",
       "options": [
         "A) It is a legacy, miniaturized form factor card.",
@@ -868,6 +916,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Storage Devices",
+      "id": "1201-3-4-A-STORAGE-DEVICES-049",
       "question": "Which of the following actions correctly prepare a system for building a hardware RAID array in BIOS/UEFI? (Choose two)",
       "options": [
         "A) Ensure target hard drives are securely connected to motherboard SATA RAID storage ports.",

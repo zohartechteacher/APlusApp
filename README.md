@@ -31,18 +31,29 @@ The packaged executable is written to the `dist` folder.
 
 ## Data model
 
-Questions are stored in `data/questions.json`. Existing questions without a `type` field remain multiple-choice questions. Multiple-choice questions use this schema:
+Questions are stored in `data/questions.json`. Existing questions without a `type` field remain multiple-choice questions. A question bank can include metadata alongside its questions:
 
 ```json
 {
-  "id": "1201-3.6-001",
-  "exam": "220-1201",
-  "domain": "Hardware",
-  "objective": "3.6 Given a scenario, install the appropriate power supply.",
-  "question": "...",
-  "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
-  "answer": "B",
-  "explanation": "..."
+  "metadata": {
+    "generated_date": "2026-11-28",
+    "version": "1.0",
+    "author": "Zohar",
+    "source_objective": "3.2 Given a scenario, install and configure storage devices.",
+    "total_questions": 1
+  },
+  "questions": [
+    {
+      "id": "1201-3.2-STORAGE-001",
+      "exam": "220-1201",
+      "domain": "Hardware",
+      "objective": "3.2 Given a scenario, install and configure storage devices.",
+      "question": "...",
+      "options": ["A) ...", "B) ...", "C) ...", "D) ..."],
+      "answer": "B",
+      "explanation": "..."
+    }
+  ]
 }
 ```
 

@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Mobile Devices",
+      "id": "1201-BANK-12-001",
       "question": "Which of the following is true regarding eSIM profiles?",
       "options": [
         "A) They require a physical SIM tray.",
@@ -20,6 +21,7 @@
       "exam": "220-1201",
       "domain": "Cloud Computing",
       "objective": "4.3 Cloud Concepts",
+      "id": "1201-BANK-12-002",
       "question": "Which of the following describes private cloud environments?",
       "options": [
         "A) Shared with businesses in the same industry.",
@@ -36,6 +38,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Common Protocols and Services",
+      "id": "1201-BANK-12-003",
       "question": "What is the primary function of DNS?",
       "options": [
         "A) Assign dynamic IP addresses to clients.",
@@ -52,6 +55,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays and Laptops",
+      "id": "1201-BANK-12-004",
       "question": "A laptop screen shows a faintly visible image only under direct external light. Which component has failed?",
       "options": [
         "A) The graphics card GPU",
@@ -68,6 +72,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Connectors",
+      "id": "1201-BANK-12-005",
       "question": "Which of the following features are supported by Thunderbolt 4 over a single Type-C connector?",
       "options": [
         "A) Power delivery",
@@ -86,6 +91,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Common Protocols and Services",
+      "id": "1201-BANK-12-006",
       "question": "Which port does SSH (Secure Shell) use?",
       "options": [
         "A) Port 21",
@@ -102,6 +108,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 RAM",
+      "id": "1201-BANK-12-007",
       "question": "What is the primary purpose of Error-Correcting Code (ECC) memory?",
       "options": [
         "A) Increases core clock speeds for gaming.",
@@ -118,6 +125,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-12-008",
       "question": "What does a hard reboot primarily achieve during localized input freezing?",
       "options": [
         "A) Replaces damaged storage sectors.",
@@ -134,6 +142,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 Network Services",
+      "id": "1201-BANK-12-009",
       "question": "What is the function of a DHCP Reservation?",
       "options": [
         "A) Maps a device's physical MAC address to a specific permanent IP address within the automated pool.",
@@ -150,6 +159,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-12-010",
       "question": "Why do high-performance M.2 NVMe drives include pre-installed motherboard blocks?",
       "options": [
         "A) To secure the drive physically against shock.",
@@ -166,6 +176,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-12-011",
       "question": "What does a swollen, bowing battery chassis indicate?",
       "options": [
         "A) Normal discharge behavior",
@@ -182,6 +193,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Routing and Switching",
+      "id": "1201-BANK-12-012",
       "question": "What is the purpose of Quality of Service (QoS)?",
       "options": [
         "A) Compresses data packets to save bandwidth.",
@@ -198,6 +210,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Power Supplies",
+      "id": "1201-BANK-12-013",
       "question": "What is the main function of the Power Supply Unit (PSU)?",
       "options": [
         "A) Converts DC power to high-voltage AC.",
@@ -214,6 +227,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-12-014",
       "question": "How do print memory errors on complex graphic files get resolved permanently?",
       "options": [
         "A) By clearing the print queue.",
@@ -230,6 +244,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-12-015",
       "question": "What is the purpose of Shielded Twisted Pair (STP) cabling?",
       "options": [
         "A) Features protective foil braiding to protect signaling wires from adjacent Electro-Magnetic Interference (EMI).",

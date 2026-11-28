@@ -4,6 +4,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-001",
 "question": "A technician installs a brand new unformatted NVMe SSD into a Windows 11 workstation. When opening Disk Management, the drive appears as 'Unknown' and 'Not Initialized'. What is the first step required before the drive can be partitioned?",
 "options": [
 "A) Format the drive with NTFS",
@@ -21,6 +22,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-002",
 "question": "A technician wants to configure software-based RAID 1 (mirroring) across two secondary hard drives in Windows Disk Management. What conversion must be performed on the basic disks before creating the mirrored volume?",
 "options": [
 "A) Convert them to dynamic disks",
@@ -38,6 +40,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-003",
 "question": "A user needs to expand an existing C: volume on a Windows system using contiguous unallocated space located immediately to its right. Which Disk Management feature should be used?",
 "options": [
 "A) Extend Volume",
@@ -55,6 +58,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-004",
 "question": "When initializing a 4 TB secondary hard drive in Windows Disk Management, which partition style must be chosen to utilize the full storage capacity as a single volume?",
 "options": [
 "A) GPT (GUID Partition Table)",
@@ -72,6 +76,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-005",
 "question": "What occurs when converting a basic disk containing existing data volumes into a dynamic disk in Windows?",
 "options": [
 "A) Existing partitions are converted to simple volumes without data loss",
@@ -89,6 +94,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-006",
 "question": "What is required prior to converting a dynamic disk back into a basic disk in Windows Disk Management?",
 "options": [
 "A) Delete all dynamic volumes on the drive",
@@ -106,6 +112,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-007",
 "question": "A technician needs to extend a basic partition on a disk. Which of the following conditions must be met? (Select TWO)",
 "options": [
 "A) The unallocated space must be directly to the right of the partition (contiguous)",
@@ -125,6 +132,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-008",
 "question": "Which MMC (Microsoft Management Console) snap-in filename or tool opens the Windows Disk Management graphical interface? (Select TWO)",
 "options": [
 "A) diskmgmt.msc",
@@ -144,6 +152,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-009",
 "question": "Which partition types can be created on a basic disk initialized with the MBR partition style? (Select TWO)",
 "options": [
 "A) Primary partition",
@@ -163,6 +172,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-010",
 "question": "What is the maximum number of primary partitions supported on a basic disk initialized with MBR without creating an extended partition?",
 "options": [
 "A) 4",
@@ -180,6 +190,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-011",
 "question": "How many primary partitions are supported natively under the GPT (GUID Partition Table) partition style in Windows?",
 "options": [
 "A) Up to 128",
@@ -197,6 +208,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-012",
 "question": "A technician wants to combine non-contiguous unallocated spaces across two separate physical hard drives into one single drive letter without fault tolerance. What volume type must be created on dynamic disks?",
 "options": [
 "A) Spanned volume",
@@ -214,6 +226,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-013",
 "question": "Which dynamic volume type provides fault tolerance by keeping an exact duplicate of data on two separate physical drives?",
 "options": [
 "A) Mirrored volume (RAID 1)",
@@ -231,6 +244,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-014",
 "question": "A technician creates a new partition using unallocated space on a newly initialized basic drive. What step is necessary so users can read and write files on it?",
 "options": [
 "A) Format the volume with a supported file system and assign a drive letter",
@@ -248,6 +262,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-015",
 "question": "Which command-line interface tool in Windows allows administrators to manage partitions, initialize disks, and convert basic disks to dynamic disks?",
 "options": [
 "A) diskpart",
@@ -265,6 +280,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-016",
 "question": "A technician attempts to extend a volume on Disk 0 using unallocated space on Disk 1. What will Windows Disk Management do to Disk 0 and Disk 1 if the action is confirmed?",
 "options": [
 "A) Convert both disks to Dynamic Disks and create a Spanned Volume",
@@ -282,6 +298,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-017",
 "question": "A technician moves a dynamic disk from a decommissioned Windows PC into a user's desktop. In Disk Management, the drive status is displayed as 'Foreign'. How can the technician gain access to the data?",
 "options": [
 "A) Right-click the disk and select 'Import Foreign Disks'",
@@ -299,6 +316,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-018",
 "question": "Which option in Windows Disk Management decreases the space utilized by an existing volume to create unallocated space?",
 "options": [
 "A) Shrink Volume",
@@ -316,6 +334,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-019",
 "question": "A secondary internal hard drive displays a status of 'Offline' in Disk Management. Which action will reactivate the drive?",
 "options": [
 "A) Right-click the disk and select 'Online'",
@@ -333,6 +352,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-020",
 "question": "What is the primary advantage of choosing the GPT partition style over MBR when initializing a new hard drive?",
 "options": [
 "A) Supports volumes larger than 2 TB and includes backup partition tables",
@@ -350,6 +370,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-021",
 "question": "What disk status is displayed in Disk Management when a dynamic disk experiences I/O hardware failures or corrupted volume headers?",
 "options": [
 "A) Unreadable",
@@ -367,6 +388,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-022",
 "question": "A technician needs to expand an existing volume using non-adjacent unallocated space on the same physical drive. Which disk layout type is required?",
 "options": [
 "A) Dynamic Disk",
@@ -384,6 +406,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-023",
 "question": "When creating a volume on a basic disk in Disk Management, which feature attaches the volume to an empty directory on an existing NTFS file system instead of assigning a letter?",
 "options": [
 "A) Mount in the following empty NTFS folder",
@@ -401,6 +424,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-024",
 "question": "Which dynamic volume type stripes data blocks across two or more physical drives to increase performance but provides no fault tolerance?",
 "options": [
 "A) Striped volume (RAID 0)",
@@ -418,6 +442,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-025",
 "question": "A technician initializes a drive using the MBR partition style and creates an extended partition. How many logical drives can be created inside the extended partition?",
 "options": [
 "A) Multiple drives (limited primarily by available drive letters and system resources)",
@@ -435,6 +460,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-026",
 "question": "Which option in Disk Management designates a primary partition on an MBR disk as the bootable partition containing startup files for legacy systems?",
 "options": [
 "A) Mark Partition as Active",
@@ -452,6 +478,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-027",
 "question": "A system administrator installs an 8 TB hard drive on a modern Windows 11 system with UEFI. Which partition style should be selected during initialization?",
 "options": [
 "A) GPT",
@@ -469,6 +496,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-028",
 "question": "A technician needs to reassign a secondary partition's drive letter from D: to S:. Where in Windows can this be completed using built-in administrative tools?",
 "options": [
 "A) Disk Management",
@@ -486,6 +514,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-029",
 "question": "What is a major potential issue when converting a basic disk to a dynamic disk on a dual-boot machine running non-Windows operating systems?",
 "options": [
 "A) Non-Windows operating systems may be unable to read dynamic disk volumes",
@@ -503,6 +532,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-030",
 "question": "A technician opens Disk Management and sees a drive listed as 'Not Initialized' alongside a red down-arrow icon. What visual indicator represents the unformatted drive space?",
 "options": [
 "A) Black bar indicating unallocated space",
@@ -520,6 +550,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-031",
 "question": "In Windows Disk Management, what color indicates a primary partition on a standard basic disk by default?",
 "options": [
 "A) Dark Blue",
@@ -537,6 +568,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-032",
 "question": "Which command-line sequence in diskpart initializes Disk 1 with GPT, creates a primary partition, and performs a quick NTFS format?",
 "options": [
 "A) select disk 1 -> convert gpt -> create partition primary -> format fs=ntfs quick",
@@ -554,6 +586,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-033",
 "question": "A technician attempts to extend the C: volume on a basic disk, but the 'Extend Volume' option is grayed out in Disk Management. What is the most common cause?",
 "options": [
 "A) Unallocated space is not located directly to the right (contiguous) of the C: volume",
@@ -571,6 +604,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-034",
 "question": "Which component of the GPT partition layout resides at sector LBA 0 to prevent legacy tools from accidentally overwriting GPT structure?",
 "options": [
 "A) Protective MBR",
@@ -588,6 +622,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-035",
 "question": "What system requirement must be met prior to converting an MBR system disk to GPT using the native MBR2GPT.exe utility?",
 "options": [
 "A) The system motherboard firmware must support UEFI boot mode",
@@ -605,6 +640,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-036",
 "question": "A technician replaces a failed hard drive in a software RAID 1 (mirrored) setup. What steps should be taken in Disk Management to restore disk redundancy?",
 "options": [
 "A) Initialize the replacement disk, right-click the existing mirror volume, and select 'Add Mirror'",
@@ -622,6 +658,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-037",
 "question": "Which storage layout dynamic disk type combines unallocated space from multiple physical hard drives into a single continuous logical volume without data mirroring?",
 "options": [
 "A) Spanned volume",
@@ -639,6 +676,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-038",
 "question": "What status is displayed in Disk Management while a newly added physical disk synchronizes data in a software RAID 1 configuration?",
 "options": [
 "A) Resynching",
@@ -656,6 +694,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-039",
 "question": "Which command sequence converts basic Disk 2 to dynamic using the diskpart CLI utility?",
 "options": [
 "A) select disk 2 -> convert dynamic",
@@ -673,6 +712,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-040",
 "question": "Why can dynamic disks NOT be created on standard external USB flash drives in Windows?",
 "options": [
 "A) Windows does not support dynamic disk layout on removable storage media",
@@ -690,6 +730,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-041",
 "question": "A technician needs to create a virtual hard disk file (.vhd) and mount it as a local disk. Which built-in utility provides a graphical menu under 'Action' to create and attach VHD files?",
 "options": [
 "A) Disk Management",
@@ -707,6 +748,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-042",
 "question": "What primary purpose does an Extended Partition serve on a basic disk initialized with MBR?",
 "options": [
 "A) It acts as a container to hold multiple logical drives",
@@ -724,6 +766,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-043",
 "question": "A technician shrinks volume D: to create space for volume C:, but the resulting unallocated space sits between volume D: and volume E:. Why can volume C: NOT be extended on a basic disk?",
 "options": [
 "A) The unallocated space is not adjacent to volume C:",
@@ -741,6 +784,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-044",
 "question": "What happens to stored files when a simple volume on a dynamic disk is extended using non-adjacent space on the same physical drive?",
 "options": [
 "A) Files remain intact without data loss",
@@ -758,6 +802,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-045",
 "question": "Which Disk Management status indicates that a volume is online, properly formatted, and operating normally without detected file system errors?",
 "options": [
 "A) Healthy",
@@ -775,6 +820,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-046",
 "question": "Which modern Windows storage management feature allows combining multiple physical drives into virtual pools with redundancy options, replacing legacy Dynamic Disks?",
 "options": [
 "A) Storage Spaces",
@@ -792,6 +838,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-047",
 "question": "A technician connects a new internal hard drive. Disk Management shows 'Disk 1' with a solid black header bar across the entire disk layout. What does this black bar represent?",
 "options": [
 "A) Unallocated space",
@@ -809,6 +856,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-048",
 "question": "Which built-in command-line tool converts an MBR system partition to GPT without wiping or deleting data on the drive?",
 "options": [
 "A) MBR2GPT.exe",
@@ -826,6 +874,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-049",
 "question": "What happens if one physical drive fails in a 2-disk dynamic software Striped volume (RAID 0)?",
 "options": [
 "A) Total data loss occurs across the volume",
@@ -843,6 +892,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.4 Windows OS Features and Tools",
+"id": "1202-DISK-MANAGEMENT-TASKS-050",
 "question": "A technician installs a new physical hard drive. Which three basic setup tasks must be completed in order to prepare the drive for storage? (Select THREE)",
 "options": [
 "A) Initialize the disk with a partition style (MBR/GPT)",

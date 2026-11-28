@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "Printers and Multifunction Devices",
+      "id": "1201-BANK-01-001",
       "question": "A user reports that printed receipts have black smudges over the entire image. The text is still present but is very dark and sometimes illegible. Which of the following are the MOST likely cause and solution for the printer issue?",
       "options": [
         "A) The ribbon is jammed and is rubbing on the paper",
@@ -25,6 +26,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "Virtualization",
+      "id": "1201-BANK-01-002",
       "question": "An organization has some computers running macOS and some computers running Windows. The computers running macOS also need to run a piece of software that is only available on Windows. Which of the following BEST describes the solution for running Windows software on a computer running macOS?",
       "options": [
         "A) Operating system spoofing",
@@ -42,6 +44,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "Motherboards, CPUs, and Add-on Cards",
+      "id": "1201-BANK-01-003",
       "question": "A technician replaced a motherboard on a server, and now the 64-bit hypervisor is not loading correctly. Which of the following needs to be enabled for the hypervisor to run?",
       "options": [
         "A) Hardware prefetcher",
@@ -59,6 +62,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "Hardware and Data Security",
+      "id": "1201-BANK-01-004",
       "question": "A Microsoft Windows user is preparing to work in another country and needs to comply with corporate policy for data protection when copying files to portable media. Which of the following solutions would MOST likely satisfy this requirement?",
       "options": [
         "A) A USB 3.1 flash drive with BitLocker to Go installed",
@@ -76,6 +80,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "Mobile Device Management",
+      "id": "1201-BANK-01-005",
       "question": "An administrator is configuring a corporate-owned smartphone for a new manager. The company requires the ability to wipe the phone's data remotely in the event of loss or theft and the capability to approve applications installed on the phone. Which of the following tools would BEST meet this need?",
       "options": [
         "A) Tethering to a corporate-owned laptop",
@@ -93,6 +98,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "Printers and Projectors",
+      "id": "1201-BANK-01-006",
       "question": "A technician goes to a classroom to troubleshoot a projector that occasionally powers off. The technician recreates the issue and notices the projector will not power back on until approximately 15 minutes have passed. After 15 minutes of being powered on, the projector shuts off again. Which of the following should the technician perform NEXT to resolve the issue?",
       "options": [
         "A) Clean the filter.",
@@ -110,6 +116,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "Network Devices",
+      "id": "1201-BANK-01-007",
       "question": "Which of the following network devices is used to separate broadcast domains?",
       "options": [
         "A) Switch",
@@ -127,6 +134,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "Client-side Virtualization",
+      "id": "1201-BANK-01-008",
       "question": "Client-side virtualization guest machines have security requirements similar to physical machines, but they also need to ensure separation from other guest machines. Which of the following BEST describes this client-side guest security requirement?",
       "options": [
         "A) Isolation",
@@ -144,6 +152,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "Peripherals and Devices",
+      "id": "1201-BANK-01-009",
       "question": "Which of the following would MOST likely be used to obtain electronic images of a large number of printed documents?",
       "options": [
         "A) NFC device",
@@ -161,6 +170,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "CPUs and Motherboards",
+      "id": "1201-BANK-01-010",
       "question": "A technician is upgrading a faulty motherboard that was ordered by an end user for an old, high-end desktop computer. However, the technician is unable to install the CPU into the socket. Upon closer inspection, the technician notices the pins on the CPU do not line up with the socket. Which of the following would be the best course of action for the technician to take NEXT?",
       "options": [
         "A) Try to set as many pins as possible.",
@@ -178,6 +188,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "RAM",
+      "id": "1201-BANK-01-011",
       "question": "A technician is tasked with installing additional RAM in a desktop computer. Which of the following types of RAM is MOST likely to be used?",
       "options": [
         "A) SODIMM",
@@ -195,6 +206,7 @@
       "exam": "220-1201",
       "domain": "Cloud Computing",
       "objective": "Cloud Concepts",
+      "id": "1201-BANK-01-012",
       "question": "Which of the following describes metered utilization of cloud resources?",
       "options": [
         "A) Resources provisioned instantly",
@@ -212,6 +224,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "Troubleshooting Storage",
+      "id": "1201-BANK-01-013",
       "question": "A user reports that a PC occasionally fails to boot. The user reboots the PC, but the performance is degrading. The technician hears a strange, repetitive, ticking noise coming from the PC. Which of the following should the technician do FIRST?",
       "options": [
         "A) Try to extract data.",
@@ -229,6 +242,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "Displays and Laptops",
+      "id": "1201-BANK-01-014",
       "question": "A laptop has been returned for a screen repair. The owner insists the screen is broken, but occasionally a faded image is able to be seen in very bright settings on the desktop. Which of the following steps should the repair technician take FIRST?",
       "options": [
         "A) Replace the graphics card.",

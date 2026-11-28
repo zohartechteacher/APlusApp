@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-001",
       "question": "Which TCP port is commonly used for Secure Shell (SSH) remote administrative access?",
       "options": [
         "A) Port 21",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-002",
       "question": "What is the standard TCP port number used for Hypertext Transfer Protocol Secure (HTTPS)?",
       "options": [
         "A) Port 80",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-003",
       "question": "Which port number is standard for Domain Name System (DNS) queries and name resolution?",
       "options": [
         "A) Port 53",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-004",
       "question": "Which ports are used by Dynamic Host Configuration Protocol (DHCP) for server and client communications respectively?",
       "options": [
         "A) Ports 20 and 21",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-005",
       "question": "Which TCP port is assigned to Remote Desktop Protocol (RDP) for connecting to Windows desktops?",
       "options": [
         "A) Port 22",
@@ -89,6 +94,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-006",
       "question": "What is the standard TCP port for unencrypted web traffic using HTTP?",
       "options": [
         "A) Port 21",
@@ -106,6 +112,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-007",
       "question": "Which TCP port is used by FTP for control commands and session management?",
       "options": [
         "A) Port 20",
@@ -123,6 +130,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-008",
       "question": "Which TCP port is used for data transfer in traditional File Transfer Protocol (FTP)?",
       "options": [
         "A) Port 20",
@@ -140,6 +148,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-009",
       "question": "Which protocol and port number are used for legacy, unencrypted remote terminal connections?",
       "options": [
         "A) SSH on port 22",
@@ -157,6 +166,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-010",
       "question": "What is the standard TCP port used for Simple Mail Transfer Protocol (SMTP) to send emails?",
       "options": [
         "A) Port 25",
@@ -174,6 +184,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-011",
       "question": "Which TCP port is used by Post Office Protocol version 3 (POP3) to download emails from a mail server?",
       "options": [
         "A) Port 25",
@@ -191,6 +202,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-012",
       "question": "Which TCP port is utilized by Internet Message Access Protocol (IMAP) for syncing emails?",
       "options": [
         "A) Port 110",
@@ -208,6 +220,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-013",
       "question": "What is the primary TCP port used for Server Message Block (SMB) for Windows file and printer sharing?",
       "options": [
         "A) Port 137",
@@ -225,6 +238,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-014",
       "question": "Which UDP ports are standard for Simple Network Management Protocol (SNMP) agent queries and traps?",
       "options": [
         "A) Ports 67 and 68",
@@ -242,6 +256,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-015",
       "question": "Which port is used for Lightweight Directory Access Protocol (LDAP) queries?",
       "options": [
         "A) Port 389",
@@ -259,6 +274,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-016",
       "question": "What is the standard port for secure LDAP (LDAPS) running over TLS/SSL?",
       "options": [
         "A) Port 389",
@@ -276,6 +292,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-017",
       "question": "Which UDP port is used for Network Time Protocol (NTP) synchronization?",
       "options": [
         "A) Port 53",
@@ -293,6 +310,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-018",
       "question": "Which UDP port is standard for Trivial File Transfer Protocol (TFTP), often used for firmware updates?",
       "options": [
         "A) Port 20",
@@ -310,6 +328,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-019",
       "question": "What protocol and port are used for secure email retrieval via IMAPS?",
       "options": [
         "A) IMAPS on TCP port 993",
@@ -327,6 +346,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-020",
       "question": "What port is designated for secure email retrieval using POP3S?",
       "options": [
         "A) Port 110",
@@ -344,6 +364,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-021",
       "question": "Which TCP/UDP port is associated with the Kerberos authentication protocol?",
       "options": [
         "A) Port 88",
@@ -361,6 +382,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-022",
       "question": "Which TCP port is commonly used for MySQL database connections?",
       "options": [
         "A) Port 1433",
@@ -378,6 +400,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-023",
       "question": "What is the standard TCP port for Microsoft SQL Server database engine?",
       "options": [
         "A) Port 1433",
@@ -395,6 +418,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-024",
       "question": "Which ports are used by Session Initiation Protocol (SIP) for VoIP call setup and signaling?",
       "options": [
         "A) Ports 20 and 21",
@@ -412,6 +436,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-025",
       "question": "Which TCP port is used for Apple Filing Protocol (AFP) file sharing?",
       "options": [
         "A) Port 427",
@@ -429,6 +454,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-026",
       "question": "Which port is used by Service Location Protocol (SLP) for discovering network services?",
       "options": [
         "A) Port 427",
@@ -446,6 +472,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-027",
       "question": "Which NetBIOS service uses TCP port 139 for session management?",
       "options": [
         "A) NetBIOS Name Service",
@@ -463,6 +490,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-028",
       "question": "Which of the following protocols is used primarily to resolve domain names to IP addresses and operates on port 53?",
       "options": [
         "A) DHCP",
@@ -480,6 +508,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-029",
       "question": "An administrator needs to securely manage a Linux server over the network without exposing credentials in plaintext. Which port should be allowed through the firewall?",
       "options": [
         "A) Port 21",
@@ -497,6 +526,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-030",
       "question": "Which of the following ports should be blocked at the network perimeter firewall to prevent unencrypted remote terminal access vulnerabilities?",
       "options": [
         "A) Port 22",
@@ -514,6 +544,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-031",
       "question": "Which of the following protocols rely primarily on UDP rather than TCP? (Select all that apply)",
       "options": [
         "A) DNS",
@@ -533,6 +564,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-032",
       "question": "Which of the following protocols use TCP for reliable, connection-oriented data delivery? (Select all that apply)",
       "options": [
         "A) HTTP",
@@ -552,6 +584,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-033",
       "question": "A technician troubleshooting an email delivery issue notes that outgoing mail isn't reaching the destination server. Which port should be checked on the mail server firewall?",
       "options": [
         "A) Port 25",
@@ -569,6 +602,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-034",
       "question": "Which port pairing correctly represents the control and data channels for traditional FTP?",
       "options": [
         "A) Port 20 (control), Port 21 (data)",
@@ -586,6 +620,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-035",
       "question": "What is the primary function of TCP port 3389 in an enterprise IT environment?",
       "options": [
         "A) Secure web browsing",
@@ -603,6 +638,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-036",
       "question": "Which protocol pairs with TCP port 445 to facilitate file and printer sharing in modern Windows networks?",
       "options": [
         "A) NFS",
@@ -620,6 +656,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-037",
       "question": "Which of the following ports are associated with secure variants of web and directory services? (Select all that apply)",
       "options": [
         "A) Port 443",
@@ -638,6 +675,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-038",
       "question": "Why is UDP preferred over TCP for DHCP and DNS standard lookups?",
       "options": [
         "A) UDP provides encryption by default.",
@@ -655,6 +693,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-039",
       "question": "An IT technician is configuring a firewall for a secure web server. Which port must be open to allow encrypted web traffic?",
       "options": [
         "A) Port 22",
@@ -672,6 +711,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-040",
       "question": "Which of the following email protocols download messages and typically delete them from the server by default?",
       "options": [
         "A) IMAP on port 143",
@@ -689,6 +729,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-041",
       "question": "Which port number is utilized by LDAP for unencrypted directory lookups?",
       "options": [
         "A) Port 389",
@@ -706,6 +747,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-042",
       "question": "Which protocol uses UDP port 123 to ensure network devices have synchronized system clocks?",
       "options": [
         "A) SNMP",
@@ -723,6 +765,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-043",
       "question": "Which of the following ports are used for network device monitoring and management via SNMP? (Select all that apply)",
       "options": [
         "A) Port 161",
@@ -741,6 +784,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-044",
       "question": "Which TCP port is used by PostgreSQL database servers by default?",
       "options": [
         "A) Port 1433",
@@ -758,6 +802,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-045",
       "question": "What is the standard TCP port for Oracle database communication?",
       "options": [
         "A) Port 1521",
@@ -775,6 +820,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-046",
       "question": "Which of the following protocols are categorized as remote terminal or desktop access tools? (Select all that apply)",
       "options": [
         "A) SSH",
@@ -794,6 +840,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-047",
       "question": "When configuring a firewall to allow secure remote management of a server via command line, which port should be opened?",
       "options": [
         "A) Port 22",
@@ -811,6 +858,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Ports and Protocols",
+      "id": "1201-PORTS-048",
       "question": "Which of the following secure mail protocols use TCP port 993 and TCP port 995 respectively?",
       "options": [
         "A) IMAPS and POP3S",

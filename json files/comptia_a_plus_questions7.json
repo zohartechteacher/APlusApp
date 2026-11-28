@@ -4,6 +4,7 @@
       "exam": "220-1202",
       "domain": "Operational Procedures",
       "objective": "4.3 Change Management",
+      "id": "1202-BANK-07-001",
       "question": "A change advisory board did not approve a requested change due to the lack of alternative actions if implementation failed. Which of the following should be updated before requesting approval again?",
       "options": [
         "A) Scope of change",
@@ -21,6 +22,7 @@
       "exam": "220-1202",
       "domain": "Operational Procedures",
       "objective": "4.1 Ticketing and Documentation",
+      "id": "1202-BANK-07-002",
       "question": "When a user calls in to report an issue, a technician submits a ticket on the user's behalf. Which of the following practices should the technician use to make sure the ticket is associated with the correct user?",
       "options": [
         "A) Have the user provide a callback phone number to be added to the ticket",
@@ -38,6 +40,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Operating System Features and Tools",
+      "id": "1202-BANK-07-003",
       "question": "Once weekly a user needs Linux to run a specific open-source application that is not available for the currently installed Windows platform. The user has limited bandwidth throughout the day. Which of the following solutions would be the MOST efficient, allowing for parallel execution of the Linux application and Windows applications?",
       "options": [
         "A) Install and run Linux and the required application in a PaaS cloud environment",
@@ -55,6 +58,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.1 Security Best Practices",
+      "id": "1202-BANK-07-004",
       "question": "A systems administrator is setting up a Windows computer for a new user. Corporate policy requires a least privilege environment. The user will need to access advanced features and configuration settings for several applications. Which of the following BEST describes the account access level the user will need?",
       "options": [
         "A) Power user account",
@@ -72,6 +76,7 @@
       "exam": "220-1202",
       "domain": "Operational Procedures",
       "objective": "4.3 Change Management",
+      "id": "1202-BANK-07-005",
       "question": "A change advisory board just approved a change request. Which of the following is the MOST likely next step in the change process?",
       "options": [
         "A) End user acceptance",
@@ -89,6 +94,7 @@
       "exam": "220-1202",
       "domain": "Software Troubleshooting",
       "objective": "3.1 Troubleshooting OS Issues",
+      "id": "1202-BANK-07-006",
       "question": "A user reports that the hard drive activity light on a Windows 10 desktop computer has been steadily lit for more than an hour, and performance is severely degraded. Which of the following tabs in Task Manager would contain the information a technician would use to identify the cause of this issue?",
       "options": [
         "A) Services",
@@ -106,6 +112,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.4 Malware Removal",
+      "id": "1202-BANK-07-007",
       "question": "A technician suspects a rootkit has been installed and needs to be removed. Which of the following would BEST resolve the issue?",
       "options": [
         "A) Application updates",

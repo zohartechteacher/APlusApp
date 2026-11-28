@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-001",
       "question": "An impact dot-matrix printer produces printouts where the text is uniformly faint, faded, and light across the entire page, though the character formations are complete with no missing lines. What is the most likely cause?",
       "options": [
         "A) The print head pins are clogged with debris.",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-002",
       "question": "A user reports that printed text from a laser printer easily smudges, smears, and rubs off onto their fingers when touched. The pages do not have paper jams or missing text. Which component has failed?",
       "options": [
         "A) Primary corona wire",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-003",
       "question": "A laser printer outputs pages containing a persistent, crisp, vertical black line running down the exact same spot on every single printed document. What is the most likely cause?",
       "options": [
         "A) A scratch or debris on the photosensitive drum or primary corona wire.",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-004",
       "question": "A thermal printer used at a retail checkout counter prints out completely blank, white receipts even though the paper feeds through properly without error codes. What is the most likely cause?",
       "options": [
         "A) The thermal paper roll was installed backward, or non-thermal paper is being used.",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-005",
       "question": "When printing complex, high-resolution graphic files to a shared network laser printer, the printer fails to print and displays an 'Out of Memory' error code on its LCD panel. What is the permanent solution?",
       "options": [
         "A) Restart the print spooler service.",
@@ -89,6 +94,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-006",
       "question": "Which of the following printer types utilizes tiny piezoelectric or thermal ink-drop nozzles to spray microscopic droplets of liquid ink onto paper?",
       "options": [
         "A) Laser printer",
@@ -106,6 +112,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-007",
       "question": "During the laser printing process, what is the primary function of the primary corona (or charge) roller?",
       "options": [
         "A) Applies an electrostatic uniform high negative charge across the entire surface of the photosensitive drum.",
@@ -123,6 +130,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-008",
       "question": "A flat-bed document scanner produces digital scans with a faint, straight vertical white streak running down every scanned page. What should the technician do first?",
       "options": [
         "A) Replace the internal scanning lamp assembly.",
@@ -140,6 +148,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-009",
       "question": "Which of the following laser printer components uses a high electrical charge to attract toner particles off the photosensitive drum and onto the paper surface?",
       "options": [
         "A) Transfer roller (or transfer corona)",
@@ -157,6 +166,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-010",
       "question": "A user complains that their inkjet printer is producing pages with faded colors and missing horizontal streaks across text lines. What maintenance procedure should be performed first?",
       "options": [
         "A) Replace the printer's internal power supply unit.",
@@ -174,6 +184,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-011",
       "question": "What is the correct sequence of the first four steps in the laser printing imaging process?",
       "options": [
         "A) Processing, Charging, Exposing (Writing), Developing",
@@ -191,6 +202,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-012",
       "question": "An office laser printer continually grabs three sheets of paper at once from the paper tray, leading to frequent multi-feed jams. Which component is worn out and needs replacement?",
       "options": [
         "A) Separation pad / pickup rollers",
@@ -208,6 +220,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-013",
       "question": "Which type of printer uses pins striking an inked ribbon against paper, making multi-part carbon-copy forms possible?",
       "options": [
         "A) Thermal printer",
@@ -225,6 +238,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-014",
       "question": "A user sends a document to a network printer, but nothing prints. The printer is powered on and online. The technician checks the print queue and sees the job stuck with a 'Spooler Error' status. What should the technician do first to resolve this?",
       "options": [
         "A) Replace the printer's motherboard.",
@@ -242,6 +256,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-015",
       "question": "What is the final step in the laser printer imaging cycle, which removes any leftover toner from the photosensitive drum surface?",
       "options": [
         "A) Transfer",
@@ -259,6 +274,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-016",
       "question": "A 3D printer fails to extrude filament during a print job, and the user notices plastic grinding inside the print head assembly. What is the most likely cause?",
       "options": [
         "A) A clogged or jammed extruder nozzle / cold extrusion temperature.",
@@ -276,6 +292,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-017",
       "question": "Which of the following printer languages is a page description language developed by Adobe used widely in professional publishing and high-end laser printers?",
       "options": [
         "A) PCL (Printer Command Language)",
@@ -293,6 +310,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-018",
       "question": "A laser printer produces printouts with ghosting, where a faint, faded image of previous text repeats further down the same page. What component is defective?",
       "options": [
         "A) Defective cleaning blade or worn photosensitive drum that fails to erase previous toner.",
@@ -310,6 +328,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-019",
       "question": "Which type of specialized printer uses a ribbon containing panels of cyan, magenta, yellow, and clear protective overcoat to fuse images onto plastic ID cards or glossy photo paper?",
       "options": [
         "A) Thermal dye-sublimation printer",
@@ -327,6 +346,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-020",
       "question": "An administrator wants to configure a network printer so that Mac OS clients can discover and print to it automatically without manually installing driver packages. What protocol must be supported?",
       "options": [
         "A) Bonjour / AirPrint",
@@ -344,6 +364,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-021",
       "question": "What safety precaution must be strictly observed when servicing a laser printer's fuser assembly immediately after heavy printing operations?",
       "options": [
         "A) Wear static discharge gloves to protect the processor.",
@@ -361,6 +382,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-022",
       "question": "Which of the following describes the correct function of the 'Exposing' (writing) stage in laser printing?",
       "options": [
         "A) The laser beam selectively discharges areas of the photosensitive drum to form an electrostatic latent image.",
@@ -378,6 +400,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-023",
       "question": "A user reports that paper is jamming repeatedly inside a laser printer right after passing through the fuser unit, and the paper edges appear scorched or wrinkled. What is the likely cause?",
       "options": [
         "A) Damaged or failing fuser assembly rollers causing physical obstruction.",
@@ -395,6 +418,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-024",
       "question": "What is the primary characteristic of thermal direct printers compared to thermal transfer printers?",
       "options": [
         "A) Thermal direct printers use chemically treated heat-sensitive paper and do not require ink ribbons.",
@@ -412,6 +436,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-025",
       "question": "A technician sets up a shared network printer on a Windows domain server. Users on the network cannot connect to it by its hostname, but they can connect using its IP address. What service is failing?",
       "options": [
         "A) DNS",
@@ -429,6 +454,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-026",
       "question": "Which of the following maintenance steps is recommended when replacing a used toner cartridge in a laser printer?",
       "options": [
         "A) Vacuum spilled toner particles using a standard household vacuum cleaner.",
@@ -446,6 +472,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-027",
       "question": "A dot-matrix printer output contains text with horizontal white gaps running across all printed lines. What is the most probable cause?",
       "options": [
         "A) A damaged or broken print head pin that fails to strike the ribbon.",
@@ -463,6 +490,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-028",
       "question": "Which of the following printer interfaces allows direct connection to a computer via a serial bus protocol supporting high-speed data transfer and daisy-chaining, though rarely used for modern basic office printers?",
       "options": [
         "A) IEEE 1284 Parallel Port",
@@ -480,6 +508,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-029",
       "question": "A 3D printer user notices that the first layer of extruded plastic fails to adhere to the print bed surface. What corrective action should be taken?",
       "options": [
         "A) Level the print bed and apply an adhesive or heated bed surface.",
@@ -497,6 +526,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-030",
       "question": "What is the primary function of the developing stage in a laser printer?",
       "options": [
         "A) Toner particles with an electrostatic charge are attracted to the latent image on the photosensitive drum.",
@@ -514,6 +544,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-031",
       "question": "A user reports that an inkjet printer is printing skewed, crooked text and alignment lines overlap incorrectly. What maintenance routine should be run?",
       "options": [
         "A) Print head alignment utility",
@@ -531,6 +562,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-032",
       "question": "Which protocol is commonly used to manage and monitor printer toner levels, device status, and error alerts across an IP network?",
       "options": [
         "A) SNMP (Simple Network Management Protocol)",
@@ -548,6 +580,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-033",
       "question": "A laser printer outputs pages with random, scattered speckles and loose toner across the entire page background. What component is most likely malfunctioning?",
       "options": [
         "A) Fuser assembly failing to heat properly or defective toner cartridge leakage.",
@@ -565,6 +598,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-034",
       "question": "What is the primary advantage of using a network print server rather than sharing a printer directly connected to a single workstation?",
       "options": [
         "A) Print queues remain available and managed centrally even if individual client workstations are turned off.",
@@ -582,6 +616,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-035",
       "question": "A technician needs to connect an older legacy printer equipped only with a DB-25 female parallel port to a modern laptop that features only USB ports. What hardware solution is required?",
       "options": [
         "A) USB-to-Parallel IEEE 1284 converter cable",
@@ -599,6 +634,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-036",
       "question": "An office inkjet printer prints blank pages despite having full ink cartridges installed. What is the most likely cause?",
       "options": [
         "A) Dried ink clogging the tiny print head nozzles completely.",
@@ -616,6 +652,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-037",
       "question": "Which of the following describes the function of a thermal transfer printer ribbon?",
       "options": [
         "A) A film ribbon coated with wax or resin that is melted onto media by heated print head elements.",
@@ -633,6 +670,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-038",
       "question": "A laser printer user complains of repeated paper crumpling and accordion jams right inside the output door. What part should be inspected?",
       "options": [
         "A) Fuser assembly and exit rollers",
@@ -650,6 +688,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-039",
       "question": "When configuring a secure network printer in a corporate environment, why should unencrypted management protocols like HTTP or Telnet be disabled on the printer's embedded web server?",
       "options": [
         "A) To prevent attackers from intercepting administrator passwords and configuration data in cleartext.",
@@ -667,6 +706,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-040",
       "question": "A user notices that color printouts from an inkjet printer have completely incorrect, distorted hues (e.g., photos look overly blue or green). What is the most likely cause?",
       "options": [
         "A) A depleted or clogged color ink cartridge nozzle.",
@@ -684,6 +724,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-041",
       "question": "Which of the following maintenance tasks is specifically required for dot-matrix impact printers after extensive usage?",
       "options": [
         "A) Replacing worn-out ink ribbons and cleaning print head pins.",
@@ -701,6 +742,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-042",
       "question": "A technician is troubleshooting a network printer that randomly prints garbage characters (symbols and random glyphs) instead of the requested document. What is the most likely cause?",
       "options": [
         "A) Corrupt or incorrect printer driver installed on the host computer.",
@@ -718,6 +760,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-043",
       "question": "What is the primary function of the separation pad in a printer's paper feed mechanism?",
       "options": [
         "A) Applies friction to ensure only a single sheet of paper is fed from the stack at a time.",
@@ -735,6 +778,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-044",
       "question": "A laser printer outputs completely blank white pages even though the print queue processes successfully and toner is present. Which component is likely at fault?",
       "options": [
         "A) High-voltage power supply or primary corona wire failing to charge the drum.",
@@ -752,6 +796,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-045",
       "question": "Which type of 3D printer technology builds objects by curing liquid photosensitive resin layer-by-layer using ultraviolet (UV) light lasers?",
       "options": [
         "A) SLA (Stereolithography) / Resin 3D Printing",
@@ -769,6 +814,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-046",
       "question": "A user wants to share an older USB printer across a small office local area network without buying a dedicated print server PC. What device can be attached to the printer?",
       "options": [
         "A) Hardware print server box with an Ethernet port and USB printer port",
@@ -786,6 +832,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-047",
       "question": "What is the purpose of the cleaning blade in a laser printer cartridge assembly?",
       "options": [
         "A) Scrapes residual leftover toner off the photosensitive drum at the end of the imaging cycle.",
@@ -803,6 +850,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-048",
       "question": "A network technician configures a static IP address on a shared office laser printer. Shortly after, users report they can no longer print. What should the technician verify first?",
       "options": [
         "A) Verify that the printer's IP configuration matches the correct subnet mask, default gateway, and is not conflicting with another device.",
@@ -820,6 +868,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-049",
       "question": "Which of the following printer maintenance actions helps prevent paper jams caused by dust and paper debris buildup inside the paper feed path?",
       "options": [
         "A) Cleaning pickup rollers with isopropyl alcohol and removing paper dust debris.",
@@ -837,6 +886,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-PRINTERS-050",
       "question": "A laser printer user notices vertical dark smudges or repeating toner marks down the page at regular intervals matching the exact circumference of the photosensitive drum. What is the cause?",
       "options": [
         "A) A scratch, dent, or toner buildup on the photosensitive drum surface.",

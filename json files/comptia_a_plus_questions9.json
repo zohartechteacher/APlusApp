@@ -4,6 +4,7 @@
       "exam": "220-1202",
       "domain": "Software Troubleshooting",
       "objective": "3.2 Troubleshooting Network Issues",
+      "id": "1202-BANK-09-001",
       "question": "A technician receives a ticket indicating the user cannot resolve external web pages However, specific IP addresses are working. Which of the following does the technician MOST likely need to change on the workstation to resolve the issue?",
       "options": [
         "A) Default gateway",
@@ -21,6 +22,7 @@
       "exam": "220-1202",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Troubleshooting",
+      "id": "1202-BANK-09-002",
       "question": "A user is having phone issues after installing a new application that claims to optimize performance. The user downloaded the application directly from the vendor's website and is now experiencing high network utilization and is receiving repeated security warnings. Which of the following should the technician perform FIRST to mitigate the issue?",
       "options": [
         "A) Reset the phone to factory settings",
@@ -38,6 +40,7 @@
       "exam": "220-1202",
       "domain": "Operational Procedures",
       "objective": "4.1 Ticketing and Documentation",
+      "id": "1202-BANK-09-003",
       "question": "When a user calls in to report an issue, a technician submits a ticket on the user's behalf. Which of the following practices should the technician use to make sure the ticket is associated with the correct user?",
       "options": [
         "A) Have the user provide a callback phone number to be added to the ticket",
@@ -55,6 +58,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Operating System Features and Tools",
+      "id": "1202-BANK-09-004",
       "question": "Once weekly a user needs Linux to run a specific open-source application that is not available for the currently installed Windows platform. The user has limited bandwidth throughout the day. Which of the following solutions would be the MOST efficient, allowing for parallel execution of the Linux application and Windows applications?",
       "options": [
         "A) Install and run Linux and the required application in a PaaS cloud environment",
@@ -72,6 +76,7 @@
       "exam": "220-1202",
       "domain": "Operational Procedures",
       "objective": "4.3 Change Management",
+      "id": "1202-BANK-09-005",
       "question": "A change advisory board just approved a change request. Which of the following is the MOST likely next step in the change process?",
       "options": [
         "A) End user acceptance",
@@ -89,6 +94,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Common Threats and Vulnerabilities",
+      "id": "1202-BANK-09-006",
       "question": "Someone who is fraudulently claiming to be from a reputable bank calls a company employee. Which of the following describes this incident?",
       "options": [
         "A) Pretexting",
@@ -106,6 +112,7 @@
       "exam": "220-1202",
       "domain": "Operational Procedures",
       "objective": "4.1 Professionalism and Communication",
+      "id": "1202-BANK-09-007",
       "question": "A call center technician receives a call from a user asking how to update Windows. Which of the following describes what the technician should do?",
       "options": [
         "A) Have the user consider using an iPad if the user is unable to complete updates",
@@ -123,6 +130,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.3 Command Line Tools",
+      "id": "1202-BANK-09-008",
       "question": "The command cat comptia.txt was issued on a Linux terminal. Which of the following results should be expected?",
       "options": [
         "A) The contents of the text comptia.txt would be copied to another file",
@@ -140,6 +148,7 @@
       "exam": "220-1202",
       "domain": "Networking",
       "objective": "Wireless Security and Configuration",
+      "id": "1202-BANK-09-009",
       "question": "A wireless network is set up, but it is experiencing some interference from other nearby SSIDs. Which of the following can BEST resolve the interference?",
       "options": [
         "A) Changing channels",
@@ -157,6 +166,7 @@
       "exam": "220-1202",
       "domain": "Hardware",
       "objective": "Safety and Best Practices",
+      "id": "1202-BANK-09-010",
       "question": "A technician is replacing the processor in a desktop computer. Prior to opening the computer, the technician wants to ensure the internal components are protected. Which of the following safety procedures would BEST protect the components in the PC? (Choose two.)",
       "options": [
         "A) Utilizing an ESD strap.",
@@ -177,6 +187,7 @@
       "exam": "220-1202",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Troubleshooting",
+      "id": "1202-BANK-09-011",
       "question": "A technician is investigating an employee's smartphone that has the following symptoms: The device is hot even when it is not in use, applications crash, and certain applications are in portrait mode when they should be in landscape mode. Which of the following can the technician do to MOST likely resolve these issues with minimal impact? (Choose two.)",
       "options": [
         "A) Turn on autorotation.",
@@ -197,6 +208,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.3 Malware Remediation",
+      "id": "1202-BANK-09-012",
       "question": "A user reports that antivirus software indicates a computer is infected with viruses. The user thinks this happened while browsing the internet. The technician does not recognize the interface with which the antivirus message is presented. Which of the following is the NEXT step the technician should take?",
       "options": [
         "A) Shut down the infected computer and swap it with another computer.",
@@ -214,6 +226,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Operating System Installation and Upgrade",
+      "id": "1202-BANK-09-013",
       "question": "A technician is unable to join a Windows 10 laptop to a domain. Which of the following is the MOST likely reason?",
       "options": [
         "A) The domain's processor compatibility is not met.",
@@ -231,6 +244,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Storage and File Systems",
+      "id": "1202-BANK-09-014",
       "question": "A technician needs to format a USB drive to transfer 20GB of data from a Linux computer to a Windows computer. Which of the following filesystems will the technician MOST likely use?",
       "options": [
         "A) FAT32",
@@ -248,6 +262,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.5 Incident Response and Forensics",
+      "id": "1202-BANK-09-015",
       "question": "An incident handler needs to preserve evidence for possible litigation. Which of the following will the incident handler MOST likely do to preserve the evidence?",
       "options": [
         "A) Encrypt the files.",

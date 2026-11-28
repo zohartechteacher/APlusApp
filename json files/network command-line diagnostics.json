@@ -4,6 +4,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-001",
 "question": "A technician suspects that a workstation is resolving an incorrect IP address for a internal web server due to a stale DNS resolution cache. Which command should be executed on the Windows machine to clear this cache?",
 "options": [
 "A) ipconfig /release",
@@ -21,6 +22,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-002",
 "question": "A user on a Windows system has lost network access. The technician wants to discard the current APIPA IP address and request a fresh configuration from the local DHCP server. Which combination of commands should be executed? (Select TWO)",
 "options": [
 "A) ipconfig /release",
@@ -40,6 +42,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-003",
 "question": "A Linux workstation cannot reach local network resources. Which command displays all active network interfaces along with their assigned IPv4/IPv6 addresses on a modern Linux system?",
 "options": [
 "A) ip addr show",
@@ -57,6 +60,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-004",
 "question": "A technician needs to test basic layer 3 connectivity to the default gateway address 192.168.1.1. Which utility sends ICMP Echo Request packets to verify host reachability?",
 "options": [
 "A) ping",
@@ -74,6 +78,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-005",
 "question": "An administrator wants to determine the exact router hop where latency or packet loss is occurring between a local Windows client and a remote website. Which utility should be used?",
 "options": [
 "A) nslookup",
@@ -91,6 +96,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-006",
 "question": "A technician is troubleshooting domain name resolution issues on a macOS/Linux computer. Which command provides detailed DNS lookup info, including record types, TTL, and authoritative answer headers?",
 "options": [
 "A) dig",
@@ -108,6 +114,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-007",
 "question": "A Windows workstation can access servers by IP address but fails to connect when using hostnames. Which tool allows the technician to query the configured DNS server interactively?",
 "options": [
 "A) nslookup",
@@ -125,6 +132,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-008",
 "question": "Which Windows Command Prompt utility provides active TCP connection details, listening ports, and protocol statistics?",
 "options": [
 "A) netstat",
@@ -142,6 +150,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-009",
 "question": "A technician needs to map an IP address to a physical MAC address on a local segment. Which command displays the local Address Resolution Protocol cache?",
 "options": [
 "A) arp -a",
@@ -159,6 +168,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-010",
 "question": "Which Windows command displays the computer's MAC address, DHCP server IP, DNS server IP, and lease expiration dates?",
 "options": [
 "A) ipconfig /all",
@@ -176,6 +186,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-011",
 "question": "A technician wants to continuously ping a server address 10.0.0.5 until manually stopped in Windows Command Prompt. Which syntax should be used?",
 "options": [
 "A) ping -t 10.0.0.5",
@@ -193,6 +204,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-012",
 "question": "Which Linux terminal utility is equivalent to the Windows 'tracert' tool for tracking network path hops?",
 "options": [
 "A) traceroute",
@@ -210,6 +222,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-013",
 "question": "A technician is using PowerShell to test if port 80 (HTTP) is open and responding on remote web server 'web.corp.local'. Which cmdlet should be used?",
 "options": [
 "A) Test-NetConnection -ComputerName web.corp.local -Port 80",
@@ -227,6 +240,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-014",
 "question": "A Windows workstation displays a local IP address of 169.254.12.88. What command sequence will attempt to release this self-assigned APIPA address and request a new address from a DHCP server? (Select TWO)",
 "options": [
 "A) ipconfig /release",
@@ -246,6 +260,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-015",
 "question": "A Windows client machine is having issues connecting to resources on a remote subnet. Which command displays the local IP routing table?",
 "options": [
 "A) route print",
@@ -263,6 +278,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-016",
 "question": "Which Linux command updates or requests a new DHCP lease on an interface named eth0?",
 "options": [
 "A) dhclient eth0",
@@ -280,6 +296,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-017",
 "question": "A technician suspects a duplicate IP address conflict on the local subnet. Which command displays IP-to-MAC mappings to verify which MAC address responds to an IP address?",
 "options": [
 "A) arp -a",
@@ -297,6 +314,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-018",
 "question": "Which Windows tool combines features of 'ping' and 'tracert' by measuring packet loss statistics per hop over a designated duration?",
 "options": [
 "A) pathping",
@@ -314,6 +332,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-019",
 "question": "A technician wants to view all DNS records currently stored in the Windows local DNS resolver cache. Which command should be used?",
 "options": [
 "A) ipconfig /displaydns",
@@ -331,6 +350,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-020",
 "question": "Which command on a Linux system is traditionally used to view legacy network interface configurations (though largely superseded by 'ip')?",
 "options": [
 "A) ifconfig",
@@ -348,6 +368,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-021",
 "question": "To resolve an IP hostname into an IP address using ICMP, a technician uses 'ping hostname'. What flag performs a reverse lookup to find a hostname given an IP address in Windows ping?",
 "options": [
 "A) ping -a IP_Address",
@@ -365,6 +386,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-022",
 "question": "A technician needs to check executable programs associated with active open network listening ports on a Windows server. Which netstat command option displays the associated process IDs (PIDs) and process names?",
 "options": [
 "A) netstat -ano",
@@ -382,6 +404,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-023",
 "question": "Which PowerShell cmdlet is used to query DNS resource records, acting as a modern replacement for nslookup?",
 "options": [
 "A) Resolve-DnsName",
@@ -399,6 +422,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-024",
 "question": "A network client cannot reach external internet sites, but can ping other machines on the same local subnet. Which diagnostic check should be performed first using command line tools?",
 "options": [
 "A) Ping the default gateway IP address",
@@ -416,6 +440,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-025",
 "question": "Which parameter for the 'ipconfig' command forces a Windows host to re-register its host name and IP address with configured DNS servers?",
 "options": [
 "A) ipconfig /registerdns",
@@ -433,6 +458,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-026",
 "question": "A user is experiencing poor performance on a Linux system. The technician wants to display real-time active socket connections and listening ports. Which modern Linux command replaces netstat?",
 "options": [
 "A) ss",
@@ -450,6 +476,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-027",
 "question": "Which command clears all static and dynamic entries stored in the Windows ARP cache?",
 "options": [
 "A) arp -d *",
@@ -467,6 +494,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-028",
 "question": "A computer receives ICMP time-exceeded messages during path discovery. Which command relies on incremental Time To Live (TTL) adjustments to trace path hops?",
 "options": [
 "A) tracert",
@@ -484,6 +512,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-029",
 "question": "A technician needs to check basic ICMP echo connectivity in Linux. By default, how does the Linux 'ping' command behave differently from Windows ping?",
 "options": [
 "A) Linux ping continues sending packets infinitely until stopped manually (Ctrl+C)",
@@ -501,6 +530,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-030",
 "question": "Which command options in nslookup allow a technician to explicitly specify a server target such as 8.8.8.8 to test name resolution?",
 "options": [
 "A) nslookup hostname 8.8.8.8",
@@ -518,6 +548,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-031",
 "question": "A technician suspects that a workstation has a bad default gateway configuration. Which command output on a Windows machine displays the default gateway IP?",
 "options": [
 "A) ipconfig",
@@ -535,6 +566,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-032",
 "question": "Which diagnostic command tests local loopback functionality on an IP host without sending traffic over physical wire?",
 "options": [
 "A) ping 127.0.0.1",
@@ -552,6 +584,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-033",
 "question": "Which netstat switch displays network statistics organized by protocol (e.g., IP, ICMP, TCP, UDP)?",
 "options": [
 "A) netstat -s",
@@ -569,6 +602,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-034",
 "question": "A network admin needs to trace path hops on a Linux server using ICMP instead of the default UDP packets. Which parameter should be used with traceroute?",
 "options": [
 "A) traceroute -I",
@@ -586,6 +620,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-035",
 "question": "Which Windows command can be used to display or alter NetBIOS over TCP/IP (NBT) name resolution tables?",
 "options": [
 "A) nbtstat",
@@ -603,6 +638,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-036",
 "question": "A technician wants to query a specific mail server record (MX) using nslookup. What sequence of commands should be entered into the interactive nslookup prompt?",
 "options": [
 "A) set type=MX followed by domain name entry",
@@ -620,6 +656,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-037",
 "question": "Which Linux command displays modern default gateway routes and network path information?",
 "options": [
 "A) ip route show",
@@ -637,6 +674,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-038",
 "question": "A user's host is sending traffic to an incorrect next-hop router. Which utility can add a static route directly to the host routing table?",
 "options": [
 "A) route",
@@ -654,6 +692,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-039",
 "question": "Which command line utility displays the host name of the current computer operating system session?",
 "options": [
 "A) hostname",
@@ -671,6 +710,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-040",
 "question": "A technician executes 'ping -f -l 1472 192.168.1.1' on Windows. What purpose do these parameters serve?",
 "options": [
 "A) Test for Maximum Transmission Unit (MTU) packet fragmentation limits",
@@ -688,6 +728,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-041",
 "question": "Which Linux DNS lookup tool is simpler than 'dig' and outputs basic IP address mappings by default?",
 "options": [
 "A) host",
@@ -705,6 +746,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-042",
 "question": "What does a ping response showing 'Destination Host Unreachable' indicate?",
 "options": [
 "A) The local system or local router cannot discover an IP route or ARP entry to the target host",
@@ -722,6 +764,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-043",
 "question": "What does a ping result showing 'Request Timed Out' typically imply?",
 "options": [
 "A) The target host did not respond within the default timeout period (often dropped by firewall or powered off)",
@@ -739,6 +782,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-044",
 "question": "Which command forces a Windows network adapter to release its active IPv6 address configuration back to the network router/DHCPv6 server?",
 "options": [
 "A) ipconfig /release6",
@@ -756,6 +800,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-045",
 "question": "Which command renews IPv6 network leases on Windows?",
 "options": [
 "A) ipconfig /renew6",
@@ -773,6 +818,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-046",
 "question": "A technician needs to find the process ID (PID) associated with a rogue port listening on a Linux machine. Which command combination displays listening ports with process names and PIDs?",
 "options": [
 "A) ss -tulpn",
@@ -790,6 +836,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-047",
 "question": "A Windows user cannot resolve hostnames. The technician runs 'nslookup server1' and receives 'DNS request timed out.' Which commands can help diagnose or fix the issue? (Select TWO)",
 "options": [
 "A) ping [DNS_Server_IP]",
@@ -809,6 +856,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-048",
 "question": "Which Linux terminal tool is commonly used to perform real-time continuous path tracing combining ping and traceroute statistics into an interactive view?",
 "options": [
 "A) mtr",
@@ -826,6 +874,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-049",
 "question": "A technician wants to view detailed system information, including OS version, network card details, hotfixes, and domain membership via Windows CLI. Which command should be run?",
 "options": [
 "A) systeminfo",
@@ -843,6 +892,7 @@
 "exam": "220-1201",
 "domain": "Network Troubleshooting",
 "objective": "5.3 Troubleshooting Networks",
+"id": "1201-NETWORK-COMMAND-LINE-DIAGNOSTICS-050",
 "question": "Which command line sequence in PowerShell resets all TCP/IP stack configurations to default state on a malfunctioning Windows computer?",
 "options": [
 "A) netsh int ip reset",

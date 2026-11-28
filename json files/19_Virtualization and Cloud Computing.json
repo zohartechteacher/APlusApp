@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-001",
       "question": "A technician installs a Type 2 hypervisor on a Windows 11 workstation, creates a virtual machine, and attempts to power it on. An error indicates that hardware acceleration is unavailable. What should the technician do FIRST to resolve this issue?",
       "options": [
         "A) Enable Intel VT-x or AMD-V in the BIOS/UEFI firmware",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-002",
       "question": "Which type of hypervisor runs directly on the host computer's physical hardware without requiring an underlying host operating system?",
       "options": [
         "A) Type 1 (bare-metal)",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-003",
       "question": "A school computer lab needs every student to receive a clean, identical desktop image each time they log in, with all local changes wiped upon logout. Which VDI model best meets this requirement?",
       "options": [
         "A) Non-persistent VDI",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-004",
       "question": "Which of the following is the primary difference between a container and a traditional virtual machine (VM)?",
       "options": [
         "A) Containers share the host's OS kernel rather than including an entire guest OS",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-005",
       "question": "A technician needs to configure a virtual machine so that it receives its own IP address directly from the local network's DHCP server and can be accessed by other physical computers on the LAN. Which virtual networking mode should be selected?",
       "options": [
         "A) Bridged",
@@ -89,6 +94,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-006",
       "question": "A security analyst receives a suspicious executable file and wants to run it to observe its behavior without risking infection to the host operating system. Which technology is best suited for this task?",
       "options": [
         "A) Sandbox",
@@ -106,6 +112,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-007",
       "question": "Which of the following are examples of Type 2 (hosted) hypervisors? (Select TWO)",
       "options": [
         "A) Oracle VM VirtualBox",
@@ -125,6 +132,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-008",
       "question": "A software developer uses a utility on a Windows 11 PC to play classic Super Nintendo games compiled for different hardware without using a hypervisor. What technology is being used?",
       "options": [
         "A) Emulation",
@@ -142,6 +150,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-009",
       "question": "Which virtual disk file extension is natively associated with Microsoft Hyper-V?",
       "options": [
         "A) .vhdx",
@@ -159,6 +168,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-010",
       "question": "A technician wants multiple virtual machines on a single workstation to communicate with each other and the host OS, while completely blocking them from accessing the internet or external LAN. Which network mode should be configured?",
       "options": [
         "A) Host-only",
@@ -176,6 +186,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-011",
       "question": "What is the biggest operational risk when hosting multiple critical virtual machines on a single physical server?",
       "options": [
         "A) If the physical host fails, all virtual machines running on it immediately go offline",
@@ -193,6 +204,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-012",
       "question": "A technician is configuring storage for a new virtual machine on a laptop with limited free hard drive space. Which virtual disk allocation method allows the disk file to start small and grow as data is added up to a specified limit?",
       "options": [
         "A) Dynamic configuration",
@@ -210,6 +222,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-013",
       "question": "Which VDI endpoint device contains no local operating system of its own and is specifically designed to connect to a single VDI protocol?",
       "options": [
         "A) Zero client",
@@ -227,6 +240,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-014",
       "question": "Before installing major updates inside a critical virtual machine, an administrator wants to preserve the VM's exact current state, data, and hardware configuration so it can be rolled back if the update fails. What feature should the administrator use?",
       "options": [
         "A) Snapshot / Checkpoint",
@@ -244,6 +258,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-015",
       "question": "Which command-line utility in Windows allows a technician to verify whether CPU virtualization extensions and SLAT are supported and enabled for Hyper-V?",
       "options": [
         "A) systeminfo",
@@ -261,6 +276,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-016",
       "question": "Why must anti-malware software be installed inside each individual guest virtual machine even when the host machine already runs enterprise antivirus?",
       "options": [
         "A) The host machine cannot scan inside the virtualized environments of running VMs for viruses",
@@ -278,6 +294,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-017",
       "question": "Which default VM networking mode allows a guest OS to access the internet using the host computer's IP address while keeping the guest on a separate private internal subnet?",
       "options": [
         "A) Network Address Translation (NAT)",
@@ -295,6 +312,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-018",
       "question": "An organization uses both Oracle VirtualBox and VMware Workstation across different departments and requires technicians to share and run VM disk images across both platforms. What concept does this describe?",
       "options": [
         "A) Cross-platform virtualization",
@@ -312,6 +330,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-019",
       "question": "Which of the following are recommended security best practices when hardening a virtual machine? (Select THREE)",
       "options": [
         "A) Disable unnecessary virtual hardware such as USB ports and optical drives",
@@ -332,6 +351,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-020",
       "question": "What is the industry-standard tool used by developers and DevOps teams to build, package, and manage lightweight application containers?",
       "options": [
         "A) Docker",
@@ -349,6 +369,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-021",
       "question": "When allocating CPU resources to a guest virtual machine on a workstation, what is the general rule of thumb to prevent the host and VM from competing for processing power?",
       "options": [
         "A) Do not allocate more than 50% of the host's CPU power to the VM",
@@ -366,6 +387,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-022",
       "question": "A user notices that when a single tab crashes in Google Chrome or Microsoft Edge, the rest of the browser windows remain open and responsive. Which virtualization/isolation concept makes this possible?",
       "options": [
         "A) Browser tab sandboxing",
@@ -383,6 +405,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-023",
       "question": "Which term is another name for a hypervisor?",
       "options": [
         "A) Virtual Machine Manager (VMM)",
@@ -400,6 +423,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-024",
       "question": "What two essential components must be included in a complete virtual machine backup to ensure the VM can be fully restored?",
       "options": [
         "A) Configuration files and virtual disks",
@@ -417,6 +441,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-025",
       "question": "A remote employee uses a standard, full-featured laptop capable of running local office applications while also connecting to a corporate Virtual Desktop Infrastructure (VDI). How is this endpoint classified?",
       "options": [
         "A) Thick client",
@@ -434,6 +459,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-026",
       "question": "A startup company wants to deploy a custom web application without buying physical servers or managing the underlying operating systems, runtime environments, or hardware maintenance. Which cloud service model should they choose?",
       "options": [
         "A) Platform as a Service (PaaS)",
@@ -451,6 +477,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-027",
       "question": "Which NIST cloud characteristic describes a provider combining massive amounts of compute, storage, and network hardware behind the scenes to serve multiple customers dynamically?",
       "options": [
         "A) Resource pooling",
@@ -468,6 +495,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-028",
       "question": "An e-commerce company experiences massive traffic spikes during holiday sales and configures its cloud environment to automatically add virtual web servers during peak demand and scale them back down afterward. Which cloud concept does this illustrate?",
       "options": [
         "A) Rapid elasticity",
@@ -485,6 +513,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-029",
       "question": "A small business subscribes to Microsoft 365 and Google Workspace so employees can access email and documents directly through a web browser without installing software locally. Which cloud model is this?",
       "options": [
         "A) Software as a Service (SaaS)",
@@ -502,6 +531,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-030",
       "question": "A healthcare network keeps sensitive patient databases on internal servers behind its own firewall while using Microsoft Azure to host public-facing appointment scheduling web servers. What cloud deployment model is this?",
       "options": [
         "A) Hybrid cloud",
@@ -519,6 +549,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-031",
       "question": "Which NIST cloud characteristic allows an administrator to log into a cloud portal and spin up a new virtual server in two minutes without contacting a salesperson or technician?",
       "options": [
         "A) On-demand self-service",
@@ -536,6 +567,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-032",
       "question": "Three regional universities collaborate on a joint climate research project and share the costs and infrastructure of a dedicated cloud environment built specifically for their shared goals. Which cloud deployment model are they using?",
       "options": [
         "A) Community cloud",
@@ -553,6 +585,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-033",
       "question": "A systems administrator rents virtual machines, virtual storage volumes, and virtual networks from AWS, and is responsible for installing and patching the operating systems on those VMs. Which cloud service model is being used?",
       "options": [
         "A) Infrastructure as a Service (IaaS)",
@@ -570,6 +603,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-034",
       "question": "Which cloud billing model tracks a customer's exact consumption of CPU cycles, storage, and bandwidth—similar to a residential electric bill—and charges strictly for what is used?",
       "options": [
         "A) Metered utilization",
@@ -587,6 +621,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-035",
       "question": "A government agency requires complete control over its physical hardware, strict compliance behind its own firewall, and exclusive access limited only to authorized agency personnel. Which cloud model best fits this scenario?",
       "options": [
         "A) Private cloud",
@@ -604,6 +639,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-036",
       "question": "Which of the following are common disadvantages or tradeoffs an organization faces when migrating to a public SaaS solution? (Select TWO)",
       "options": [
         "A) Loss of strict administrative control over infrastructure",
@@ -623,6 +659,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-037",
       "question": "What cloud feature ensures that a user's emails, calendar entries, and OneDrive documents remain automatically updated across their desktop PC, laptop, and smartphone?",
       "options": [
         "A) File synchronization",
@@ -640,6 +677,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-038",
       "question": "A cloud provider guarantees 99.999% uptime by automatically failing over virtual servers to redundant data centers if a hardware outage occurs. Which cloud concept does this represent?",
       "options": [
         "A) High availability (HA)",
@@ -657,6 +695,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-039",
       "question": "In which cloud deployment model does a third-party provider own all the physical hardware and offer computing resources over the public internet to any individual or business that signs up?",
       "options": [
         "A) Public cloud",
@@ -674,6 +713,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-040",
       "question": "Which of the following factors most heavily influences an organization's decision when choosing between a public, private, or hybrid cloud model? (Select THREE)",
       "options": [
         "A) Available IT budget",
@@ -694,6 +734,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-041",
       "question": "A company pays for a fixed 50 Mbps cloud bandwidth plan, and the cloud provider monitors usage to ensure efficient delivery and allow plan upgrades to 100 Mbps when needed. What cloud characteristic describes this monitoring and billing capability?",
       "options": [
         "A) Measured service",
@@ -711,6 +752,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-042",
       "question": "A technician installs Hyper-V on a Windows 10 Pro desktop to test Linux distributions. Which category of virtualization does this setup represent?",
       "options": [
         "A) Client-side / Host-guest virtualization",
@@ -728,6 +770,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-043",
       "question": "Which Hyper-V feature allows the operating system to monitor network traffic passing between virtual machines on a virtual switch?",
       "options": [
         "A) Extensible switch",
@@ -745,6 +788,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-044",
       "question": "A corporate user logs into their VDI session every morning and finds their custom desktop wallpaper, saved files, and installed shortcuts exactly as they left them the previous day. Which VDI configuration is in use?",
       "options": [
         "A) Persistent VDI",
@@ -762,6 +806,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-045",
       "question": "What type of file is typically downloaded from an OS vendor's website to serve as the virtual optical installation disc when creating a new virtual machine?",
       "options": [
         "A) .iso",
@@ -779,6 +824,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-046",
       "question": "When calculating virtual CPU allocations for a virtual machine on a host with a 6-core processor that supports simultaneous multithreading, how many logical threads are available to the hypervisor?",
       "options": [
         "A) 12 threads",
@@ -796,6 +842,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-047",
       "question": "An organization wants to completely shut down its on-premises server room and offload all physical hardware maintenance, power, and cooling responsibilities to a third-party vendor. Which cloud model allows them to achieve this?",
       "options": [
         "A) Public cloud",
@@ -813,6 +860,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-048",
       "question": "A music streaming service like Spotify or a web-based email service like Gmail is an example of which cloud computing category?",
       "options": [
         "A) Software as a Service (SaaS)",
@@ -830,6 +878,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-049",
       "question": "A security administrator needs to test a completely offline legacy application in a virtual machine and wants zero risk of network traffic entering or leaving the VM. Which network setting should be selected in the hypervisor?",
       "options": [
         "A) No networking (Not attached)",
@@ -847,6 +896,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Cloud Computing Concepts",
+      "id": "1201-VIRTUALIZATION-AND-CLOUD-COMPUTING-050",
       "question": "Which cloud service model provides developers with automated tools, databases, and runtime frameworks over the internet so they do not have to act as system administrators for the underlying servers?",
       "options": [
         "A) Platform as a Service (PaaS)",

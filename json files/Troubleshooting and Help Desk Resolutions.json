@@ -4,6 +4,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.3 Supporting Web Browsers and OS Security",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-001",
 "question": "Ticket Note: Multiple end users report receiving 'NET::ERR_CERT_DATE_INVALID' warnings when accessing internal web applications. Inspection shows the local system clocks are offset by 3 hours due to a failed domain synchronization. What is the precise resolution?",
 "options": [
 "A) Resync local system time with the NTP server",
@@ -21,6 +22,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-002",
 "question": "Ticket Note: An office worker reports that printing print jobs results in blank pages coming out of an network laser printer. The toner cartridge was recently replaced. What is the precise resolution?",
 "options": [
 "A) Remove the protective sealing tape from the toner cartridge",
@@ -38,6 +40,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-003",
 "question": "Ticket Note: An administrator reviews a BSOD crash dump using WinDbg. The bugcheck analysis highlights 'DRIVER_IRQL_NOT_LESS_OR_EQUAL' pointing directly to 'nvlddmkm.sys'. What is the precise resolution?",
 "options": [
 "A) Roll back or update the graphics card driver",
@@ -55,6 +58,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-004",
 "question": "Ticket Note: Print jobs sent to a shared network printer sit in the queue with status 'Printing' indefinitely, blocking all subsequent user jobs. What is the precise resolution?",
 "options": [
 "A) Stop the Print Spooler service, clear %systemroot%\\System32\\Spool\\PRINTERS, and restart Spooler",
@@ -72,6 +76,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.4 Malware Detection and Removal",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-005",
 "question": "Ticket Note: User reports pop-up advertisements appearing on the desktop even when browser windows are closed. Task Manager reveals a process running from 'C:\\Users\\User\\AppData\\Local\\Temp\\adrun.exe'. What is the precise resolution?",
 "options": [
 "A) Isolate the workstation from the network and run an anti-malware scan",
@@ -89,6 +94,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.3 Network Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-006",
 "question": "Ticket Note: End user cannot connect to internal shares. IPConfig shows IP address 169.254.43.12 with subnet mask 255.255.0.0. What is the precise resolution?",
 "options": [
 "A) Troubleshoot connectivity to the DHCP server or verify IP scope exhaustion",
@@ -106,6 +112,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-007",
 "question": "Ticket Note: User reports system slowdown and crash dumps with 'CRITICAL_PROCESS_DIED'. System File Checker reports corrupt files that could not be repaired. What is the precise resolution?",
 "options": [
 "A) Execute DISM /Online /Cleanup-Image /RestoreHealth",
@@ -123,6 +130,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-008",
 "question": "Ticket Note: Printed pages from a laser printer exhibit dark vertical black streaks running down the entire page. What is the precise resolution?",
 "options": [
 "A) Replace the drum unit or clean the primary corona wire",
@@ -140,6 +148,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.3 Supporting Web Browsers and OS Security",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-009",
 "question": "Ticket Note: User gets a 'Certificate Name Mismatch' error when navigating to 'https://mail.company.com'. The certificate subject name lists 'legacy-mail.company.com'. What is the precise resolution?",
 "options": [
 "A) Update the SSL/TLS certificate on the server to include the current domain name/SAN",
@@ -157,6 +166,7 @@
 "exam": "220-1201",
 "domain": "Mobile Devices",
 "objective": "1.4 Mobile Device Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-010",
 "question": "Ticket Note: Mobile user states smartphone battery drains rapidly and device gets warm to touch even when idle. Diagnostic logs show constant background location requests. What is the precise resolution?",
 "options": [
 "A) Review location permissions and revoke access for unnecessary background apps",
@@ -174,6 +184,7 @@
 "exam": "220-1202",
 "domain": "Software Troubleshooting",
 "objective": "3.1 OS & Application Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-011",
 "question": "Ticket Note: User reports error 'The operational system could not be loaded because a required file is missing or contains errors: \\Windows\\System32\\winload.efi'. What is the precise resolution?",
 "options": [
 "A) Boot to Windows Recovery Environment and run bootrec /rebuildbcd",
@@ -191,6 +202,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-012",
 "question": "Ticket Note: Paper jams occur frequently at the tray feeder of an office laser printer. Physical inspection shows worn and smooth rubber rollers. What is the precise resolution?",
 "options": [
 "A) Replace the paper pickup rollers / maintenance kit",
@@ -208,6 +220,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.2 Local Security Settings",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-013",
 "question": "Ticket Note: A developer cannot connect via SSH (Port 22) to a remote Linux instance from their Windows host, receiving connection timeouts. Local network ping works. What is the precise resolution?",
 "options": [
 "A) Create an Outbound rule allowing TCP Port 22 in Windows Defender Firewall",
@@ -225,6 +238,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.4 Troubleshooting Storage",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-014",
 "question": "Ticket Note: Server OS logs show S.M.A.R.T Error: 'Reallocated Sectors Count exceeding threshold'. User experiences intermittent system freezes. What is the precise resolution?",
 "options": [
 "A) Immediately back up data and replace the hard drive",
@@ -242,6 +256,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-015",
 "question": "Ticket Note: Windows workstation experiences crash dumps with code 'PAGE_FAULT_IN_NONPAGED_AREA'. Testing reveals memory address corruption. What is the precise resolution?",
 "options": [
 "A) Run Windows Memory Diagnostic and replace failing RAM stick",
@@ -259,6 +274,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.3 Network Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-016",
 "question": "Ticket Note: User can access websites using IP addresses (e.g., 1.1.1.1), but cannot navigate to site URLs (e.g., www.comptia.org). What is the precise resolution?",
 "options": [
 "A) Update workstation DNS server settings to a valid address",
@@ -276,6 +292,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.4 Malware Detection and Removal",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-017",
 "question": "Ticket Note: Ransomware alert triggered on a Finance computer. User files are acquiring '.locked' extensions and ransom notes are generating. What is the precise resolution?",
 "options": [
 "A) Immediately disconnect the Ethernet network cable and disable Wi-Fi",
@@ -293,6 +310,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-018",
 "question": "Ticket Note: Thermal receipt printer outputs paper, but printed receipts are completely blank. The roll was recently replaced by staff. What is the precise resolution?",
 "options": [
 "A) Flip or reload the thermal paper roll to face the correct side toward the printhead",
@@ -310,6 +328,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-019",
 "question": "Ticket Note: Workstation displays 'Operating System Not Found' at boot. BIOS/UEFI utility indicates boot order prioritizes USB external drive before internal SSD. USB flash drive is attached. What is the precise resolution?",
 "options": [
 "A) Remove the USB drive and adjust boot order priority in BIOS",
@@ -327,6 +346,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.2 Troubleshooting Power & Display",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-020",
 "question": "Ticket Note: Desktop PC turns off unexpectedly after 10 minutes of high CPU usage. System logs show CPU temperature reaching 105C prior to shutdown. What is the precise resolution?",
 "options": [
 "A) Clean dust from heatsink, apply fresh thermal paste, and verify cooler mounting",
@@ -344,6 +364,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.3 Supporting Web Browsers and OS Security",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-021",
 "question": "Ticket Note: Users report 'Untrusted Root Certificate' warnings when opening company HTTPS intranet sites. Local certificates are issued by internal enterprise CA. What is the precise resolution?",
 "options": [
 "A) Deploy the Internal Root CA Certificate to client Trusted Root Certification Authorities store",
@@ -361,6 +382,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-022",
 "question": "Ticket Note: Printouts from an inkjet printer have missing horizontal lines and faded colors despite full ink tanks. What is the precise resolution?",
 "options": [
 "A) Perform a printhead cleaning utility routine from printer maintenance menu",
@@ -378,6 +400,7 @@
 "exam": "220-1202",
 "domain": "Software Troubleshooting",
 "objective": "3.2 Mobile OS & App Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-023",
 "question": "Ticket Note: Mobile user reports corporate email app crashes immediately upon opening. Other apps work normally. App update was installed last night. What is the precise resolution?",
 "options": [
 "A) Clear application cache/data or reinstall the application",
@@ -395,6 +418,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.3 Network Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-024",
 "question": "Ticket Note: User reports intermittent network connectivity. Cable tester reveals wire pairs 1 and 3 are swapped on an RJ45 termination. What is the precise resolution?",
 "options": [
 "A) Re-terminate the cable ends using standard T568B wiring pinout on both ends",
@@ -412,6 +436,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-025",
 "question": "Ticket Note: Windows updates repeatedly fail to install with error 0x800f081f. Windows Update Troubleshooter failed to fix the problem. What is the precise resolution?",
 "options": [
 "A) Reset Windows Update components and clear %systemroot%\\SoftwareDistribution folder",
@@ -429,6 +454,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-026",
 "question": "Ticket Note: Laser printer output smudges easily when touched; black toner wipes off the paper easily. What is the precise resolution?",
 "options": [
 "A) Replace the fuser assembly",
@@ -446,6 +472,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.4 Malware Detection and Removal",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-027",
 "question": "Ticket Note: System infected with persistent rootkit malware. Antivirus scanning in standard mode fails to clean hidden files. System restore point is compromised. What is the precise resolution?",
 "options": [
 "A) Boot system from clean external recovery media and perform offline scan / OS rebuild",
@@ -463,6 +490,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.2 Troubleshooting Power & Display",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-028",
 "question": "Ticket Note: Monitor connected via DisplayPort displays 'No Signal'. Computer lights turn on and fans spin. Testing monitor on another PC works fine. What is the precise resolution?",
 "options": [
 "A) Reseat or replace the dedicated graphics card and verify power connections",
@@ -480,6 +508,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-029",
 "question": "Ticket Note: User logs into Windows 11 PC and receives error: 'You've been logged in with a temporary profile'. Files on desktop are missing. What is the precise resolution?",
 "options": [
 "A) Fix profile SID key registry pointers under HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\ProfileList",
@@ -497,6 +526,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.4 Troubleshooting Storage",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-030",
 "question": "Ticket Note: A RAID 5 array shows status 'Degraded' after a single hard drive failure indicator light turns amber. What is the precise resolution?",
 "options": [
 "A) Replace the failed drive and initiate array rebuild",
@@ -514,6 +544,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.3 Supporting Web Browsers and OS Security",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-031",
 "question": "Ticket Note: Browser warning 'Your Connection is Not Private: SEC_ERROR_UNKNOWN_ISSUER' appears on all workstations after installing a new edge proxy/firewall inspection appliance. What is the precise resolution?",
 "options": [
 "A) Install the Proxy SSL Inspection CA certificate on all client machines",
@@ -531,6 +562,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.3 Network Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-032",
 "question": "Ticket Note: Wireless laptop user experiences frequent disconnects while moving between office rooms. Signal strength drops drastically when roaming between access points. What is the precise resolution?",
 "options": [
 "A) Adjust Wi-Fi AP channel overlap and roaming aggressiveness on wireless adapter properties",
@@ -548,6 +580,7 @@
 "exam": "220-1202",
 "domain": "Software Troubleshooting",
 "objective": "3.1 OS & Application Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-033",
 "question": "Ticket Note: Legacy accounting software crashes on launch on Windows 11 with DLL incompatibility errors. It functioned on Windows 7. What is the precise resolution?",
 "options": [
 "A) Configure executable properties to run in Windows 7 Compatibility Mode",
@@ -565,6 +598,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-034",
 "question": "Ticket Note: Laser printer printouts show repeating horizontal dots or marks every 3 inches down the page. What is the precise resolution?",
 "options": [
 "A) Inspect and clean or replace the toner drum roller",
@@ -582,6 +616,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.4 Malware Detection and Removal",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-035",
 "question": "Ticket Note: Malicious process keeps restarting itself automatically immediately after being terminated in Task Manager. What is the precise resolution?",
 "options": [
 "A) Boot system into Safe Mode to stop persistence services, then isolate and remove malware",
@@ -599,6 +634,7 @@
 "exam": "220-1201",
 "domain": "Mobile Devices",
 "objective": "1.4 Mobile Device Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-036",
 "question": "Ticket Note: Mobile tablet screen does not respond to touch input in specific corner regions after being dropped. No glass cracks are visible. What is the precise resolution?",
 "options": [
 "A) Replace the digitizer display assembly",
@@ -616,6 +652,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-037",
 "question": "Ticket Note: Computer displays error 'BOOTMGR is missing. Press Ctrl+Alt+Del to restart'. What is the precise resolution?",
 "options": [
 "A) Boot to Windows installation media, open command prompt, and run bootrec /fixboot",
@@ -633,6 +670,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.3 Troubleshooting Laptops",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-038",
 "question": "Ticket Note: Laptop user states built-in display screen is extremely dim; image is faintly visible when shining a flashlight directly at the screen. What is the precise resolution?",
 "options": [
 "A) Replace the screen backlight inverter or LCD assembly",
@@ -650,6 +688,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.2 Local Security Settings",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-039",
 "question": "Ticket Note: User reports web server hosting local files cannot be accessed by external branch office PCs. Firewall logs show dropped inbound TCP packets on port 80. What is the precise resolution?",
 "options": [
 "A) Create an Inbound Rule allowing TCP Port 80 on Windows Defender Firewall",
@@ -667,6 +706,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.2 Troubleshooting Power & Display",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-040",
 "question": "Ticket Note: A desktop PC powers on, fans spin at maximum speed, but no video display appears and motherboard emits 3 long audible beeps. What is the precise resolution?",
 "options": [
 "A) Reseat or replace the system RAM modules",
@@ -684,6 +724,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-041",
 "question": "Ticket Note: A system crashes with BSOD error 'INACCESSIBLE_BOOT_DEVICE' after an administrator changed Storage Controller Mode in BIOS from IDE to AHCI. What is the precise resolution?",
 "options": [
 "A) Revert BIOS Storage Mode back to IDE or install appropriate AHCI storage drivers",
@@ -701,6 +742,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.3 Network Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-042",
 "question": "Ticket Note: User reports extremely slow network speeds. Switch port status shows duplex mismatch (Half-Duplex on PC, Full-Duplex on Switch). What is the precise resolution?",
 "options": [
 "A) Configure Ethernet adapter and switch port speed/duplex settings to Auto-Negotiation",
@@ -718,6 +760,7 @@
 "exam": "220-1202",
 "domain": "Software Troubleshooting",
 "objective": "3.1 OS & Application Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-043",
 "question": "Ticket Note: Users report slow system startup performance. Task Manager shows third-party application 'AppSync.exe' high startup impact. What is the precise resolution?",
 "options": [
 "A) Disable 'AppSync.exe' under Task Manager Startup Apps tab",
@@ -735,6 +778,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.5 Troubleshooting Printers",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-044",
 "question": "Ticket Note: Shared network printer goes offline periodically for all users. Ping tests show intermittent packet loss to printer IP. Ethernet cable is verified good. What is the precise resolution?",
 "options": [
 "A) Upgrade printer network interface firmware or replace internal NIC",
@@ -752,6 +796,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.4 Malware Detection and Removal",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-045",
 "question": "Ticket Note: Browser home page is forcibly redirected to 'search-malicious-site.com' and settings are locked by administrative policy on a non-domain PC. What is the precise resolution?",
 "options": [
 "A) Quarantine host, remove malicious browser extension / policy registry entries, and scan system",
@@ -769,6 +814,7 @@
 "exam": "220-1201",
 "domain": "Mobile Devices",
 "objective": "1.4 Mobile Device Troubleshooting",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-046",
 "question": "Ticket Note: Mobile phone user states device cannot send or receive cellular calls or SMS texts. Wi-Fi works. Status bar shows an icon of an airplane. What is the precise resolution?",
 "options": [
 "A) Disable Airplane Mode in quick settings",
@@ -786,6 +832,7 @@
 "exam": "220-1202",
 "domain": "Operating Systems",
 "objective": "1.6 Windows OS Troubleshooting",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-047",
 "question": "Ticket Note: User reports system application errors 'MSVCR120.dll missing from your computer' when opening graphics editor. What is the precise resolution?",
 "options": [
 "A) Download and install official Microsoft Visual C++ Redistributable package",
@@ -803,6 +850,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.4 Troubleshooting Storage",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-048",
 "question": "Ticket Note: Newly installed internal SSD drive does not appear in File Explorer. Disk Management shows disk status as 'Unallocated / Not Initialized'. What is the precise resolution?",
 "options": [
 "A) Initialize the disk (GPT) and create a simple volume formatted with NTFS",
@@ -820,6 +868,7 @@
 "exam": "220-1202",
 "domain": "Security",
 "objective": "2.2 Local Security Settings",
+"id": "1202-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-049",
 "question": "Ticket Note: Remote worker cannot connect to corporate network via IPsec VPN client, receiving authentication error. User's password expired today. What is the precise resolution?",
 "options": [
 "A) Update user domain account password via web portal or Active Directory administrator",
@@ -837,6 +886,7 @@
 "exam": "220-1201",
 "domain": "Hardware",
 "objective": "5.2 Troubleshooting Power & Display",
+"id": "1201-TROUBLESHOOTING-AND-HELP-DESK-RESOLUTIONS-050",
 "question": "Ticket Note: Desktop PC powers on for 2 seconds, fan turns briefly, then system completely shuts off with a faint electrical click. What is the precise resolution?",
 "options": [
 "A) Test and replace the Power Supply Unit (PSU)",

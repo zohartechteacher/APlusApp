@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.1 Hardware Troubleshooting",
+      "id": "1201-BANK-05-001",
       "question": "A technician is troubleshooting an old desktop system that randomly shows a Windows BSOD or powers off unexpectedly. All system temperatures are within normal limits. Which of the following should the technician do NEXT?",
       "options": [
         "A) Visually inspect the motherboard capacitors.",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.2 Troubleshooting Storage",
+      "id": "1201-BANK-05-002",
       "question": "Upon booting a workstation, a technician hears a distinct clicking sound after power is applied to the motherboard. Which of the following would MOST likely be the cause?",
       "options": [
         "A) RAID",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.7 Cables and Tools",
+      "id": "1201-BANK-05-003",
       "question": "A network technician has been tasked with creating a patch cable. The RJ45 connectors will not stay attached to the cable. Which of the following tools is needed to fix this issue?",
       "options": [
         "A) Cable tester",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-05-004",
       "question": "A desktop support technician is tasked with upgrading a laptop so that it has the fastest data access possible. Which of the following BEST satisfies this requirement?",
       "options": [
         "A) mSATA SSD",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Troubleshooting",
+      "id": "1201-BANK-05-005",
       "question": "A user reports a cell phone is getting hot. Which of the following are MOST likely to be possible causes? (Select THREE).",
       "options": [
         "A) Using the device as a Wi-Fi hotspot",
@@ -95,6 +100,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays",
+      "id": "1201-BANK-05-006",
       "question": "A user wants a second monitor installed on a laptop. The VGA/DVI or HDMI cables have already been connected. Which of the following should the technician do to configure the laptop to show both screens?",
       "options": [
         "A) Power cycle the laptop.",
@@ -112,6 +118,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 RAM",
+      "id": "1201-BANK-05-007",
       "question": "A technician is tasked with installing additional RAM in a desktop computer. Which of the following types of RAM is MOST likely to be used?",
       "options": [
         "A) SODIMM",
@@ -129,6 +136,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-05-008",
       "question": "Vertical streaks are appearing on the output of a laser printer. Which of the following items is the MOST likely cause?",
       "options": [
         "A) Roller",
@@ -146,6 +154,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-05-009",
       "question": "A thermal printer that is used to print order buckets in a factory has been experiencing issues following the failure of the air conditioner during the summer. Each ticket has blank spots or is missing text. Which of the following would MOST likely solve these issues?",
       "options": [
         "A) Restore function to the air conditioner.",
@@ -163,6 +172,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers",
+      "id": "1201-BANK-05-010",
       "question": "A company has a dot matrix printer that uses carbon paper. The company reports that the first page is printing too light, although the following pages are still legible. Which of the following MOST likely needs to be fixed?",
       "options": [
         "A) The print drum is worn and loose causing the printing to be light in places",

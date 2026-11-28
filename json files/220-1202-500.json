@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-001",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution?",
       "options": [
         "A) Replace the entire motherboard",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-002",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement?",
       "options": [
         "A) OLED matrix",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-003",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems?",
       "options": [
         "A) Infrared",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-004",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO)",
       "options": [
         "A) Cellular WAN card",
@@ -74,6 +78,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-005",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO)",
       "options": [
         "A) Disconnect the AC adapter",
@@ -93,6 +98,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-006",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 2]",
       "options": [
         "A) Replace the entire motherboard",
@@ -110,6 +116,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-007",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 2]",
       "options": [
         "A) OLED matrix",
@@ -127,6 +134,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-008",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 2]",
       "options": [
         "A) Infrared",
@@ -144,6 +152,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-009",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 2]",
       "options": [
         "A) Cellular WAN card",
@@ -163,6 +172,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-010",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 2]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -182,6 +192,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-011",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 3]",
       "options": [
         "A) Replace the entire motherboard",
@@ -199,6 +210,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-012",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 3]",
       "options": [
         "A) OLED matrix",
@@ -216,6 +228,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-013",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 3]",
       "options": [
         "A) Infrared",
@@ -233,6 +246,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-014",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 3]",
       "options": [
         "A) Cellular WAN card",
@@ -252,6 +266,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-015",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 3]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -271,6 +286,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-016",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 4]",
       "options": [
         "A) Replace the entire motherboard",
@@ -288,6 +304,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-017",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 4]",
       "options": [
         "A) OLED matrix",
@@ -305,6 +322,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-018",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 4]",
       "options": [
         "A) Infrared",
@@ -322,6 +340,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-019",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 4]",
       "options": [
         "A) Cellular WAN card",
@@ -341,6 +360,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-020",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 4]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -360,6 +380,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-021",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 5]",
       "options": [
         "A) Replace the entire motherboard",
@@ -377,6 +398,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-022",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 5]",
       "options": [
         "A) OLED matrix",
@@ -394,6 +416,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-023",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 5]",
       "options": [
         "A) Infrared",
@@ -411,6 +434,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-024",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 5]",
       "options": [
         "A) Cellular WAN card",
@@ -430,6 +454,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-025",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 5]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -449,6 +474,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-026",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 6]",
       "options": [
         "A) Replace the entire motherboard",
@@ -466,6 +492,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-027",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 6]",
       "options": [
         "A) OLED matrix",
@@ -483,6 +510,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-028",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 6]",
       "options": [
         "A) Infrared",
@@ -500,6 +528,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-029",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 6]",
       "options": [
         "A) Cellular WAN card",
@@ -519,6 +548,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-030",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 6]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -538,6 +568,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-031",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 7]",
       "options": [
         "A) Replace the entire motherboard",
@@ -555,6 +586,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-032",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 7]",
       "options": [
         "A) OLED matrix",
@@ -572,6 +604,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-033",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 7]",
       "options": [
         "A) Infrared",
@@ -589,6 +622,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-034",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 7]",
       "options": [
         "A) Cellular WAN card",
@@ -608,6 +642,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-035",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 7]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -627,6 +662,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-036",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 8]",
       "options": [
         "A) Replace the entire motherboard",
@@ -644,6 +680,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-037",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 8]",
       "options": [
         "A) OLED matrix",
@@ -661,6 +698,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-038",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 8]",
       "options": [
         "A) Infrared",
@@ -678,6 +716,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-039",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 8]",
       "options": [
         "A) Cellular WAN card",
@@ -697,6 +736,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-040",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 8]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -716,6 +756,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-041",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 9]",
       "options": [
         "A) Replace the entire motherboard",
@@ -733,6 +774,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-042",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 9]",
       "options": [
         "A) OLED matrix",
@@ -750,6 +792,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-043",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 9]",
       "options": [
         "A) Infrared",
@@ -767,6 +810,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-044",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 9]",
       "options": [
         "A) Cellular WAN card",
@@ -786,6 +830,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-045",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 9]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -805,6 +850,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-046",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 10]",
       "options": [
         "A) Replace the entire motherboard",
@@ -822,6 +868,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-047",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 10]",
       "options": [
         "A) OLED matrix",
@@ -839,6 +886,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-048",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 10]",
       "options": [
         "A) Infrared",
@@ -856,6 +904,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-049",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 10]",
       "options": [
         "A) Cellular WAN card",
@@ -875,6 +924,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-050",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 10]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -894,6 +944,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-051",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 11]",
       "options": [
         "A) Replace the entire motherboard",
@@ -911,6 +962,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-052",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 11]",
       "options": [
         "A) OLED matrix",
@@ -928,6 +980,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-053",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 11]",
       "options": [
         "A) Infrared",
@@ -945,6 +998,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-054",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 11]",
       "options": [
         "A) Cellular WAN card",
@@ -964,6 +1018,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-055",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 11]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -983,6 +1038,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-056",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 12]",
       "options": [
         "A) Replace the entire motherboard",
@@ -1000,6 +1056,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-057",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 12]",
       "options": [
         "A) OLED matrix",
@@ -1017,6 +1074,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-058",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 12]",
       "options": [
         "A) Infrared",
@@ -1034,6 +1092,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-059",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 12]",
       "options": [
         "A) Cellular WAN card",
@@ -1053,6 +1112,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-060",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 12]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -1072,6 +1132,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-061",
       "question": "A technician needs to replace the RAM in an ultra-thin laptop and finds the memory chips are soldered to the motherboard. What is the required solution? [Scenario 13]",
       "options": [
         "A) Replace the entire motherboard",
@@ -1089,6 +1150,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.2 Display Components",
+      "id": "1201-1202-500-062",
       "question": "A user's laptop screen is extremely dark, but desktop icons are faintly visible when shining a flashlight directly on the glass. Which component requires replacement? [Scenario 13]",
       "options": [
         "A) OLED matrix",
@@ -1106,6 +1168,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Connectivity & Accessories",
+      "id": "1201-1202-500-063",
       "question": "Which short-range wireless communication standard operates at 13.56 MHz within a ~4 cm distance for mobile tap-to-pay systems? [Scenario 13]",
       "options": [
         "A) Infrared",
@@ -1123,6 +1186,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.4 Mobile Device Application Support",
+      "id": "1201-1202-500-064",
       "question": "Which methods enable a laptop to access cellular internet data while traveling without relying on local Wi-Fi hotspots? (Select TWO) [Scenario 13]",
       "options": [
         "A) Cellular WAN card",
@@ -1142,6 +1206,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Laptop Hardware & Component Replacement",
+      "id": "1201-1202-500-065",
       "question": "Which steps must be completed before opening a laptop chassis to replace the internal keyboard? (Select TWO) [Scenario 13]",
       "options": [
         "A) Disconnect the AC adapter",
@@ -1161,6 +1226,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-066",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions?",
       "options": [
         "A) Port 21",
@@ -1178,6 +1244,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-067",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO)",
       "options": [
         "A) HTTPS",
@@ -1197,6 +1264,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-068",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table?",
       "options": [
         "A) Network Switch",
@@ -1214,6 +1282,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-069",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel?",
       "options": [
         "A) Cable Tester",
@@ -1231,6 +1300,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-070",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses?",
       "options": [
         "A) DHCP",
@@ -1248,6 +1318,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-071",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 2]",
       "options": [
         "A) Port 21",
@@ -1265,6 +1336,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-072",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 2]",
       "options": [
         "A) HTTPS",
@@ -1284,6 +1356,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-073",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 2]",
       "options": [
         "A) Network Switch",
@@ -1301,6 +1374,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-074",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 2]",
       "options": [
         "A) Cable Tester",
@@ -1318,6 +1392,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-075",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 2]",
       "options": [
         "A) DHCP",
@@ -1335,6 +1410,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-076",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 3]",
       "options": [
         "A) Port 21",
@@ -1352,6 +1428,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-077",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 3]",
       "options": [
         "A) HTTPS",
@@ -1371,6 +1448,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-078",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 3]",
       "options": [
         "A) Network Switch",
@@ -1388,6 +1466,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-079",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 3]",
       "options": [
         "A) Cable Tester",
@@ -1405,6 +1484,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-080",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 3]",
       "options": [
         "A) DHCP",
@@ -1422,6 +1502,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-081",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 4]",
       "options": [
         "A) Port 21",
@@ -1439,6 +1520,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-082",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 4]",
       "options": [
         "A) HTTPS",
@@ -1458,6 +1540,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-083",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 4]",
       "options": [
         "A) Network Switch",
@@ -1475,6 +1558,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-084",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 4]",
       "options": [
         "A) Cable Tester",
@@ -1492,6 +1576,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-085",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 4]",
       "options": [
         "A) DHCP",
@@ -1509,6 +1594,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-086",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 5]",
       "options": [
         "A) Port 21",
@@ -1526,6 +1612,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-087",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 5]",
       "options": [
         "A) HTTPS",
@@ -1545,6 +1632,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-088",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 5]",
       "options": [
         "A) Network Switch",
@@ -1562,6 +1650,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-089",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 5]",
       "options": [
         "A) Cable Tester",
@@ -1579,6 +1668,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-090",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 5]",
       "options": [
         "A) DHCP",
@@ -1596,6 +1686,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-091",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 6]",
       "options": [
         "A) Port 21",
@@ -1613,6 +1704,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-092",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 6]",
       "options": [
         "A) HTTPS",
@@ -1632,6 +1724,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-093",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 6]",
       "options": [
         "A) Network Switch",
@@ -1649,6 +1742,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-094",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 6]",
       "options": [
         "A) Cable Tester",
@@ -1666,6 +1760,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-095",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 6]",
       "options": [
         "A) DHCP",
@@ -1683,6 +1778,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-096",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 7]",
       "options": [
         "A) Port 21",
@@ -1700,6 +1796,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-097",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 7]",
       "options": [
         "A) HTTPS",
@@ -1719,6 +1816,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-098",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 7]",
       "options": [
         "A) Network Switch",
@@ -1736,6 +1834,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-099",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 7]",
       "options": [
         "A) Cable Tester",
@@ -1753,6 +1852,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-100",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 7]",
       "options": [
         "A) DHCP",
@@ -1770,6 +1870,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-101",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 8]",
       "options": [
         "A) Port 21",
@@ -1787,6 +1888,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-102",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 8]",
       "options": [
         "A) HTTPS",
@@ -1806,6 +1908,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-103",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 8]",
       "options": [
         "A) Network Switch",
@@ -1823,6 +1926,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-104",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 8]",
       "options": [
         "A) Cable Tester",
@@ -1840,6 +1944,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-105",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 8]",
       "options": [
         "A) DHCP",
@@ -1857,6 +1962,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-106",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 9]",
       "options": [
         "A) Port 21",
@@ -1874,6 +1980,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-107",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 9]",
       "options": [
         "A) HTTPS",
@@ -1893,6 +2000,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-108",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 9]",
       "options": [
         "A) Network Switch",
@@ -1910,6 +2018,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-109",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 9]",
       "options": [
         "A) Cable Tester",
@@ -1927,6 +2036,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-110",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 9]",
       "options": [
         "A) DHCP",
@@ -1944,6 +2054,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-111",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 10]",
       "options": [
         "A) Port 21",
@@ -1961,6 +2072,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-112",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 10]",
       "options": [
         "A) HTTPS",
@@ -1980,6 +2092,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-113",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 10]",
       "options": [
         "A) Network Switch",
@@ -1997,6 +2110,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-114",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 10]",
       "options": [
         "A) Cable Tester",
@@ -2014,6 +2128,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-115",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 10]",
       "options": [
         "A) DHCP",
@@ -2031,6 +2146,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-116",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 11]",
       "options": [
         "A) Port 21",
@@ -2048,6 +2164,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-117",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 11]",
       "options": [
         "A) HTTPS",
@@ -2067,6 +2184,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-118",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 11]",
       "options": [
         "A) Network Switch",
@@ -2084,6 +2202,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-119",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 11]",
       "options": [
         "A) Cable Tester",
@@ -2101,6 +2220,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-120",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 11]",
       "options": [
         "A) DHCP",
@@ -2118,6 +2238,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-121",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 12]",
       "options": [
         "A) Port 21",
@@ -2135,6 +2256,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-122",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 12]",
       "options": [
         "A) HTTPS",
@@ -2154,6 +2276,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-123",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 12]",
       "options": [
         "A) Network Switch",
@@ -2171,6 +2294,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-124",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 12]",
       "options": [
         "A) Cable Tester",
@@ -2188,6 +2312,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-125",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 12]",
       "options": [
         "A) DHCP",
@@ -2205,6 +2330,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-126",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 13]",
       "options": [
         "A) Port 21",
@@ -2222,6 +2348,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-127",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 13]",
       "options": [
         "A) HTTPS",
@@ -2241,6 +2368,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-128",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 13]",
       "options": [
         "A) Network Switch",
@@ -2258,6 +2386,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-129",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 13]",
       "options": [
         "A) Cable Tester",
@@ -2275,6 +2404,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-130",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 13]",
       "options": [
         "A) DHCP",
@@ -2292,6 +2422,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-131",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 14]",
       "options": [
         "A) Port 21",
@@ -2309,6 +2440,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-132",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 14]",
       "options": [
         "A) HTTPS",
@@ -2328,6 +2460,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-133",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 14]",
       "options": [
         "A) Network Switch",
@@ -2345,6 +2478,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-134",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 14]",
       "options": [
         "A) Cable Tester",
@@ -2362,6 +2496,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-135",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 14]",
       "options": [
         "A) DHCP",
@@ -2379,6 +2514,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-136",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 15]",
       "options": [
         "A) Port 21",
@@ -2396,6 +2532,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-137",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 15]",
       "options": [
         "A) HTTPS",
@@ -2415,6 +2552,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-138",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 15]",
       "options": [
         "A) Network Switch",
@@ -2432,6 +2570,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-139",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 15]",
       "options": [
         "A) Cable Tester",
@@ -2449,6 +2588,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-140",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 15]",
       "options": [
         "A) DHCP",
@@ -2466,6 +2606,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-141",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 16]",
       "options": [
         "A) Port 21",
@@ -2483,6 +2624,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-142",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 16]",
       "options": [
         "A) HTTPS",
@@ -2502,6 +2644,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-143",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 16]",
       "options": [
         "A) Network Switch",
@@ -2519,6 +2662,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-144",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 16]",
       "options": [
         "A) Cable Tester",
@@ -2536,6 +2680,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-145",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 16]",
       "options": [
         "A) DHCP",
@@ -2553,6 +2698,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-146",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 17]",
       "options": [
         "A) Port 21",
@@ -2570,6 +2716,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-147",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 17]",
       "options": [
         "A) HTTPS",
@@ -2589,6 +2736,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-148",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 17]",
       "options": [
         "A) Network Switch",
@@ -2606,6 +2754,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-149",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 17]",
       "options": [
         "A) Cable Tester",
@@ -2623,6 +2772,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-150",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 17]",
       "options": [
         "A) DHCP",
@@ -2640,6 +2790,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-151",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 18]",
       "options": [
         "A) Port 21",
@@ -2657,6 +2808,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-152",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 18]",
       "options": [
         "A) HTTPS",
@@ -2676,6 +2828,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-153",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 18]",
       "options": [
         "A) Network Switch",
@@ -2693,6 +2846,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-154",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 18]",
       "options": [
         "A) Cable Tester",
@@ -2710,6 +2864,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-155",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 18]",
       "options": [
         "A) DHCP",
@@ -2727,6 +2882,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-156",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 19]",
       "options": [
         "A) Port 21",
@@ -2744,6 +2900,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-157",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 19]",
       "options": [
         "A) HTTPS",
@@ -2763,6 +2920,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-158",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 19]",
       "options": [
         "A) Network Switch",
@@ -2780,6 +2938,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-159",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 19]",
       "options": [
         "A) Cable Tester",
@@ -2797,6 +2956,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-160",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 19]",
       "options": [
         "A) DHCP",
@@ -2814,6 +2974,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-161",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 20]",
       "options": [
         "A) Port 21",
@@ -2831,6 +2992,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-162",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 20]",
       "options": [
         "A) HTTPS",
@@ -2850,6 +3012,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-163",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 20]",
       "options": [
         "A) Network Switch",
@@ -2867,6 +3030,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-164",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 20]",
       "options": [
         "A) Cable Tester",
@@ -2884,6 +3048,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-165",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 20]",
       "options": [
         "A) DHCP",
@@ -2901,6 +3066,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-166",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 21]",
       "options": [
         "A) Port 21",
@@ -2918,6 +3084,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-167",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 21]",
       "options": [
         "A) HTTPS",
@@ -2937,6 +3104,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-168",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 21]",
       "options": [
         "A) Network Switch",
@@ -2954,6 +3122,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-169",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 21]",
       "options": [
         "A) Cable Tester",
@@ -2971,6 +3140,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-170",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 21]",
       "options": [
         "A) DHCP",
@@ -2988,6 +3158,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-171",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 22]",
       "options": [
         "A) Port 21",
@@ -3005,6 +3176,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-172",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 22]",
       "options": [
         "A) HTTPS",
@@ -3024,6 +3196,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-173",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 22]",
       "options": [
         "A) Network Switch",
@@ -3041,6 +3214,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-174",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 22]",
       "options": [
         "A) Cable Tester",
@@ -3058,6 +3232,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-175",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 22]",
       "options": [
         "A) DHCP",
@@ -3075,6 +3250,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Networking Concepts & Protocols",
+      "id": "1201-1202-500-176",
       "question": "Which TCP port is used by default for Secure Shell (SSH) to establish encrypted command-line management sessions? [Scenario 23]",
       "options": [
         "A) Port 21",
@@ -3092,6 +3268,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Networking Hardware Devices",
+      "id": "1201-1202-500-177",
       "question": "Which secure protocols operate over default TCP ports 443 and 636 respectively? (Select TWO) [Scenario 23]",
       "options": [
         "A) HTTPS",
@@ -3111,6 +3288,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.3 SOHO Wireless & Wired Networks",
+      "id": "1201-1202-500-178",
       "question": "Which device routes traffic at Layer 2 using destination MAC addresses stored in a CAM table? [Scenario 23]",
       "options": [
         "A) Network Switch",
@@ -3128,6 +3306,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Network Configurations & Services",
+      "id": "1201-1202-500-179",
       "question": "Which tool set allows a technician to trace an unlabeled RJ45 wall jack to its exact termination on a patch panel? [Scenario 23]",
       "options": [
         "A) Cable Tester",
@@ -3145,6 +3324,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.5 Network Tools",
+      "id": "1201-1202-500-180",
       "question": "Which service automatically translates domain names like comptia.org into numerical IP addresses? [Scenario 23]",
       "options": [
         "A) DHCP",
@@ -3162,6 +3342,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-181",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations?",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3179,6 +3360,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-182",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure?",
       "options": [
         "A) Non-ECC DDR4",
@@ -3196,6 +3378,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-183",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance?",
       "options": [
         "A) RAID 0",
@@ -3213,6 +3396,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-184",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards?",
       "options": [
         "A) 24-pin ATX",
@@ -3230,6 +3414,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-185",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO)",
       "options": [
         "A) Micro-ATX",
@@ -3249,6 +3434,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-186",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 2]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3266,6 +3452,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-187",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 2]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3283,6 +3470,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-188",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 2]",
       "options": [
         "A) RAID 0",
@@ -3300,6 +3488,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-189",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 2]",
       "options": [
         "A) 24-pin ATX",
@@ -3317,6 +3506,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-190",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 2]",
       "options": [
         "A) Micro-ATX",
@@ -3336,6 +3526,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-191",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 3]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3353,6 +3544,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-192",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 3]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3370,6 +3562,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-193",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 3]",
       "options": [
         "A) RAID 0",
@@ -3387,6 +3580,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-194",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 3]",
       "options": [
         "A) 24-pin ATX",
@@ -3404,6 +3598,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-195",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 3]",
       "options": [
         "A) Micro-ATX",
@@ -3423,6 +3618,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-196",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 4]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3440,6 +3636,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-197",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 4]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3457,6 +3654,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-198",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 4]",
       "options": [
         "A) RAID 0",
@@ -3474,6 +3672,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-199",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 4]",
       "options": [
         "A) 24-pin ATX",
@@ -3491,6 +3690,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-200",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 4]",
       "options": [
         "A) Micro-ATX",
@@ -3510,6 +3710,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-201",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 5]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3527,6 +3728,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-202",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 5]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3544,6 +3746,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-203",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 5]",
       "options": [
         "A) RAID 0",
@@ -3561,6 +3764,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-204",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 5]",
       "options": [
         "A) 24-pin ATX",
@@ -3578,6 +3782,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-205",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 5]",
       "options": [
         "A) Micro-ATX",
@@ -3597,6 +3802,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-206",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 6]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3614,6 +3820,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-207",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 6]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3631,6 +3838,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-208",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 6]",
       "options": [
         "A) RAID 0",
@@ -3648,6 +3856,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-209",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 6]",
       "options": [
         "A) 24-pin ATX",
@@ -3665,6 +3874,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-210",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 6]",
       "options": [
         "A) Micro-ATX",
@@ -3684,6 +3894,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-211",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 7]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3701,6 +3912,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-212",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 7]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3718,6 +3930,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-213",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 7]",
       "options": [
         "A) RAID 0",
@@ -3735,6 +3948,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-214",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 7]",
       "options": [
         "A) 24-pin ATX",
@@ -3752,6 +3966,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-215",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 7]",
       "options": [
         "A) Micro-ATX",
@@ -3771,6 +3986,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-216",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 8]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3788,6 +4004,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-217",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 8]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3805,6 +4022,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-218",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 8]",
       "options": [
         "A) RAID 0",
@@ -3822,6 +4040,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-219",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 8]",
       "options": [
         "A) 24-pin ATX",
@@ -3839,6 +4058,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-220",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 8]",
       "options": [
         "A) Micro-ATX",
@@ -3858,6 +4078,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-221",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 9]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3875,6 +4096,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-222",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 9]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3892,6 +4114,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-223",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 9]",
       "options": [
         "A) RAID 0",
@@ -3909,6 +4132,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-224",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 9]",
       "options": [
         "A) 24-pin ATX",
@@ -3926,6 +4150,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-225",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 9]",
       "options": [
         "A) Micro-ATX",
@@ -3945,6 +4170,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-226",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 10]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -3962,6 +4188,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-227",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 10]",
       "options": [
         "A) Non-ECC DDR4",
@@ -3979,6 +4206,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-228",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 10]",
       "options": [
         "A) RAID 0",
@@ -3996,6 +4224,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-229",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 10]",
       "options": [
         "A) 24-pin ATX",
@@ -4013,6 +4242,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-230",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 10]",
       "options": [
         "A) Micro-ATX",
@@ -4032,6 +4262,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-231",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 11]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4049,6 +4280,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-232",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 11]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4066,6 +4298,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-233",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 11]",
       "options": [
         "A) RAID 0",
@@ -4083,6 +4316,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-234",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 11]",
       "options": [
         "A) 24-pin ATX",
@@ -4100,6 +4334,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-235",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 11]",
       "options": [
         "A) Micro-ATX",
@@ -4119,6 +4354,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-236",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 12]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4136,6 +4372,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-237",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 12]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4153,6 +4390,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-238",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 12]",
       "options": [
         "A) RAID 0",
@@ -4170,6 +4408,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-239",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 12]",
       "options": [
         "A) 24-pin ATX",
@@ -4187,6 +4426,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-240",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 12]",
       "options": [
         "A) Micro-ATX",
@@ -4206,6 +4446,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-241",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 13]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4223,6 +4464,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-242",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 13]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4240,6 +4482,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-243",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 13]",
       "options": [
         "A) RAID 0",
@@ -4257,6 +4500,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-244",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 13]",
       "options": [
         "A) 24-pin ATX",
@@ -4274,6 +4518,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-245",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 13]",
       "options": [
         "A) Micro-ATX",
@@ -4293,6 +4538,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-246",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 14]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4310,6 +4556,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-247",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 14]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4327,6 +4574,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-248",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 14]",
       "options": [
         "A) RAID 0",
@@ -4344,6 +4592,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-249",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 14]",
       "options": [
         "A) 24-pin ATX",
@@ -4361,6 +4610,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-250",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 14]",
       "options": [
         "A) Micro-ATX",
@@ -4380,6 +4630,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-251",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 15]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4397,6 +4648,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-252",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 15]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4414,6 +4666,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-253",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 15]",
       "options": [
         "A) RAID 0",
@@ -4431,6 +4684,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-254",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 15]",
       "options": [
         "A) 24-pin ATX",
@@ -4448,6 +4702,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-255",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 15]",
       "options": [
         "A) Micro-ATX",
@@ -4467,6 +4722,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-256",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 16]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4484,6 +4740,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-257",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 16]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4501,6 +4758,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-258",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 16]",
       "options": [
         "A) RAID 0",
@@ -4518,6 +4776,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-259",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 16]",
       "options": [
         "A) 24-pin ATX",
@@ -4535,6 +4794,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-260",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 16]",
       "options": [
         "A) Micro-ATX",
@@ -4554,6 +4814,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-261",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 17]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4571,6 +4832,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-262",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 17]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4588,6 +4850,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-263",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 17]",
       "options": [
         "A) RAID 0",
@@ -4605,6 +4868,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-264",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 17]",
       "options": [
         "A) 24-pin ATX",
@@ -4622,6 +4886,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-265",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 17]",
       "options": [
         "A) Micro-ATX",
@@ -4641,6 +4906,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-266",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 18]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4658,6 +4924,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-267",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 18]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4675,6 +4942,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-268",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 18]",
       "options": [
         "A) RAID 0",
@@ -4692,6 +4960,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-269",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 18]",
       "options": [
         "A) 24-pin ATX",
@@ -4709,6 +4978,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-270",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 18]",
       "options": [
         "A) Micro-ATX",
@@ -4728,6 +4998,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-271",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 19]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4745,6 +5016,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-272",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 19]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4762,6 +5034,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-273",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 19]",
       "options": [
         "A) RAID 0",
@@ -4779,6 +5052,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-274",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 19]",
       "options": [
         "A) 24-pin ATX",
@@ -4796,6 +5070,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-275",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 19]",
       "options": [
         "A) Micro-ATX",
@@ -4815,6 +5090,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-276",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 20]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4832,6 +5108,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-277",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 20]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4849,6 +5126,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-278",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 20]",
       "options": [
         "A) RAID 0",
@@ -4866,6 +5144,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-279",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 20]",
       "options": [
         "A) 24-pin ATX",
@@ -4883,6 +5162,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-280",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 20]",
       "options": [
         "A) Micro-ATX",
@@ -4902,6 +5182,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-281",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 21]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -4919,6 +5200,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-282",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 21]",
       "options": [
         "A) Non-ECC DDR4",
@@ -4936,6 +5218,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-283",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 21]",
       "options": [
         "A) RAID 0",
@@ -4953,6 +5236,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-284",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 21]",
       "options": [
         "A) 24-pin ATX",
@@ -4970,6 +5254,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-285",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 21]",
       "options": [
         "A) Micro-ATX",
@@ -4989,6 +5274,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-286",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 22]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -5006,6 +5292,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-287",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 22]",
       "options": [
         "A) Non-ECC DDR4",
@@ -5023,6 +5310,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-288",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 22]",
       "options": [
         "A) RAID 0",
@@ -5040,6 +5328,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-289",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 22]",
       "options": [
         "A) 24-pin ATX",
@@ -5057,6 +5346,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-290",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 22]",
       "options": [
         "A) Micro-ATX",
@@ -5076,6 +5366,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-291",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 23]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -5093,6 +5384,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-292",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 23]",
       "options": [
         "A) Non-ECC DDR4",
@@ -5110,6 +5402,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-293",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 23]",
       "options": [
         "A) RAID 0",
@@ -5127,6 +5420,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-294",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 23]",
       "options": [
         "A) 24-pin ATX",
@@ -5144,6 +5438,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-295",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 23]",
       "options": [
         "A) Micro-ATX",
@@ -5163,6 +5458,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-296",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 24]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -5180,6 +5476,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-297",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 24]",
       "options": [
         "A) Non-ECC DDR4",
@@ -5197,6 +5494,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-298",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 24]",
       "options": [
         "A) RAID 0",
@@ -5214,6 +5512,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-299",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 24]",
       "options": [
         "A) 24-pin ATX",
@@ -5231,6 +5530,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-300",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 24]",
       "options": [
         "A) Micro-ATX",
@@ -5250,6 +5550,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-301",
       "question": "Which interface and form factor provides storage bandwidth exceeding 7,000 MB/s for high-performance workstations? [Scenario 25]",
       "options": [
         "A) SATA 3.0 2.5-inch",
@@ -5267,6 +5568,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Motherboards, CPUs & RAM",
+      "id": "1201-1202-500-302",
       "question": "What type of memory modules detect and correct single-bit errors in critical server infrastructure? [Scenario 25]",
       "options": [
         "A) Non-ECC DDR4",
@@ -5284,6 +5586,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Storage Devices & RAID",
+      "id": "1201-1202-500-303",
       "question": "Which RAID setup across four 4TB hard drives balances high read speed with single-drive fault tolerance? [Scenario 25]",
       "options": [
         "A) RAID 0",
@@ -5301,6 +5604,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 Power Supplies",
+      "id": "1201-1202-500-304",
       "question": "Which modular power supply cable connector plugs directly into high-performance expansion graphics cards? [Scenario 25]",
       "options": [
         "A) 24-pin ATX",
@@ -5318,6 +5622,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Basic Cable Types & Connectors",
+      "id": "1201-1202-500-305",
       "question": "Which motherboard form factors are smaller than standard ATX? (Select TWO) [Scenario 25]",
       "options": [
         "A) Micro-ATX",
@@ -5337,6 +5642,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-306",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum?",
       "options": [
         "A) Processing",
@@ -5354,6 +5660,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-307",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged?",
       "options": [
         "A) Transfer Roller",
@@ -5371,6 +5678,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-308",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first?",
       "options": [
         "A) Clean corona wire",
@@ -5388,6 +5696,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-309",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO)",
       "options": [
         "A) Primary Corona Wire",
@@ -5407,6 +5716,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-310",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner?",
       "options": [
         "A) Thermal Printer",
@@ -5424,6 +5734,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-311",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 2]",
       "options": [
         "A) Processing",
@@ -5441,6 +5752,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-312",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 2]",
       "options": [
         "A) Transfer Roller",
@@ -5458,6 +5770,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-313",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 2]",
       "options": [
         "A) Clean corona wire",
@@ -5475,6 +5788,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-314",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 2]",
       "options": [
         "A) Primary Corona Wire",
@@ -5494,6 +5808,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-315",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 2]",
       "options": [
         "A) Thermal Printer",
@@ -5511,6 +5826,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-316",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 3]",
       "options": [
         "A) Processing",
@@ -5528,6 +5844,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-317",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 3]",
       "options": [
         "A) Transfer Roller",
@@ -5545,6 +5862,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-318",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 3]",
       "options": [
         "A) Clean corona wire",
@@ -5562,6 +5880,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-319",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 3]",
       "options": [
         "A) Primary Corona Wire",
@@ -5581,6 +5900,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-320",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 3]",
       "options": [
         "A) Thermal Printer",
@@ -5598,6 +5918,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-321",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 4]",
       "options": [
         "A) Processing",
@@ -5615,6 +5936,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-322",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 4]",
       "options": [
         "A) Transfer Roller",
@@ -5632,6 +5954,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-323",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 4]",
       "options": [
         "A) Clean corona wire",
@@ -5649,6 +5972,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-324",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 4]",
       "options": [
         "A) Primary Corona Wire",
@@ -5668,6 +5992,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-325",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 4]",
       "options": [
         "A) Thermal Printer",
@@ -5685,6 +6010,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-326",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 5]",
       "options": [
         "A) Processing",
@@ -5702,6 +6028,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-327",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 5]",
       "options": [
         "A) Transfer Roller",
@@ -5719,6 +6046,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-328",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 5]",
       "options": [
         "A) Clean corona wire",
@@ -5736,6 +6064,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-329",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 5]",
       "options": [
         "A) Primary Corona Wire",
@@ -5755,6 +6084,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-330",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 5]",
       "options": [
         "A) Thermal Printer",
@@ -5772,6 +6102,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-331",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 6]",
       "options": [
         "A) Processing",
@@ -5789,6 +6120,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-332",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 6]",
       "options": [
         "A) Transfer Roller",
@@ -5806,6 +6138,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-333",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 6]",
       "options": [
         "A) Clean corona wire",
@@ -5823,6 +6156,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-334",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 6]",
       "options": [
         "A) Primary Corona Wire",
@@ -5842,6 +6176,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-335",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 6]",
       "options": [
         "A) Thermal Printer",
@@ -5859,6 +6194,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-336",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 7]",
       "options": [
         "A) Processing",
@@ -5876,6 +6212,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-337",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 7]",
       "options": [
         "A) Transfer Roller",
@@ -5893,6 +6230,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-338",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 7]",
       "options": [
         "A) Clean corona wire",
@@ -5910,6 +6248,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-339",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 7]",
       "options": [
         "A) Primary Corona Wire",
@@ -5929,6 +6268,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-340",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 7]",
       "options": [
         "A) Thermal Printer",
@@ -5946,6 +6286,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-341",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 8]",
       "options": [
         "A) Processing",
@@ -5963,6 +6304,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-342",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 8]",
       "options": [
         "A) Transfer Roller",
@@ -5980,6 +6322,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-343",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 8]",
       "options": [
         "A) Clean corona wire",
@@ -5997,6 +6340,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-344",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 8]",
       "options": [
         "A) Primary Corona Wire",
@@ -6016,6 +6360,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-345",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 8]",
       "options": [
         "A) Thermal Printer",
@@ -6033,6 +6378,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-346",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 9]",
       "options": [
         "A) Processing",
@@ -6050,6 +6396,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-347",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 9]",
       "options": [
         "A) Transfer Roller",
@@ -6067,6 +6414,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-348",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 9]",
       "options": [
         "A) Clean corona wire",
@@ -6084,6 +6432,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-349",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 9]",
       "options": [
         "A) Primary Corona Wire",
@@ -6103,6 +6452,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-350",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 9]",
       "options": [
         "A) Thermal Printer",
@@ -6120,6 +6470,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-351",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 10]",
       "options": [
         "A) Processing",
@@ -6137,6 +6488,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-352",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 10]",
       "options": [
         "A) Transfer Roller",
@@ -6154,6 +6506,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-353",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 10]",
       "options": [
         "A) Clean corona wire",
@@ -6171,6 +6524,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-354",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 10]",
       "options": [
         "A) Primary Corona Wire",
@@ -6190,6 +6544,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-355",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 10]",
       "options": [
         "A) Thermal Printer",
@@ -6207,6 +6562,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-356",
       "question": "During which step of electrophotographic laser printing does the laser write the latent image onto the drum? [Scenario 11]",
       "options": [
         "A) Processing",
@@ -6224,6 +6580,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-357",
       "question": "A laser printer produces black smudges at identical 3-inch intervals down every page. What component is damaged? [Scenario 11]",
       "options": [
         "A) Transfer Roller",
@@ -6241,6 +6598,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.2 Inkjet Printer Components & Maintenance",
+      "id": "1201-1202-500-358",
       "question": "An inkjet printer outputs streaked graphics with missing color bands. What maintenance procedure should be run first? [Scenario 11]",
       "options": [
         "A) Clean corona wire",
@@ -6258,6 +6616,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.3 Thermal, Impact, and 3D Printers",
+      "id": "1201-1202-500-359",
       "question": "Which printer components present physical hazards due to high heat and electric charge during operation? (Select TWO) [Scenario 11]",
       "options": [
         "A) Primary Corona Wire",
@@ -6277,6 +6636,7 @@
       "exam": "220-1201",
       "domain": "Printers and printer troubleshooting",
       "objective": "4.1 Laser Printer Components & Maintenance",
+      "id": "1201-1202-500-360",
       "question": "Which printer type uses heat-sensitive paper and heating elements to create images without liquid ink or toner? [Scenario 11]",
       "options": [
         "A) Thermal Printer",
@@ -6294,6 +6654,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-361",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately?",
       "options": [
         "A) Defragment the drive",
@@ -6311,6 +6672,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-362",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred?",
       "options": [
         "A) Static IP collision",
@@ -6328,6 +6690,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-363",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO)",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6347,6 +6710,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-364",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause?",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6364,6 +6728,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-365",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located?",
       "options": [
         "A) Local NIC",
@@ -6381,6 +6746,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-366",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 2]",
       "options": [
         "A) Defragment the drive",
@@ -6398,6 +6764,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-367",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 2]",
       "options": [
         "A) Static IP collision",
@@ -6415,6 +6782,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-368",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 2]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6434,6 +6802,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-369",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 2]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6451,6 +6820,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-370",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 2]",
       "options": [
         "A) Local NIC",
@@ -6468,6 +6838,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-371",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 3]",
       "options": [
         "A) Defragment the drive",
@@ -6485,6 +6856,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-372",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 3]",
       "options": [
         "A) Static IP collision",
@@ -6502,6 +6874,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-373",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 3]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6521,6 +6894,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-374",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 3]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6538,6 +6912,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-375",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 3]",
       "options": [
         "A) Local NIC",
@@ -6555,6 +6930,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-376",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 4]",
       "options": [
         "A) Defragment the drive",
@@ -6572,6 +6948,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-377",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 4]",
       "options": [
         "A) Static IP collision",
@@ -6589,6 +6966,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-378",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 4]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6608,6 +6986,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-379",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 4]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6625,6 +7004,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-380",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 4]",
       "options": [
         "A) Local NIC",
@@ -6642,6 +7022,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-381",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 5]",
       "options": [
         "A) Defragment the drive",
@@ -6659,6 +7040,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-382",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 5]",
       "options": [
         "A) Static IP collision",
@@ -6676,6 +7058,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-383",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 5]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6695,6 +7078,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-384",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 5]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6712,6 +7096,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-385",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 5]",
       "options": [
         "A) Local NIC",
@@ -6729,6 +7114,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-386",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 6]",
       "options": [
         "A) Defragment the drive",
@@ -6746,6 +7132,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-387",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 6]",
       "options": [
         "A) Static IP collision",
@@ -6763,6 +7150,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-388",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 6]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6782,6 +7170,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-389",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 6]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6799,6 +7188,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-390",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 6]",
       "options": [
         "A) Local NIC",
@@ -6816,6 +7206,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-391",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 7]",
       "options": [
         "A) Defragment the drive",
@@ -6833,6 +7224,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-392",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 7]",
       "options": [
         "A) Static IP collision",
@@ -6850,6 +7242,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-393",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 7]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6869,6 +7262,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-394",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 7]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6886,6 +7280,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-395",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 7]",
       "options": [
         "A) Local NIC",
@@ -6903,6 +7298,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-396",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 8]",
       "options": [
         "A) Defragment the drive",
@@ -6920,6 +7316,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-397",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 8]",
       "options": [
         "A) Static IP collision",
@@ -6937,6 +7334,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-398",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 8]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -6956,6 +7354,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-399",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 8]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -6973,6 +7372,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-400",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 8]",
       "options": [
         "A) Local NIC",
@@ -6990,6 +7390,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-401",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 9]",
       "options": [
         "A) Defragment the drive",
@@ -7007,6 +7408,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-402",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 9]",
       "options": [
         "A) Static IP collision",
@@ -7024,6 +7426,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-403",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 9]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7043,6 +7446,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-404",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 9]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7060,6 +7464,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-405",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 9]",
       "options": [
         "A) Local NIC",
@@ -7077,6 +7482,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-406",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 10]",
       "options": [
         "A) Defragment the drive",
@@ -7094,6 +7500,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-407",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 10]",
       "options": [
         "A) Static IP collision",
@@ -7111,6 +7518,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-408",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 10]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7130,6 +7538,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-409",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 10]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7147,6 +7556,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-410",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 10]",
       "options": [
         "A) Local NIC",
@@ -7164,6 +7574,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-411",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 11]",
       "options": [
         "A) Defragment the drive",
@@ -7181,6 +7592,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-412",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 11]",
       "options": [
         "A) Static IP collision",
@@ -7198,6 +7610,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-413",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 11]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7217,6 +7630,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-414",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 11]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7234,6 +7648,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-415",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 11]",
       "options": [
         "A) Local NIC",
@@ -7251,6 +7666,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-416",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 12]",
       "options": [
         "A) Defragment the drive",
@@ -7268,6 +7684,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-417",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 12]",
       "options": [
         "A) Static IP collision",
@@ -7285,6 +7702,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-418",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 12]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7304,6 +7722,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-419",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 12]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7321,6 +7740,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-420",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 12]",
       "options": [
         "A) Local NIC",
@@ -7338,6 +7758,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-421",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 13]",
       "options": [
         "A) Defragment the drive",
@@ -7355,6 +7776,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-422",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 13]",
       "options": [
         "A) Static IP collision",
@@ -7372,6 +7794,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-423",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 13]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7391,6 +7814,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-424",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 13]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7408,6 +7832,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-425",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 13]",
       "options": [
         "A) Local NIC",
@@ -7425,6 +7850,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-426",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 14]",
       "options": [
         "A) Defragment the drive",
@@ -7442,6 +7868,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-427",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 14]",
       "options": [
         "A) Static IP collision",
@@ -7459,6 +7886,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-428",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 14]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7478,6 +7906,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-429",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 14]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7495,6 +7924,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-430",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 14]",
       "options": [
         "A) Local NIC",
@@ -7512,6 +7942,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-431",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 15]",
       "options": [
         "A) Defragment the drive",
@@ -7529,6 +7960,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-432",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 15]",
       "options": [
         "A) Static IP collision",
@@ -7546,6 +7978,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-433",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 15]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7565,6 +7998,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-434",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 15]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7582,6 +8016,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-435",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 15]",
       "options": [
         "A) Local NIC",
@@ -7599,6 +8034,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-436",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 16]",
       "options": [
         "A) Defragment the drive",
@@ -7616,6 +8052,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-437",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 16]",
       "options": [
         "A) Static IP collision",
@@ -7633,6 +8070,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-438",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 16]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7652,6 +8090,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-439",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 16]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7669,6 +8108,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-440",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 16]",
       "options": [
         "A) Local NIC",
@@ -7686,6 +8126,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-441",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 17]",
       "options": [
         "A) Defragment the drive",
@@ -7703,6 +8144,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-442",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 17]",
       "options": [
         "A) Static IP collision",
@@ -7720,6 +8162,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-443",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 17]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7739,6 +8182,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-444",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 17]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7756,6 +8200,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-445",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 17]",
       "options": [
         "A) Local NIC",
@@ -7773,6 +8218,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-446",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 18]",
       "options": [
         "A) Defragment the drive",
@@ -7790,6 +8236,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-447",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 18]",
       "options": [
         "A) Static IP collision",
@@ -7807,6 +8254,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-448",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 18]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7826,6 +8274,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-449",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 18]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7843,6 +8292,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-450",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 18]",
       "options": [
         "A) Local NIC",
@@ -7860,6 +8310,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-451",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 19]",
       "options": [
         "A) Defragment the drive",
@@ -7877,6 +8328,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-452",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 19]",
       "options": [
         "A) Static IP collision",
@@ -7894,6 +8346,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-453",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 19]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -7913,6 +8366,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-454",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 19]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -7930,6 +8384,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-455",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 19]",
       "options": [
         "A) Local NIC",
@@ -7947,6 +8402,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-456",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 20]",
       "options": [
         "A) Defragment the drive",
@@ -7964,6 +8420,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-457",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 20]",
       "options": [
         "A) Static IP collision",
@@ -7981,6 +8438,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-458",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 20]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8000,6 +8458,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-459",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 20]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8017,6 +8476,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-460",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 20]",
       "options": [
         "A) Local NIC",
@@ -8034,6 +8494,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-461",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 21]",
       "options": [
         "A) Defragment the drive",
@@ -8051,6 +8512,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-462",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 21]",
       "options": [
         "A) Static IP collision",
@@ -8068,6 +8530,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-463",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 21]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8087,6 +8550,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-464",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 21]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8104,6 +8568,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-465",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 21]",
       "options": [
         "A) Local NIC",
@@ -8121,6 +8586,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-466",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 22]",
       "options": [
         "A) Defragment the drive",
@@ -8138,6 +8604,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-467",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 22]",
       "options": [
         "A) Static IP collision",
@@ -8155,6 +8622,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-468",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 22]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8174,6 +8642,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-469",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 22]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8191,6 +8660,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-470",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 22]",
       "options": [
         "A) Local NIC",
@@ -8208,6 +8678,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-471",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 23]",
       "options": [
         "A) Defragment the drive",
@@ -8225,6 +8696,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-472",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 23]",
       "options": [
         "A) Static IP collision",
@@ -8242,6 +8714,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-473",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 23]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8261,6 +8734,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-474",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 23]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8278,6 +8752,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-475",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 23]",
       "options": [
         "A) Local NIC",
@@ -8295,6 +8770,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-476",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 24]",
       "options": [
         "A) Defragment the drive",
@@ -8312,6 +8788,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-477",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 24]",
       "options": [
         "A) Static IP collision",
@@ -8329,6 +8806,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-478",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 24]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8348,6 +8826,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-479",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 24]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8365,6 +8844,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-480",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 24]",
       "options": [
         "A) Local NIC",
@@ -8382,6 +8862,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-481",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 25]",
       "options": [
         "A) Defragment the drive",
@@ -8399,6 +8880,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-482",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 25]",
       "options": [
         "A) Static IP collision",
@@ -8416,6 +8898,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-483",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 25]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8435,6 +8918,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-484",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 25]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8452,6 +8936,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-485",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 25]",
       "options": [
         "A) Local NIC",
@@ -8469,6 +8954,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-486",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 26]",
       "options": [
         "A) Defragment the drive",
@@ -8486,6 +8972,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-487",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 26]",
       "options": [
         "A) Static IP collision",
@@ -8503,6 +8990,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-488",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 26]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8522,6 +9010,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-489",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 26]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8539,6 +9028,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-490",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 26]",
       "options": [
         "A) Local NIC",
@@ -8556,6 +9046,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-491",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 27]",
       "options": [
         "A) Defragment the drive",
@@ -8573,6 +9064,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-492",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 27]",
       "options": [
         "A) Static IP collision",
@@ -8590,6 +9082,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-493",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 27]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8609,6 +9102,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-494",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 27]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8626,6 +9120,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-495",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 27]",
       "options": [
         "A) Local NIC",
@@ -8643,6 +9138,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.1 Storage & RAID Troubleshooting",
+      "id": "1201-1202-500-496",
       "question": "A mechanical hard drive emits a loud rhythmic clicking sound when reading data and experiences S.M.A.R.T. errors. What action should be taken immediately? [Scenario 28]",
       "options": [
         "A) Defragment the drive",
@@ -8660,6 +9156,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.2 Display & Video Troubleshooting",
+      "id": "1201-1202-500-497",
       "question": "A PC receives an IP address of 169.254.112.45 and cannot access the internet. What issue occurred? [Scenario 28]",
       "options": [
         "A) Static IP collision",
@@ -8677,6 +9174,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.3 Mobile Device & Component Troubleshooting",
+      "id": "1201-1202-500-498",
       "question": "A desktop PC turns on with fans spinning but displays no video and fails POST. Which initial troubleshooting steps should be taken? (Select TWO) [Scenario 28]",
       "options": [
         "A) Reseat CPU, RAM, and PCIe expansion cards",
@@ -8696,6 +9194,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.4 Network & Connectivity Troubleshooting",
+      "id": "1201-1202-500-499",
       "question": "An LCD monitor displays flickering horizontal lines whenever the display stand is tilted. What is the most likely cause? [Scenario 28]",
       "options": [
         "A) Loose or damaged video display cable",
@@ -8713,6 +9212,7 @@
       "exam": "220-1201",
       "domain": "Hardware and Network Troubleshooting",
       "objective": "5.5 Printer Issue Troubleshooting",
+      "id": "1201-1202-500-500",
       "question": "A technician can ping local IP addresses and the default gateway, but pinging remote internet IPs times out. Where is the issue located? [Scenario 28]",
       "options": [
         "A) Local NIC",

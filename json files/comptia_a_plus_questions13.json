@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.1 Mobile Devices",
+      "id": "1201-BANK-13-001",
       "question": "A remote employee traveling internationally contacts the help desk because their corporate smartphone completely lost cellular connectivity upon landing. The device does not have a physical SIM tray. Which of the following is the FIRST step the technician should take to restore cellular service?",
       "options": [
         "A) Perform a hard factory reset of the smartphone.",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Cloud Computing",
       "objective": "4.3 Cloud Concepts",
+      "id": "1201-BANK-13-002",
       "question": "A system administrator needs to configure a cloud computing environment where the company owns and manages the physical underlying hardware, hypervisors, and data center space, but restricts access solely to internal business units. Which cloud deployment model does this describe?",
       "options": [
         "A) Public Cloud",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Common Protocols and Services",
+      "id": "1201-BANK-13-003",
       "question": "Users on a local network segment report they can access an internal file server via its IP address (10.1.10.50), but they cannot connect to it using its fully qualified domain name (fs01.corp.local). Which network service protocol is most likely failing or misconfigured?",
       "options": [
         "A) DHCP",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays and Laptops",
+      "id": "1201-BANK-13-004",
       "question": "A technician is troubleshooting a premium laptop that suddenly displays a completely dark screen. When the technician shines a bright smartphone flashlight directly at the laptop screen from an angle, the Windows desktop icons become faintly visible. Which component needs to be replaced?",
       "options": [
         "A) The OLED panel assembly",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Connectors",
+      "id": "1201-BANK-13-005",
       "question": "A corporate laptop user wants to connect multiple external monitors, a wired gigabit ethernet cable, a mouse, a keyboard, and a headset to their laptop using a single high-speed cable connection that also supplies power to charge the laptop. Which interface standard should the laptop port support?",
       "options": [
         "A) USB 2.0 Type-A",

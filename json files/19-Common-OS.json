@@ -4,6 +4,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-001",
       "question": "A graphic design firm needs to purchase workstations for its video editing team. The team requires native support for ProRes workflows, tight integration with iPhones and iPads, and a Unix-based operating system. Which OS should the technician recommend?",
       "options": [
         "A) macOS",
@@ -21,6 +22,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-002",
       "question": "A K-12 school district needs low-cost laptops for students that boot in seconds, rely primarily on web-based applications and cloud storage, and can be centrally managed via a web console. Which operating system best fits this requirement?",
       "options": [
         "A) ChromeOS",
@@ -38,6 +40,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-003",
       "question": "A technician is deploying a Windows workstation that must join an on-premises Active Directory domain, support BitLocker full-disk encryption, and host local virtual machines using Hyper-V. Which MINIMUM Windows edition is required?",
       "options": [
         "A) Windows 11 Pro",
@@ -55,6 +58,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-004",
       "question": "Which of the following operating systems are considered open-source Linux distributions commonly used on servers and developer workstations? (Select TWO)",
       "options": [
         "A) Ubuntu",
@@ -74,6 +78,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-005",
       "question": "A small business wants to deploy a dedicated file and print server that supports Active Directory Domain Services (AD DS), DHCP, and DNS roles for 75 employees. Which operating system is specifically designed for this purpose?",
       "options": [
         "A) Windows Server",
@@ -91,6 +96,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-006",
       "question": "What is the primary architectural difference between an x86 (32-bit) operating system and an x64 (64-bit) operating system?",
       "options": [
         "A) An x86 OS is limited to addressing 4 GB of RAM, whereas an x64 OS can address vastly larger amounts of memory",
@@ -108,6 +114,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-007",
       "question": "A mobile technician is configuring company-owned tablets for field service workers who need Apple Pencil support, Split View multitasking, and access to enterprise iOS apps. Which OS runs on these devices?",
       "options": [
         "A) iPadOS",
@@ -125,6 +132,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-008",
       "question": "Which mobile operating system is built on a modified Linux kernel, allows manufacturers to customize the user interface, and distributes applications primarily through the Google Play Store or APK files?",
       "options": [
         "A) Android",
@@ -142,6 +150,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-009",
       "question": "A smart thermostat and an industrial assembly-line controller require a stripped-down, deterministic operating system designed to run a single dedicated task with minimal hardware resources. Which category of OS is used?",
       "options": [
         "A) Embedded OS",
@@ -159,6 +168,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-010",
       "question": "Which processor architecture is most commonly used in smartphones, tablets, and Apple Silicon Mac computers due to its high power efficiency and reduced instruction set?",
       "options": [
         "A) ARM",
@@ -176,6 +186,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-011",
       "question": "An enterprise IT department wants to deploy Windows 11 across 2,000 corporate laptops and needs AppLocker, DirectAccess, BranchCache, and Long-Term Servicing Channel (LTSC) options. Which Windows edition is designed for this scale?",
       "options": [
         "A) Windows 11 Enterprise",
@@ -193,6 +204,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-012",
       "question": "What does Vendor End-of-Life (EOL) mean for an operating system such as Windows 10?",
       "options": [
         "A) The vendor stops providing free security patches, bug fixes, and technical support, leaving systems vulnerable to newly discovered exploits",
@@ -210,6 +222,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-013",
       "question": "A user complains that they cannot install a 32-bit legacy accounting program onto their new Mac running the latest version of macOS. What is the most likely reason?",
       "options": [
         "A) Modern versions of macOS dropped support for 32-bit applications and only execute 64-bit software",
@@ -227,6 +240,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-014",
       "question": "Which of the following are key characteristics of a Server OS compared to a Desktop/Workstation OS? (Select TWO)",
       "options": [
         "A) Optimized for background network services, high concurrent user connections, and large RAM/CPU capacities",
@@ -246,6 +260,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-015",
       "question": "A technician is troubleshooting a Windows 11 laptop that refuses to install a third-party executable downloaded from the vendor's website, displaying a message that only Microsoft Store apps are allowed. Which Windows configuration is enabled?",
       "options": [
         "A) Windows 11 in S Mode",
@@ -263,6 +278,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-016",
       "question": "Which native file system is used by modern macOS installations on solid-state drives (SSDs) to provide strong encryption, snapshots, and fast directory sizing?",
       "options": [
         "A) APFS (Apple File System)",
@@ -280,6 +296,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-017",
       "question": "A user wants to store a single 12 GB high-definition video file onto a USB flash drive that will be shared between a Windows PC and a Mac. Which file system should the technician format the USB drive with to support files larger than 4 GB on both OSs natively?",
       "options": [
         "A) exFAT",
@@ -297,6 +314,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-018",
       "question": "Which default file system is required on the system partition when installing Windows 10 or Windows 11?",
       "options": [
         "A) NTFS",
@@ -314,6 +332,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-019",
       "question": "Which journaling file system is the standard default for most modern desktop and server Linux distributions such as Ubuntu?",
       "options": [
         "A) ext4",
@@ -331,6 +350,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-020",
       "question": "A scientific research lab uses dual-socket workstations with 512 GB of ECC RAM and high-speed NVMe RAID arrays to run heavy 3D simulations. Which Windows desktop edition is specifically engineered for this high-end hardware?",
       "options": [
         "A) Windows 11 Pro for Workstations",
@@ -348,6 +368,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-021",
       "question": "How does a Linux distribution differ from proprietary operating systems like Windows or macOS in terms of licensing and customization?",
       "options": [
         "A) Linux is open-source, allowing users and organizations to inspect, modify, and redistribute the source code freely",
@@ -365,6 +386,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-022",
       "question": "Which mobile operating system is exclusively proprietary to Apple smartphones and restricts app installation primarily to the official Apple App Store unless managed via enterprise MDM?",
       "options": [
         "A) iOS",
@@ -382,6 +404,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-023",
       "question": "A technician needs to check whether a Windows workstation is running a 32-bit or 64-bit version of the OS, as well as its exact build number and edition. Which built-in Windows GUI tool displays all of this information on one screen?",
       "options": [
         "A) msinfo32 (System Information)",
@@ -399,6 +422,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-024",
       "question": "Which Windows feature allows a user to run a separate, persistent Ubuntu Linux command-line environment directly inside Windows 11 without configuring a traditional virtual machine in VirtualBox or Hyper-V Manager?",
       "options": [
         "A) Windows Subsystem for Linux (WSL)",
@@ -416,6 +440,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.1 Common Operating System (OS) Types and Their Purpose",
+      "id": "1202-COMMON-OS-025",
       "question": "What is the maximum number of simultaneous Remote Desktop Protocol (RDP) user sessions supported by a standard Windows 11 Pro workstation?",
       "options": [
         "A) 1 active session at a time",
@@ -433,6 +458,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-026",
       "question": "A technician attempts to install Windows 11 on a custom-built desktop PC, but the installer reports that the PC does not meet the minimum system requirements. Upon checking the BIOS/UEFI, which TWO security features must be enabled for Windows 11 compatibility? (Select TWO)",
       "options": [
         "A) TPM 2.0 (Trusted Platform Module)",
@@ -452,6 +478,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-027",
       "question": "A technician wants to deploy a standardized Windows 11 image simultaneously to 80 newly purchased bare-metal computers over the local corporate network without using USB flash drives. Which installation method should be used?",
       "options": [
         "A) Network installation via PXE (Preboot Execution Environment)",
@@ -469,6 +496,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-028",
       "question": "What is the primary difference between a Clean Install and an In-Place Upgrade of an operating system?",
       "options": [
         "A) A clean install wipes the target partition and installs a fresh OS without retaining existing apps or settings, whereas an in-place upgrade preserves user files, settings, and installed applications",
@@ -486,6 +514,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-029",
       "question": "A technician is installing Windows 11 on a new 4 TB NVMe SSD. Which partition style MUST be used so the OS can boot properly and utilize the entire 4 TB capacity?",
       "options": [
         "A) GPT (GUID Partition Table)",
@@ -503,6 +532,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-030",
       "question": "During a Windows installation on a RAID controller, the setup wizard states 'No drives were found. Click Load driver to provide a mass storage driver for installation.' What should the technician do?",
       "options": [
         "A) Insert a USB drive containing the extracted storage/RAID controller drivers and browse to them",
@@ -520,6 +550,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-031",
       "question": "A user has a computer running Windows 10 Home (32-bit) on a 64-bit-capable processor with 8 GB of RAM and wants to move to Windows 10 Pro (64-bit). Which installation path is required?",
       "options": [
         "A) Perform a clean installation of the 64-bit OS after backing up user data",
@@ -537,6 +568,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-032",
       "question": "An enterprise technician creates a customized Windows reference computer with all company applications installed and wants to capture its image to deploy onto 200 identical PCs. Which Windows utility must be run on the reference PC BEFORE capturing the image to remove unique Security Identifiers (SIDs)?",
       "options": [
         "A) sysprep (System Preparation Tool)",
@@ -554,6 +586,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-033",
       "question": "Which type of Windows installation uses an XML answer file (such as unattend.xml) to automatically configure regional settings, disk partitioning, product keys, and user accounts without manual technician input?",
       "options": [
         "A) Unattended installation",
@@ -571,6 +604,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-034",
       "question": "A technician downloads an Ubuntu Linux ISO file and wants to test whether the laptop's Wi-Fi card, display, and audio work properly with Linux BEFORE modifying the internal hard drive. Which installation/boot feature allows this?",
       "options": [
         "A) Booting into a Live USB environment ('Try Ubuntu')",
@@ -588,6 +622,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-035",
       "question": "A software developer wants to install both Windows 11 and Ubuntu Linux on separate partitions of the same SSD so they can choose which OS to run each time the PC powers on. What configuration is this?",
       "options": [
         "A) Dual-boot / Multi-boot",
@@ -605,6 +640,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-036",
       "question": "What are the minimum hardware requirements specified by Microsoft to install Windows 11 (64-bit)?",
       "options": [
         "A) 1 GHz 64-bit dual-core CPU, 4 GB RAM, 64 GB storage, UEFI with Secure Boot, and TPM 2.0",
@@ -622,6 +658,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-037",
       "question": "A technician needs to prepare a bootable USB flash drive from a downloaded Windows 11 ISO image on a Windows PC. Which of the following tools can accomplish this? (Select TWO)",
       "options": [
         "A) Microsoft Media Creation Tool",
@@ -641,6 +678,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-038",
       "question": "A user accidentally deleted critical system files in Windows 11 and the OS will no longer boot to the desktop, though the recovery partition on the hard drive is intact. Which installation/recovery method restores the OS using built-in files stored on the drive?",
       "options": [
         "A) Recovery partition / Reset this PC",
@@ -658,6 +696,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-039",
       "question": "Before beginning an in-place OS upgrade on a user's workstation, which sequence of pre-installation steps should a technician perform FIRST?",
       "options": [
         "A) Back up all user data, verify hardware/application compatibility, and ensure the laptop is plugged into AC power",
@@ -675,6 +714,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-040",
       "question": "A technician inserts a bootable Windows installation USB drive into a desktop PC and powers it on, but the computer continues booting into the old corrupted OS on the internal SSD. What should the technician do?",
       "options": [
         "A) Enter the BIOS/UEFI setup or one-time boot menu and change the boot order priority to boot from the USB device first",
@@ -692,6 +732,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-041",
       "question": "Which partition scheme limitation applies to Legacy BIOS systems using the Master Boot Record (MBR)?",
       "options": [
         "A) A single disk can have at most four primary partitions (or three primary partitions and one extended partition)",
@@ -709,6 +750,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-042",
       "question": "A company upgrades 15 workstations from Windows 10 Pro to Windows 11 Pro. One user reports that an older custom inventory app no longer works properly on Windows 11 and asks to revert to Windows 10 within 5 days of the upgrade. What is the fastest way to revert?",
       "options": [
         "A) Use the 'Go back' feature in Settings > System > Recovery, which uses the Windows.old folder",
@@ -726,6 +768,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-043",
       "question": "Which command-line tool in Windows can a technician use during OS setup (by pressing Shift + F10) to clean a drive, convert it to GPT, and create custom partitions?",
       "options": [
         "A) diskpart",
@@ -743,6 +786,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-044",
       "question": "A technician needs to upgrade a workstation running Windows 11 Home to Windows 11 Pro to join it to an Active Directory domain. What is the fastest upgrade path that preserves all user files and applications?",
       "options": [
         "A) Enter a valid Windows 11 Pro product key in Settings > System > Activation to unlock Pro features without reinstalling",
@@ -760,6 +804,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-045",
       "question": "What happens during a Repair Installation (In-Place Repair) of Windows using installation media while booted into the desktop?",
       "options": [
         "A) Core operating system files are reinstalled and repaired while keeping user accounts, files, and installed programs intact",
@@ -777,6 +822,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-046",
       "question": "A technician installs a fresh copy of Ubuntu Desktop 24.04 LTS onto a virtual machine. During the disk setup step, selecting 'Erase disk and install Ubuntu' creates a root partition (/) formatted with which file system by default?",
       "options": [
         "A) ext4",
@@ -794,6 +840,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-047",
       "question": "Which macOS recovery feature allows a technician to reinstall macOS over the internet directly from Apple's servers when the Mac's internal SSD has been completely replaced with a blank drive?",
       "options": [
         "A) macOS Internet Recovery",
@@ -811,6 +858,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-048",
       "question": "After completing a clean installation of Windows 11 on a custom desktop, a technician opens Device Manager and sees several yellow exclamation marks next to 'PCI Device' and 'SM Bus Controller.' What is the technician's NEXT step?",
       "options": [
         "A) Download and install the latest motherboard chipset and device drivers from the manufacturer's website",
@@ -828,6 +876,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-049",
       "question": "Which term describes deploying a pre-configured, standardized disk image (containing the OS, drivers, and core applications) onto multiple computers simultaneously using software like Clonezilla or Microsoft Deployment Toolkit?",
       "options": [
         "A) Image deployment / Drive cloning",
@@ -845,6 +894,7 @@
       "exam": "220-1202",
       "domain": "Operating Systems",
       "objective": "1.2 Perform OS Installations and Upgrades in Diverse OS Environments",
+      "id": "1202-COMMON-OS-050",
       "question": "A technician is troubleshooting a failed Windows 10-to-Windows 11 in-place upgrade that rolled back with a low disk space error. At least how much free storage space is required on the system drive to install Windows 11?",
       "options": [
         "A) 64 GB",

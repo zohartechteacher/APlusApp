@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-001",
       "question": "Which type of printer is most commonly used in enterprise office environments due to its low cost per page and fast printing speeds?",
       "options": [
         "A) Laser printer",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-002",
       "question": "What core components are utilized in the electro-photographic process of a laser printer? (Choose two)",
       "options": [
         "A) Dry ink (toner)",
@@ -39,6 +41,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-003",
       "question": "What is the primary function of the primary corona wire in a laser printer?",
       "options": [
         "A) It uses static electricity to coat both the photoreceptive drum and copy paper with ions.",
@@ -56,6 +59,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-004",
       "question": "Which laser printer component is responsible for fusing the toner particles to the paper to prevent smearing?",
       "options": [
         "A) Transfer corona wire",
@@ -73,6 +77,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-005",
       "question": "What critical handling precaution must be observed when dealing with the imaging drum of a laser printer?",
       "options": [
         "A) It should not be exposed to light.",
@@ -90,6 +95,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-006",
       "question": "What is the function of the paper separation pad in a laser printer tray?",
       "options": [
         "A) It cools down the paper after fusing.",
@@ -107,6 +113,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-007",
       "question": "What is the purpose of an optional duplexing assembly in a printer?",
       "options": [
         "A) To print two different jobs simultaneously using dual lasers",
@@ -124,6 +131,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-008",
       "question": "In many laser printers, which components are conveniently housed directly inside the replaceable toner cartridge? (Choose three)",
       "options": [
         "A) Imaging drum",
@@ -143,6 +151,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-009",
       "question": "What is toner made of?",
       "options": [
         "A) Liquid dye dissolved in alcohol",
@@ -160,6 +169,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-010",
       "question": "What are the correct chronological steps of the laser printing (imaging) process? (Choose five in order)",
       "options": [
         "A) Processing",
@@ -183,6 +193,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-011",
       "question": "During which step of the laser printing process does the laser 'write' to the drum as it spins, dissipating the negative charge where it hits?",
       "options": [
         "A) Charging",
@@ -200,6 +211,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-012",
       "question": "What occurs during the cleaning stage of a laser printer?",
       "options": [
         "A) Excess toner is scraped off the drum by a cleaning blade into a waste bin.",
@@ -217,6 +229,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-013",
       "question": "Which maintenance tasks are typically associated with laser printers? (Choose three)",
       "options": [
         "A) Replacing the toner cartridge",
@@ -236,6 +249,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-014",
       "question": "Why is printer calibration performed on laser printers?",
       "options": [
         "A) To adjust image density to make up for aging cartridges or environmental changes",
@@ -253,6 +267,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-015",
       "question": "What type of vacuum should be used when cleaning up spilled toner inside a laser printer?",
       "options": [
         "A) A standard household vacuum cleaner",
@@ -270,6 +285,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-016",
       "question": "Where are inkjet printers most commonly deployed?",
       "options": [
         "A) Homes and small offices",
@@ -287,6 +303,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-017",
       "question": "What behavior do some consumer inkjet printers exhibit when a single ink cartridge runs completely empty?",
       "options": [
         "A) They automatically switch to monochrome printing.",
@@ -304,6 +321,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-018",
       "question": "How do thermal inkjet printers propel ink droplets onto the paper?",
       "options": [
         "A) By sending heat through the ink cartridge to form a thermal bubble that pushes ink onto the paper",
@@ -321,6 +339,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-019",
       "question": "What is a key characteristic of piezoelectric inkjet printers compared to thermal inkjet printers?",
       "options": [
         "A) They apply current to a piezoelectric material causing it to change shape and size to force ink onto the paper.",
@@ -338,6 +357,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-020",
       "question": "Which components are typically associated with inkjet printers? (Choose three)",
       "options": [
         "A) Print head",
@@ -357,6 +377,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-021",
       "question": "What maintenance procedure for inkjet printers prints a test pattern using all nozzles across all print heads to detect clogs?",
       "options": [
         "A) Nozzle check",
@@ -374,6 +395,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-022",
       "question": "What are standard maintenance steps for inkjet printers? (Choose three)",
       "options": [
         "A) Cleaning heads",
@@ -393,6 +415,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-023",
       "question": "Which of the following are categorized as other types of specialty printers in CompTIA objectives? (Choose three)",
       "options": [
         "A) Thermal printers",
@@ -412,6 +435,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-024",
       "question": "Where are thermal printers most commonly deployed?",
       "options": [
         "A) Point of sale (POS) systems and barcode labeling",
@@ -429,6 +453,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-025",
       "question": "What components are found inside a thermal printer? (Choose three)",
       "options": [
         "A) Thermal head",
@@ -448,6 +473,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-026",
       "question": "How do direct thermal printers produce text and images?",
       "options": [
         "A) By heating specially coated thermal paper that activates a thermosensitive coloring layer",
@@ -465,6 +491,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-027",
       "question": "What maintenance steps apply to thermal printers? (Choose three)",
       "options": [
         "A) Inspecting or replacing the paper",
@@ -484,6 +511,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-028",
       "question": "How should thermal paper rolls be stored?",
       "options": [
         "A) Away from heat and direct sunlight",
@@ -501,6 +529,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-029",
       "question": "Where are impact printers (such as dot-matrix or daisy wheel printers) typically used today?",
       "options": [
         "A) Retail, warehouses, and accounting departments for multi-part invoices",
@@ -518,6 +547,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-030",
       "question": "How do dot-matrix (line) printers feed paper through the mechanism?",
       "options": [
         "A) Using a tractor feed mechanism with holes on each side of the paper",
@@ -535,6 +565,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-031",
       "question": "What pin configurations are common for dot-matrix printer print heads to form characters? (Choose two)",
       "options": [
         "A) 9 pin",
@@ -553,6 +584,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-032",
       "question": "What are key components associated with impact printers? (Choose three)",
       "options": [
         "A) Print head",
@@ -572,6 +604,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-033",
       "question": "Which maintenance procedures are required for impact printers? (Choose three)",
       "options": [
         "A) Replacing the ribbon",
@@ -591,6 +624,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-034",
       "question": "What materials do 3D printers typically use as consumables to build objects? (Choose two)",
       "options": [
         "A) Plastic filament",
@@ -609,6 +643,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-035",
       "question": "What are common methods used by 3D printers to construct objects? (Choose two)",
       "options": [
         "A) Fused Deposition Modeling (FDM)",
@@ -627,6 +662,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-036",
       "question": "How does Fused Deposition Modeling (FDM) work in 3D printing?",
       "options": [
         "A) Materials are fed into an extruder, superheated, and applied layer by layer onto a substrate to harden immediately.",
@@ -644,6 +680,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-037",
       "question": "How does Laser Sintering accomplish 3D printing?",
       "options": [
         "A) Uses a laser that contacts material using heat and/or pressure to bind the materials together",
@@ -661,6 +698,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-038",
       "question": "In a 3D printer using an extruder bed setup, across which spatial axes does the extruder move?",
       "options": [
         "A) X, Y, and Z axes",
@@ -678,6 +716,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-039",
       "question": "What routine maintenance tasks are essential for 3D printers? (Choose three)",
       "options": [
         "A) Updating firmware",
@@ -697,6 +736,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-040",
       "question": "Which software type is required to initially design and create objects for 3D printing?",
       "options": [
         "A) CAD software",
@@ -714,6 +754,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-041",
       "question": "During which step of the laser printing/imaging process is the transfer corona wire involved?",
       "options": [
         "A) Developing",
@@ -731,6 +772,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-042",
       "question": "Which stage of the laser printing/imaging process involves extreme heat to bond toner?",
       "options": [
         "A) Fusing",
@@ -748,6 +790,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-043",
       "question": "What is the correct order for the entire laser printing/imaging process?",
       "options": [
         "A) Processing, charging, exposing, developing, transferring, fusing, cleaning",
@@ -765,6 +808,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-044",
       "question": "Which set of parts is specifically associated with inkjet printers?",
       "options": [
         "A) Ink cartridge, print head, roller, feeder, duplexing assembly, carriage, and belt",
@@ -782,6 +826,7 @@
       "exam": "220-1201",
       "domain": "Printers",
       "objective": "3.8",
+      "id": "1201-3-8-PRINTER-CONSUMABLES-045",
       "question": "Which of the following consumables are used by 3D printers? (Choose two)",
       "options": [
         "A) Plastic filament",

@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Network Types and Internet Connections",
+      "id": "1201-BANK-03-001",
       "question": "A field technician has been dispatched to a site with an internet outage. Upon arriving, the technician discovers that the POTS lines are not working as well. Which of the following technologies is the site MOST likely using?",
       "options": [
         "A) Fiber",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Network Types and Internet Connections",
+      "id": "1201-BANK-03-002",
       "question": "A technician needs to recommend an internet connection for a customer who travels around the world and wants to have connectivity while visiting remote camping locations. Some of the locations the customer visits have limited or unreliable cellular service. Which of the following connection types should the technician recommend?",
       "options": [
         "A) Satellite",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Hardware and Wireless",
+      "id": "1201-BANK-03-003",
       "question": "While implementing a non-carrier-grade wireless backhaul, a technician notices the current channel selection is extremely polluted with various RF signals. Upon performing a spectral analysis, the technician discovers a channel containing almost no RF pollution. Unfortunately, the technician is unable to select that channel. Which of the following is the MOST likely reason for this issue?",
       "options": [
         "A) The channel is reserved for licensed band use.",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization",
+      "id": "1201-BANK-03-004",
       "question": "An organization has some computers running macOS and some computers running Windows. The computers running macOS also need to run a piece of software that is only available on Windows. Which of the following BEST describes the solution for running Windows software on a computer running macOS?",
       "options": [
         "A) Operating system spoofing",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Power Supplies",
+      "id": "1201-BANK-03-005",
       "question": "An engineer is experiencing unexpected reboots on a graphics workstation when rendering complex 3-D models. The workstation is configured with a 115V power supply that is rated at 200W and connected to a UPS. The central processing unit contains 16 hyperthreaded cores, and a discrete graphics solution utilizing an 8-pin power connector is installed in a PCI Express x16 slot. Which of the following indicates where the technician should begin troubleshooting?",
       "options": [
         "A) The UPS, as 115V is insufficient for the configuration and should be increased to 220V",
@@ -89,6 +94,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.7 Cables and Connectors",
+      "id": "1201-BANK-03-006",
       "question": "A technician needs to fix a Cat 5 cable issue. The cable, which is connected to a network jack, fails when it is moved around. Which of the following items must the technician use to fix the issue? (Select TWO).",
       "options": [
         "A) Scissors",
@@ -109,6 +115,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards and BIOS",
+      "id": "1201-BANK-03-007",
       "question": "An end user reports that the time and date on a desktop resets after shutdown, and subsequently, the device reboots. The next day, the desktop does not load the OS and is stuck at a black screen with the following message: Date/Time: Not Set. Press F1 to Run Setup. Which of the following would be the BEST action to take next?",
       "options": [
         "A) Change the motherboard.",
@@ -126,6 +133,7 @@
       "exam": "220-1201",
       "domain": "Mobile Devices",
       "objective": "1.3 Mobile Device Management",
+      "id": "1201-BANK-03-008",
       "question": "An administrator is configuring a corporate-owned smartphone for a new manager. The company requires the ability to wipe the phone's data remotely in the event of loss or theft and the capability to approve applications installed on the phone. Which of the following tools would BEST meet this need?",
       "options": [
         "A) Tethering to a corporate-owned laptop",
@@ -143,6 +151,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.2 Troubleshooting Storage",
+      "id": "1201-BANK-03-009",
       "question": "A laptop PC user is reporting issues with the hard drive. A filesystem check shows that all files are accessible and the filesystem is clean. After the check, the PC still issues a hard drive error message. Which of the following is the MOST likely cause of the error?",
       "options": [
         "A) S.M.A.R.T failure",
@@ -160,6 +169,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.6 Printers and Projectors",
+      "id": "1201-BANK-03-010",
       "question": "A technician goes to a classroom to troubleshoot a projector that occasionally powers off. The technician recreates the issue and notices the projector will not power back on until approximately 15 minutes have passed. After 15 minutes of being powered on, the projector shuts off again. Which of the following should the technician perform NEXT to resolve the issue?",
       "options": [
         "A) Clean the filter.",
@@ -177,6 +187,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-03-011",
       "question": "A technician is commissioning a workstation that is required to have mirrored storage, utilizing two 4TB drives that support one failure. Which of the following BEST meets these requirements?",
       "options": [
         "A) RAID 0",
@@ -194,6 +205,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.2 Network Devices",
+      "id": "1201-BANK-03-012",
       "question": "Which of the following network devices is used to separate broadcast domains?",
       "options": [
         "A) Switch",
@@ -211,6 +223,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.4 RAM",
+      "id": "1201-BANK-03-013",
       "question": "A technician is tasked with installing additional RAM in a desktop computer. Which of the following types of RAM is MOST likely to be used?",
       "options": [
         "A) SODIMM",

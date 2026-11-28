@@ -4,6 +4,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-001",
 "question": "A network technician is setting up a new SOHO wireless router. What primary encryption standard should be selected to provide the strongest authentication and protection against dictionary attacks?",
 "options": [
 "A) WPA3-Personal (SAE)",
@@ -21,6 +22,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-002",
 "question": "An administrator wants to secure the web management console of a SOHO router against unauthorized access originating from the internet. Which setting should be disabled?",
 "options": [
 "A) Remote Management / WAN Management",
@@ -38,6 +40,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-003",
 "question": "A small business requires isolated internet connectivity for visiting clients without permitting access to corporate servers and printers on the primary LAN. What feature should be configured on the SOHO router?",
 "options": [
 "A) Guest Network",
@@ -55,6 +58,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-004",
 "question": "A technician needs to restrict wireless network access to a set of company-issued laptops by referencing their physical network card addresses. What security mechanism should be implemented?",
 "options": [
 "A) MAC Filtering",
@@ -72,6 +76,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-005",
 "question": "A technician is configuring the DHCP server settings on a SOHO router. The network has 30 workstation devices, but the administrator wants to prevent rogue devices from obtaining IP addresses once those 30 addresses are assigned. What parameter should be adjusted?",
 "options": [
 "A) DHCP Pool / Scope Range",
@@ -89,6 +94,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-006",
 "question": "Which of the following default configurations on a newly unboxed SOHO router should be changed immediately during initial setup? (Select TWO)",
 "options": [
 "A) Default administrator password",
@@ -108,6 +114,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-007",
 "question": "An administrator wants to assign a fixed IP address to a specific network printer while keeping the printer configured to obtain IP settings dynamically via DHCP. Which router setting should be configured?",
 "options": [
 "A) DHCP Reservation / Static Lease",
@@ -125,6 +132,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-008",
 "question": "A network engineer wants to reduce co-channel interference for a 2.4 GHz 802.11n Wi-Fi deployment. Which non-overlapping channels should be selected?",
 "options": [
 "A) Channels 1, 6, and 11",
@@ -142,6 +150,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-009",
 "question": "Which wireless security protocol uses Simultaneous Authentication of Equals (SAE) to protect against brute-force password guessing attacks?",
 "options": [
 "A) WPA3",
@@ -159,6 +168,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-010",
 "question": "A technician is setting up a web server inside a private local network that needs to accept web traffic on TCP port 80 from external internet users. Which feature on the SOHO router must be configured?",
 "options": [
 "A) Port Forwarding",
@@ -176,6 +186,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-011",
 "question": "What happens when an administrator disables SSID Broadcasting on a SOHO wireless access point?",
 "options": [
 "A) The wireless network name is hidden from automated beacon discovery lists",
@@ -193,6 +204,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-012",
 "question": "A small business uses VoIP phones that experience audio stuttering during peak internet download hours. Which router setting should be configured to prioritize real-time voice packets over normal web browsing traffic?",
 "options": [
 "A) Quality of Service (QoS)",
@@ -210,6 +222,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-013",
 "question": "An enterprise environment uses an external RADIUS server for wireless client authentication. Which wireless security mode must be configured on the access point?",
 "options": [
 "A) WPA3-Enterprise",
@@ -227,6 +240,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-014",
 "question": "A user wants to allow gaming consoles to open inbound communications ports dynamically as needed without manually creating static port forwarding rules. What SOHO router protocol facilitates this, despite security risks?",
 "options": [
 "A) Universal Plug and Play (UPnP)",
@@ -244,6 +258,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-015",
 "question": "A technician is replacing an older WAP. Which legacy wireless security protocol should be completely avoided due to weak RC4 encryption that can be cracked in minutes?",
 "options": [
 "A) WEP",
@@ -261,6 +276,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-016",
 "question": "A small office SOHO router is configured with a public IP address on its WAN port that changes periodically from the ISP. The office hosts an internal FTP server that needs a consistent domain name mapping. What feature should be enabled?",
 "options": [
 "A) Dynamic DNS (DDNS)",
@@ -278,6 +294,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-017",
 "question": "An administrator wants to place a publicly accessible honeypot server outside of the internal stateful firewall on a SOHO router. Which configuration option achieves this?",
 "options": [
 "A) DMZ (Demilitarized Zone)",
@@ -295,6 +312,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-018",
 "question": "A technician wants to configure a SOHO router to assign local IP addresses within the range 192.168.1.100 through 192.168.1.150 while keeping addresses 192.168.1.1 through 192.168.1.99 available for servers. What is this process called?",
 "options": [
 "A) Setting DHCP Pool and Exclusions",
@@ -312,6 +330,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-019",
 "question": "A user wants to establish a secure connection back to their home network while traveling in order to access home file shares securely. Which feature on the home router supports this?",
 "options": [
 "A) VPN Server / Passthrough",
@@ -329,6 +348,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-020",
 "question": "Which wireless frequency band provides higher total throughput and more non-overlapping channels, but has a shorter coverage range and lower wall penetration capability?",
 "options": [
 "A) 5 GHz",
@@ -346,6 +366,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-021",
 "question": "A network technician needs to change the administration access port on a SOHO router from standard HTTP (Port 80) to HTTPS (Port 443). Why is HTTPS preferred for administration?",
 "options": [
 "A) It encrypts management console traffic and credential transmissions",
@@ -363,6 +384,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-022",
 "question": "An installer is positioning a SOHO wireless access point in an office building. To maximize omnidirectional coverage across a single floor plan, where should the access point be placed?",
 "options": [
 "A) In the central area of the floor, mounted high on a wall or ceiling",
@@ -380,6 +402,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-023",
 "question": "A technician is configuring a dual-band router. What option allows a single wireless network name to automatically steer client devices between 2.4 GHz and 5 GHz bands based on signal strength?",
 "options": [
 "A) Band Steering",
@@ -397,6 +420,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-024",
 "question": "Which field in a SOHO router configuration sets the IP address of the upstream gateway provided by an Internet Service Provider on the WAN interface?",
 "options": [
 "A) Default Gateway",
@@ -414,6 +438,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-025",
 "question": "A technician is setting up a SOHO router for an office that requires specific outbound applications to dynamically open inbound ports only when an outbound connection is initiated on a designated trigger port. What feature should be used?",
 "options": [
 "A) Port Triggering",
@@ -431,6 +456,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-026",
 "question": "An administrator wants to secure a SOHO wireless access point using a PIN printed on a sticker on the back of the device. Why is Wi-Fi Protected Setup (WPS) discouraged for secure networks?",
 "options": [
 "A) WPS PINs are vulnerable to brute-force automated cracking attacks",
@@ -448,6 +474,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-027",
 "question": "Which wireless security mode is best suited for a home network where users share a single pre-shared passphrase across all home devices?",
 "options": [
 "A) WPA3-Personal",
@@ -465,6 +492,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-028",
 "question": "A technician needs to replace a SOHO router that was connected to a cable modem. The ISP locks connections to the original router's hardware MAC address. Which feature on the new router allows it to work without calling the ISP?",
 "options": [
 "A) MAC Cloning",
@@ -482,6 +510,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-029",
 "question": "Which parameter in a SOHO router's DHCP settings determines how long a client device can retain its assigned IP address before requesting a renewal?",
 "options": [
 "A) DHCP Lease Time",
@@ -499,6 +528,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-030",
 "question": "An administrator wants to prevent users on the guest Wi-Fi network from accessing the administrative web GUI of the router. Which configuration setting ensures this restriction?",
 "options": [
 "A) Disable 'Allow Guest Access to Router Management / LAN'",
@@ -516,6 +546,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-031",
 "question": "Which feature on a SOHO router translates multiple private local IP addresses into a single public IP address for internet communications?",
 "options": [
 "A) NAT (Network Address Translation)",
@@ -533,6 +564,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-032",
 "question": "A technician needs to configure a wireless access point in a high-density apartment complex where the 2.4 GHz spectrum is overcrowded. What adjustment will reduce wireless channel overlap and interference?",
 "options": [
 "A) Migrate clients to the 5 GHz or 6 GHz frequency bands",
@@ -550,6 +582,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-033",
 "question": "Which component of WPA3 provides forward secrecy, ensuring that even if an attacker discovers the network password in the future, they cannot decrypt previously recorded wireless traffic?",
 "options": [
 "A) SAE (Simultaneous Authentication of Equals)",
@@ -567,6 +600,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-034",
 "question": "An administrator wants to configure content filtering on a SOHO router to block malicious websites across all connected client devices automatically. Which configuration on the router achieves this?",
 "options": [
 "A) Configure custom DNS server addresses to point to a secure DNS provider (e.g., 1.1.1.2 or 9.9.9.9)",
@@ -584,6 +618,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-035",
 "question": "A network technician is setting up two standalone wireless access points to cover a large hallway under a single SSID. What channel configuration should be used on the 2.4 GHz band to prevent interference between the adjacent WAPs?",
 "options": [
 "A) Set WAP 1 to Channel 1 and WAP 2 to Channel 6",
@@ -601,6 +636,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-036",
 "question": "What is the primary risk of leaving Universal Plug and Play (UPnP) enabled on a SOHO router?",
 "options": [
 "A) Malware on an internal host can open inbound ports without user knowledge",
@@ -618,6 +654,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-037",
 "question": "Which option in a SOHO router's firewall settings blocks external ping requests sent to the public WAN interface address?",
 "options": [
 "A) Disable ICMP / WAN Ping Response",
@@ -635,6 +672,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-038",
 "question": "A technician needs to connect a legacy IoT device that only supports 2.4 GHz Wi-Fi and WPA2-TKIP to a modern WAP. What configuration must be enabled on the WAP to support this device?",
 "options": [
 "A) Enable WPA2/WPA3 Mixed Mode / Legacy Compatibility",
@@ -652,6 +690,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-039",
 "question": "What is the main function of the SSID (Service Set Identifier) on a wireless router?",
 "options": [
 "A) It serves as the human-readable network name of the wireless network",
@@ -669,6 +708,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-040",
 "question": "A network administrator wants to ensure that a corporate SOHO router updates its system clock automatically to ensure accurate log timestamps. Which protocol setting should be configured?",
 "options": [
 "A) NTP (Network Time Protocol)",
@@ -686,6 +726,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-041",
 "question": "An administrator wants to prevent unauthorized users from physically connecting an Ethernet cable to an unused wall outlet in the office lobby. What switch configuration or physical security step should be taken?",
 "options": [
 "A) Disable unused physical switch ports",
@@ -703,6 +744,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-042",
 "question": "Which of the following standards introduces support for the 6 GHz frequency spectrum to offer ultra-wide channels and reduced signal interference?",
 "options": [
 "A) Wi-Fi 6E (802.11ax extended)",
@@ -720,6 +762,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-043",
 "question": "A small business owner wants to prevent employee laptops from accessing adult content and streaming video websites during work hours. Which router feature provides this control?",
 "options": [
 "A) Content Filtering / Parental Controls",
@@ -737,6 +780,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-044",
 "question": "Which wireless security protocol combination relies on CCMP (Counter Mode Cipher Block Chaining Message Authentication Code Protocol) using AES encryption?",
 "options": [
 "A) WPA2-Personal",
@@ -754,6 +798,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-045",
 "question": "A technician is installing a wireless network in an office surrounded by brick walls. Users report that 5 GHz Wi-Fi drops connection when moving into adjacent rooms, but 2.4 GHz remains stable. Why does this occur?",
 "options": [
 "A) Lower frequency radio waves (2.4 GHz) penetrate solid obstacles better than higher frequency waves (5 GHz)",
@@ -771,6 +816,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-046",
 "question": "Where should a technician look in a SOHO router web management GUI to identify all currently connected wired and wireless devices along with their assigned IP and MAC addresses?",
 "options": [
 "A) DHCP Client Table / Attached Devices List",
@@ -788,6 +834,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-047",
 "question": "An administrator wants to secure a WAP by disabling physical management access over unencrypted HTTP. What setting should be forced for browser management?",
 "options": [
 "A) Force HTTPS Management (Port 443)",
@@ -805,6 +852,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-048",
 "question": "What is the primary function of a SOHO router's WAN (Wide Area Network) port?",
 "options": [
 "A) To connect the router to an external ISP modem or internet connection",
@@ -822,6 +870,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-049",
 "question": "A technician needs to configure a wireless router to support legacy 802.11b devices alongside modern 802.11n devices. What setting must be enabled on the 2.4 GHz radio?",
 "options": [
 "A) Mixed Mode / Legacy Mode",
@@ -839,6 +888,7 @@
 "exam": "220-1201",
 "domain": "Networking",
 "objective": "2.2 Wireless Networking Concepts and Configuration",
+"id": "1201-SOHO-ROUTER-WAP-CONFIGURATION-050",
 "question": "Which of the following describes a key vulnerability of MAC Filtering as a standalone wireless security measure?",
 "options": [
 "A) Attackers can easily spoof authorized MAC addresses captured over the air using packet sniffers",

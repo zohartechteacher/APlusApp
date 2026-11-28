@@ -4,6 +4,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-02-001",
       "question": "A customer reports that a computer is never able to reach more than a 100Mbps transfer data rate, even when using a Gigabit LAN card. While troubleshooting, the technician notices the network cable needs to be replaced. Which of the following cable categories is limiting the transfer speed?",
       "options": [
         "A) Cat 5",
@@ -21,6 +22,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.1 Virtualization",
+      "id": "1201-BANK-02-002",
       "question": "A technician is configuring a workstation to be used as a VM host. After installing the necessary software, the technician is unable to create any VMs. Which of the following actions should be performed?",
       "options": [
         "A) Disable the BIOS password.",
@@ -38,6 +40,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.1 Cables and Connectors",
+      "id": "1201-BANK-02-003",
       "question": "A technician installed a Cat 5 UTP cable approximately 275ft (84m) from a network switch in an office to a workstation located on a factory floor. The technician sees both a flashing green LED and a flashing orange LED on the workstation's NIC. Which of the following should the technician do FIRST?",
       "options": [
         "A) Check for loose connections, pinched bends, and physical damage.",
@@ -55,6 +58,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Power Supplies",
+      "id": "1201-BANK-02-004",
       "question": "An engineer is experiencing unexpected reboots on a graphics workstation when rendering complex 3-D models. The workstation is configured with a 115V power supply that is rated at 200W and connected to a UPS. The central processing unit contains 16 hyperthreaded cores, and a discrete graphics solution utilizing an 8-pin power connector is installed in a PCI Express x16 slot. Which of the following indicates where the technician should begin troubleshooting?",
       "options": [
         "A) The UPS, as 115V is insufficient for the configuration and should be increased to 220V",
@@ -72,6 +76,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 Motherboards and BIOS",
+      "id": "1201-BANK-02-005",
       "question": "An end user reports that the time and date on a desktop resets after shutdown, and subsequently, the device reboots. The next day, the desktop does not load the OS and is stuck at a black screen. Which of the following would be the BEST action to take next?",
       "options": [
         "A) Change the motherboard.",
@@ -89,6 +94,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.2 Storage",
+      "id": "1201-BANK-02-006",
       "question": "A technician needs to add storage to a workstation. The workstation does not have room to add any internal storage, so the technician plans to add an external storage device. Which of the following connection types should the technician MOST likely use?",
       "options": [
         "A) SCSI",
@@ -106,6 +112,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "5.2 Troubleshooting Storage",
+      "id": "1201-BANK-02-007",
       "question": "A laptop PC user is reporting issues with the hard drive. A filesystem check shows that all files are accessible and the filesystem is clean. After the check, the PC still issues a hard drive error message. Which of the following is the MOST likely cause of the error?",
       "options": [
         "A) S.M.A.R.T failure",
@@ -123,6 +130,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays",
+      "id": "1201-BANK-02-008",
       "question": "A technician powers on a PC and its monitor and sees the following error message: No input signal detected. The display lights on the computer are on. Which of the following is a possible solution?",
       "options": [
         "A) Changing the BIOS settings",
@@ -140,6 +148,7 @@
       "exam": "220-1201",
       "domain": "Virtualization and Cloud Computing",
       "objective": "4.2 Client-side Virtualization",
+      "id": "1201-BANK-02-009",
       "question": "Client-side virtualization guest machines have security requirements similar to physical machines, but they also need to ensure separation from other guest machines. Which of the following BEST describes this client-side guest security requirement?",
       "options": [
         "A) Isolation",
@@ -157,6 +166,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.5 Peripherals and Devices",
+      "id": "1201-BANK-02-010",
       "question": "Which of the following would MOST likely be used to obtain electronic images of a large number of printed documents?",
       "options": [
         "A) NFC device",
@@ -174,6 +184,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.1 CPUs and Motherboards",
+      "id": "1201-BANK-02-011",
       "question": "A technician is upgrading a faulty motherboard that was ordered by an end user for an old, high-end desktop computer. However, the technician is unable to install the CPU into the socket. Upon closer inspection, the technician notices the pins on the CPU do not line up with the socket. Which of the following would be the best course of action for the technician to take NEXT?",
       "options": [
         "A) Try to set as many pins as possible.",
@@ -191,6 +202,7 @@
       "exam": "220-1201",
       "domain": "Security",
       "objective": "Operational Security",
+      "id": "1201-BANK-02-012",
       "question": "A technician is setting up a device to use two-factor authentication. Which of the following meets this requirement?",
       "options": [
         "A) Thumbprint/retinal scan",
@@ -208,6 +220,7 @@
       "exam": "220-1201",
       "domain": "Networking",
       "objective": "2.4 Common Protocols and Services",
+      "id": "1201-BANK-02-013",
       "question": "Which of the following BEST describes the main function of a web server?",
       "options": [
         "A) Storing files and controlling user access",
@@ -225,6 +238,7 @@
       "exam": "220-1201",
       "domain": "Hardware",
       "objective": "3.3 Displays and Laptops",
+      "id": "1201-BANK-02-014",
       "question": "A laptop has been returned for a screen repair. The owner insists the screen is broken, but occasionally a faded image is able to be seen in very bright settings on the desktop. Which of the following steps should the repair technician take FIRST?",
       "options": [
         "A) Replace the graphics card.",

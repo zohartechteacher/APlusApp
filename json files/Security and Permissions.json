@@ -4,6 +4,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-001",
       "question": "A standard user in a Windows environment attempts to install a third-party application. A User Account Control (UAC) dialog appears on the screen. What is required for the installation to proceed?",
       "options": [
         "A) The standard user must enter their own user password.",
@@ -21,6 +22,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-002",
       "question": "A user moves a folder from C:\\Reports to C:\\Archive on the same NTFS volume. Which statement correctly describes the NTFS permissions of the moved folder?",
       "options": [
         "A) The folder inherits the permissions of C:\\Archive.",
@@ -38,6 +40,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-003",
       "question": "A technician copies a file from an NTFS partition on Disk 0 to an NTFS partition on Disk 1. What happens to the file's NTFS permissions?",
       "options": [
         "A) The file retains its original explicit permissions.",
@@ -55,6 +58,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-004",
       "question": "A share permission grants a user 'Full Control', but the NTFS permission on the same folder grants 'Read' access. When accessing the folder over the network, what is the user's effective permission?",
       "options": [
         "A) Full Control",
@@ -72,6 +76,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-005",
       "question": "Which MMC console utility snap-in is used to edit Local Group Policies on a standalone Windows Professional or Enterprise machine?",
       "options": [
         "A) secpol.msc",
@@ -89,6 +94,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-006",
       "question": "An administrator wants to hide a shared folder named Confidential from appearing in network browsing lists while keeping it accessible to users who type the exact path. How should the share name be configured?",
       "options": [
         "A) Confidential#",
@@ -106,6 +112,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-007",
       "question": "A user is explicitly granted 'Full Control' NTFS permissions to a folder via their user account. However, they are also a member of a group that has an explicit 'Deny Read' permission set on the same folder. What is the user's effective access?",
       "options": [
         "A) Full Control",
@@ -123,6 +130,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-008",
       "question": "Which level of User Account Control (UAC) notification darkens the desktop and prompts for confirmation only when apps make changes, but NOT when the user makes Windows settings changes?",
       "options": [
         "A) Always notify",
@@ -140,6 +148,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-009",
       "question": "Which of the following NTFS permissions allows a user to open files, read content, view attributes, but prevents them from modifying or deleting files? (Select TWO)",
       "options": [
         "A) Read",
@@ -159,6 +168,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-010",
       "question": "A user accesses a file locally by logging directly into a Windows machine. Which permissions determine their actual file system access?",
       "options": [
         "A) Share permissions only",
@@ -176,6 +186,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-011",
       "question": "An administrator wants to force local account lockout policies after 5 failed login attempts. Which tool should be used on a standalone Windows 11 workstation?",
       "options": [
         "A) Local Security Policy (secpol.msc)",
@@ -193,6 +204,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-012",
       "question": "Which Command Prompt utility forces an immediate refresh and re-application of Local Group Policy settings without restarting the computer?",
       "options": [
         "A) gpresult /r",
@@ -210,6 +222,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-013",
       "question": "Which standard administrative shared folder path allows access to the root of drive C: across a local network for system administrators?",
       "options": [
         "A) \\\\computername\\C$",
@@ -227,6 +240,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-014",
       "question": "What is the primary function of the Secure Desktop feature in Windows User Account Control (UAC)?",
       "options": [
         "A) It prevents untrusted background software from manipulating the UAC prompt.",
@@ -244,6 +258,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-015",
       "question": "A user belongs to Group A (NTFS Read) and Group B (NTFS Write) for the same folder. What is the user's effective local NTFS permission on that folder?",
       "options": [
         "A) Read & Write (Cumulative)",
@@ -261,6 +276,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-016",
       "question": "Which permission level is available under Share Permissions in Windows? (Select THREE)",
       "options": [
         "A) Read",
@@ -282,6 +298,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-017",
       "question": "An administrator wants to prevent child folders from inheriting permissions from their parent folder. Where in Windows File Explorer can this option be disabled?",
       "options": [
         "A) Folder Properties -> Security tab -> Advanced -> Disable Inheritance",
@@ -299,6 +316,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-018",
       "question": "Which command-line utility displays the summary of applied Group Policy settings (Resultant Set of Policy) for a logged-in user and computer?",
       "options": [
         "A) gpresult",
@@ -316,6 +334,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-019",
       "question": "What difference distinguishes the NTFS 'Modify' permission from the NTFS 'Full Control' permission?",
       "options": [
         "A) Modify allows editing files but does not allow changing permissions or taking ownership.",
@@ -333,6 +352,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-020",
       "question": "A technician moves a file from D:\\Data (NTFS) to E:\\Data (NTFS). What happens to the file's NTFS permissions?",
       "options": [
         "A) The file inherits the permissions of E:\\Data.",
@@ -350,6 +370,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-021",
       "question": "Which command-line tool allows users and administrators to view and modify NTFS Access Control Lists (ACLs) on files and folders?",
       "options": [
         "A) icacls",
@@ -367,6 +388,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-022",
       "question": "What occurs when a file is moved from an NTFS drive volume to a FAT32 USB drive?",
       "options": [
         "A) All NTFS permissions are lost because FAT32 does not support file permissions.",
@@ -384,6 +406,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-023",
       "question": "Which Administrative Share points directly to the default Windows installation system folder (e.g., C:\\Windows)?",
       "options": [
         "A) Admin$",
@@ -401,6 +424,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-024",
       "question": "An administrator wants to disable UAC entirely on a workstation for testing. Which UAC slider position turns off UAC prompts?",
       "options": [
         "A) Never notify",
@@ -418,6 +442,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-025",
       "question": "A share has Share Permissions of 'Read' for Everyone, and NTFS permissions of 'Modify' for Users. When connected remotely, what can a user in the Users group do?",
       "options": [
         "A) Read files only",
@@ -435,6 +460,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-026",
       "question": "Which command-line command lists all active shared resources on a local Windows computer?",
       "options": [
         "A) net share",
@@ -452,6 +478,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-027",
       "question": "Which command connects a client machine to a remote network share \\\\Server\\Data using drive letter Z:?",
       "options": [
         "A) net use Z: \\\\Server\\Data",
@@ -469,6 +496,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-028",
       "question": "Which local group policy folder allows administrators to configure password age, complexity, and account lockout thresholds?",
       "options": [
         "A) Computer Configuration -> Windows Settings -> Security Settings -> Account Policies",
@@ -486,6 +514,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-029",
       "question": "A user needs to grant permission for another user to view and run executable programs in a folder without granting write access. Which NTFS permission should be assigned?",
       "options": [
         "A) Read & Execute",
@@ -503,6 +532,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-030",
       "question": "What is the result of assigning 'Deny Write' explicit NTFS permissions to a folder for a specific user?",
       "options": [
         "A) The user cannot write to or modify files in the folder regardless of group Allow permissions.",
@@ -520,6 +550,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-031",
       "question": "Which tab in a shared folder's Properties dialog box is used to configure NTFS permissions?",
       "options": [
         "A) Security",
@@ -537,6 +568,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-032",
       "question": "Which tab in a folder's Properties dialog box is used to set up basic network share permissions?",
       "options": [
         "A) Sharing",
@@ -554,6 +586,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-033",
       "question": "When an administrator creates a new folder within an existing directory, what NTFS permissions does the new folder initially receive?",
       "options": [
         "A) It inherits permissions from its parent directory.",
@@ -571,6 +604,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-034",
       "question": "What occurs when a standard user logs into Windows and launches an application that does NOT require elevation?",
       "options": [
         "A) The application runs with standard user rights without a UAC prompt.",
@@ -588,6 +622,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-035",
       "question": "Which windows tool enables technicians to audit logon failures and success events via Local Security Policy?",
       "options": [
         "A) secpol.msc (Local Policies -> Audit Policy)",
@@ -605,6 +640,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-036",
       "question": "An administrator wants to ensure that share permissions do not limit NTFS permissions for remote network users. Which share permission setting should be applied?",
       "options": [
         "A) Grant Full Control to Everyone at the share level, then secure files using NTFS permissions.",
@@ -622,6 +658,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-037",
       "question": "What UAC behavior occurs when an administrative user executes a task requiring elevated privileges under default UAC settings?",
       "options": [
         "A) A consent prompt asks the administrator to click 'Yes' to proceed.",
@@ -639,6 +676,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-038",
       "question": "Which default share permission is assigned when creating a basic shared folder via Advanced Sharing in Windows?",
       "options": [
         "A) Everyone: Read",
@@ -656,6 +694,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-039",
       "question": "Which of the following describes the effect of explicit NTFS permissions vs. inherited NTFS permissions?",
       "options": [
         "A) Explicit permissions applied directly to an object take precedence over inherited permissions from a parent folder.",
@@ -673,6 +712,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-040",
       "question": "An administrator wants to restrict local users from running specific Control Panel applets using Local Group Policy. Which policy node should be edited?",
       "options": [
         "A) User Configuration -> Administrative Templates -> Control Panel",
@@ -690,6 +730,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-041",
       "question": "Which share permission allows users to read, execute, create, edit, and delete files inside a network share, but does NOT allow changing share permissions?",
       "options": [
         "A) Change",
@@ -707,6 +748,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-042",
       "question": "A technician needs to give a user the ability to traverse subfolders, list contents, and run apps, but NOT modify file contents. Which NTFS permission is best suited?",
       "options": [
         "A) Read & Execute",
@@ -724,6 +766,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-043",
       "question": "Which security setting in Local Security Policy (secpol.msc) locks an account after a specified number of incorrect password attempts?",
       "options": [
         "A) Account lockout threshold",
@@ -741,6 +784,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-044",
       "question": "If a user is granted Share 'Change' permission and NTFS 'Full Control' permission, what actions can they perform over the network? (Select TWO)",
       "options": [
         "A) Modify existing files",
@@ -760,6 +804,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-045",
       "question": "What happens when an explicit Allow permission conflicts with an inherited Deny permission on an NTFS folder?",
       "options": [
         "A) The explicit Allow permission takes precedence.",
@@ -777,6 +822,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-046",
       "question": "What is the purpose of the PRINT$ administrative share in a Windows networking environment?",
       "options": [
         "A) To share printer drivers automatically across the network for connecting clients",
@@ -794,6 +840,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-047",
       "question": "Which User Account Control (UAC) setting notifies users only when applications attempt to make changes, but does NOT dim the desktop?",
       "options": [
         "A) Notify me only when apps try to make changes (do not dim my desktop)",
@@ -811,6 +858,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-048",
       "question": "A technician needs to grant write permissions to a folder while ensuring the user cannot delete the folder or alter permissions. Which NTFS permission level is most appropriate?",
       "options": [
         "A) Write",
@@ -828,6 +876,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-049",
       "question": "Which MMC console snap-in manages local user accounts and local groups on Windows Professional and Enterprise editions?",
       "options": [
         "A) lusrmgr.msc",
@@ -845,6 +894,7 @@
       "exam": "220-1202",
       "domain": "Security",
       "objective": "2.2 Local Security Settings and OS Security",
+      "id": "1202-SECURITY-AND-PERMISSIONS-050",
       "question": "A folder has explicit NTFS permissions assigned. If an administrator checks 'Replace all child object permission entries with inheritable permission entries from this object', what happens to subfolders?",
       "options": [
         "A) All explicit permissions on subfolders are overwritten by the parent folder's permissions.",
