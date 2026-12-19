@@ -184,6 +184,10 @@ def normalize_import_question(question, row_number: int) -> dict:
         raise ValueError(
             f"Row {row_number}: exam, domain, objective, and question are required."
         )
+    if not re.match(r"^\d+\.\d+\s+\S", objective):
+        raise ValueError(
+            f"Row {row_number}: objective must start with a domain.objective code and title."
+        )
     if exam not in {"220-1201", "220-1202"}:
         raise ValueError(f"Row {row_number}: unsupported exam '{exam}'.")
 
@@ -318,8 +322,8 @@ def normalize_import_question(question, row_number: int) -> dict:
             for letter in "ABCDEF"
             if (values.get(f"option_{letter.lower()}") or "").strip()
         ]
-    if not 2 <= len(options) <= 26:
-        raise ValueError(f"Row {row_number}: provide between 2 and 26 options.")
+    if not 3 <= len(options) <= 5:
+        raise ValueError(f"Row {row_number}: provide between 3 and 5 options.")
 
     label_map = {}
     normalized_options = []
@@ -366,6 +370,9 @@ def normalize_import_question(question, row_number: int) -> dict:
         or str(multi_select_value).strip().casefold() in {"1", "true", "yes", "y"}
         or len(normalized_answers) > 1
     )
+    explanation = str(values.get("explanation", "") or "").strip()
+    if not explanation:
+        raise ValueError(f"Row {row_number}: explanation is required.")
     result = {
         "exam": exam,
         "domain": domain,
@@ -373,7 +380,7 @@ def normalize_import_question(question, row_number: int) -> dict:
         "question": str(prompt).strip(),
         "options": normalized_options,
         "answer": normalized_answers if multi_select else normalized_answers[0],
-        "explanation": str(values.get("explanation", "") or "").strip(),
+        "explanation": explanation,
     }
     if values.get("id"):
         result["id"] = str(values["id"]).strip()

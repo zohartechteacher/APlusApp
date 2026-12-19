@@ -185,8 +185,13 @@ def test_question_import_reads_wrapped_json_and_remaps_option_labels(tmp_path):
                         "domain": "Security",
                         "objective": "2.1 Account security",
                         "question": "Which is secure?",
-                        "options": ["X) Strong password", "Y) Shared password"],
+                        "options": [
+                            "X) Strong password",
+                            "Y) Shared password",
+                            "Z) Reused password",
+                        ],
                         "answer": "X",
+                        "explanation": "A strong, unique password is secure.",
                     }
                 ]
             }
@@ -197,7 +202,11 @@ def test_question_import_reads_wrapped_json_and_remaps_option_labels(tmp_path):
     questions = read_question_import_file(import_path)
 
     assert questions[0]["id"] == "external-1"
-    assert questions[0]["options"] == ["A) Strong password", "B) Shared password"]
+    assert questions[0]["options"] == [
+        "A) Strong password",
+        "B) Shared password",
+        "C) Reused password",
+    ]
     assert questions[0]["answer"] == "A"
 
 
@@ -530,6 +539,71 @@ def test_import_preparation_skips_question_duplicates_and_assigns_missing_ids():
     assert duplicate_count == 2
     assert len(questions_to_add) == 1
     assert questions_to_add[0]["id"] == "1201-3.2-002"
+
+
+def test_import_preparation_keeps_explicit_ids_unique():
+    existing = [{"id": "existing-id"}]
+    imported = [
+        {"id": "duplicate-id", "exam": "220-1201", "objective": "1.1 Hardware", "question": "One"},
+        {"id": "duplicate-id", "exam": "220-1201", "objective": "1.1 Hardware", "question": "Two"},
+    ]
+
+    questions_to_add, duplicate_count = prepare_questions_for_import(existing, imported)
+
+    assert [question["id"] for question in questions_to_add] == ["duplicate-id"]
+    assert duplicate_count == 1
+
+
+@pytest.mark.parametrize(
+    ("overrides", "error"),
+    [
+        ({"options": ["A) One", "B) Two"], "answer": "A"}, "between 3 and 5"),
+        (
+            {
+                "options": ["A) One", "A) Two", "C) Three"],
+                "answer": "A",
+            },
+            "unique labels",
+        ),
+        (
+            {
+                "options": ["A) One", "B) Two", "C) Three"],
+                "answer": "D",
+            },
+            "does not match",
+        ),
+        (
+            {
+                "options": ["A) One", "B) Two", "C) Three"],
+                "answer": "A",
+                "explanation": "",
+            },
+            "explanation is required",
+        ),
+        (
+            {
+                "options": ["A) One", "B) Two", "C) Three"],
+                "answer": "A",
+                "objective": "Hardware",
+            },
+            "objective",
+        ),
+    ],
+)
+def test_multiple_choice_import_rejects_malformed_quality_fields(overrides, error):
+    question = {
+        "exam": "220-1201",
+        "domain": "Hardware",
+        "objective": "1.1 Laptop hardware",
+        "question": "Choose one.",
+        "options": ["A) One", "B) Two", "C) Three"],
+        "answer": "A",
+        "explanation": "One is the correct answer.",
+    }
+    question.update(overrides)
+
+    with pytest.raises(ValueError, match=error):
+        normalize_import_question(question, 1)
 
 
 def test_domain_names_are_normalized_between_metadata_and_questions():
