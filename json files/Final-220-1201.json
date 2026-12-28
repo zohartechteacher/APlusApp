@@ -1,0 +1,233 @@
+{
+  "questions": [
+    {
+      "exam": "220-1201",
+      "domain": "Mobile Devices",
+      "objective": "1.1 Laptop Hardware & Component Replacement",
+      "question": "A technician needs to replace the system memory on a high-end ultra-thin laptop. Upon opening the chassis, the technician observes that individual microchips are soldered directly onto the system board. What action should the technician take?",
+      "options": [
+        "A) Replace the motherboard to upgrade or replace the RAM",
+        "B) Unclip the SO-DIMM latch and heat the chips with a heat gun to desolder",
+        "C) Install a Micro-DIMM adapter in the PCIe slot",
+        "D) Configure additional virtual memory on the storage drive via OS settings"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Many modern ultra-thin laptops use soldered RAM (LPDDR) directly on the motherboard. When system memory is soldered, individual RAM modules cannot be unclipped or replaced individually; replacing the entire motherboard or replacing the device is required to upgrade or fix memory."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Mobile Devices",
+      "objective": "1.2 Laptop Display Components",
+      "question": "A user brings in a laptop whose screen is completely dark, but when a technician shines a flash light closely at an angle against the screen, low-contrast text and desktop icons are visible. Which component has failed?",
+      "options": [
+        "A) Digitizer",
+        "B) Inverter or Backlight",
+        "C) Graphics Processing Unit (GPU)",
+        "D) Display Data Cable (eDP)"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "If an image is faintly visible on an LCD panel when illuminated externally by a bright flashlight, the display panel itself and GPU are operational, but the backlight (CCFL/LED) or power inverter supplying the backlight has failed."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Mobile Devices",
+      "objective": "1.3 Mobile Connectivity & Accessories",
+      "question": "Which of the following wireless technologies provides short-range high-frequency communication typically limited to under 10 centimeters, making it suitable for tap-to-pay transactions?",
+      "options": [
+        "A) Infrared (IR)",
+        "B) Near Field Communication (NFC)",
+        "C) Bluetooth Low Energy (BLE)",
+        "D) Ultra-Wideband (UWB)"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "NFC operates at 13.56 MHz over extremely short distances (typically 4 cm / 1.5 inches or less), ensuring physical proximity and security for contactless point-of-sale payment processing."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Mobile Devices",
+      "objective": "1.3 Mobile Connectivity & Accessories",
+      "question": "A business traveler requires high-speed connectivity for a laptop while working on a train. Which wireless options provide mobile data connectivity without relying on fixed local Wi-Fi hotspots? (Select TWO).",
+      "options": [
+        "A) Cellular WAN expansion card",
+        "B) Mobile Wi-Fi Hotspot tethering via Smartphone",
+        "C) NFC Peer-to-Peer Link",
+        "D) Bluetooth Personal Area Network (PAN) without cellular bridge",
+        "E) Wi-Fi Direct connection to a wireless printer"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Cellular WAN cards (embedded or M.2 PCIe) and mobile tethering/hotspots share cellular data networks (5G/LTE) to grant laptops internet access anywhere cellular signal is available."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Mobile Devices",
+      "objective": "1.1 Laptop Hardware & Component Replacement",
+      "question": "A field technician is replacing the keyboard on a corporate laptop. What key steps must be performed during disassembly to ensure safe replacement? (Select TWO).",
+      "options": [
+        "A) Disconnect the AC adapter and remove/disconnect the battery",
+        "B) Discharge residual power by holding the power button for 5-10 seconds",
+        "C) Disconnect the Wi-Fi main and auxiliary antenna leads from the keyboard",
+        "D) Short-circuit the CMOS battery terminals to reset BIOS parameters",
+        "E) Remove the CPU heat sink thermal paste prior to unseating the ribbon cable"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Before replacing internal or external components such as keyboards, technicians must disconnect all power sources (AC power and internal battery) and drain residual capacitor voltage by holding down the power button to protect microcircuits."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Mobile Devices",
+      "objective": "1.2 Laptop Display Components",
+      "question": "A smartphone user drops their device. The glass screen surface is intact without cracks, but touch inputs respond erratically or not at all across half of the screen. Which component needs replacement?",
+      "options": [
+        "A) OLED display matrix",
+        "B) Digitizer ribbon cable or assembly",
+        "C) Display Inverter unit",
+        "D) Ambient Light Sensor"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "The digitizer is the touch-sensitive layer overlaying the display glass. If touch recognition fails or acts erratically while the image matrix remains clear, the digitizer or its controller connection is damaged."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Networking",
+      "objective": "2.1 Networking Ports & Protocols",
+      "question": "A network administrator needs to secure remote administrative access to a Linux server. Which port and protocol combination provides encrypted interactive command-line sessions by default?",
+      "options": [
+        "A) Port 23 / Telnet",
+        "B) Port 22 / SSH",
+        "C) Port 3389 / RDP",
+        "D) Port 80 / HTTP"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Secure Shell (SSH) operates over TCP port 22 and uses public-key cryptography to encrypt command-line administration sessions, replacing unencrypted protocols like Telnet (Port 23)."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Networking",
+      "objective": "2.1 Networking Ports & Protocols",
+      "question": "Match the secure network application protocols to their default TCP listening ports. (Select TWO correct pairs).",
+      "options": [
+        "A) HTTPS - TCP Port 443",
+        "B) LDAPS - TCP Port 636",
+        "C) SFTP - TCP Port 21",
+        "D) IMAPS - TCP Port 110",
+        "E) SNMP - TCP Port 53"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "HTTPS runs over TCP port 443 (TLS encrypted web traffic) and LDAPS (Lightweight Directory Access Protocol over SSL/TLS) runs over TCP port 636. SFTP operates over SSH port 22, IMAPS uses port 993, and SNMP uses UDP 161/162."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Networking",
+      "objective": "2.2 Network Devices",
+      "question": "Which networking device inspects incoming data packets at Layer 2 of the OSI model and forwards traffic based strictly on destination MAC addresses stored in its Content Addressable Memory (CAM) table?",
+      "options": [
+        "A) Unmanaged Network Switch",
+        "B) Network Router",
+        "C) Network Hub",
+        "D) Firewall"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Switches operate primarily at Layer 2 (Data Link) and maintain a MAC address table to direct frames exclusively to the specific physical port connecting the recipient device."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Networking",
+      "objective": "2.3 SOHO Wireless & Wired Networks",
+      "question": "A network technician is setting up a SOHO wireless network in an office building crowded with multiple nearby Wi-Fi networks. Which frequency band and configuration offer maximum non-overlapping channels and high bandwidth over short distances?",
+      "options": [
+        "A) 2.4 GHz band using 40 MHz channel bonding",
+        "B) 5 GHz band using 80 MHz channel width",
+        "C) 2.4 GHz band locked to Channels 1, 6, and 11",
+        "D) 900 MHz Z-Wave mesh routing"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "The 5 GHz wireless frequency spectrum features significantly more non-overlapping channels than 2.4 GHz and supports wider channel bonding (80 MHz / 160 MHz) for higher throughput with lower interference."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Networking",
+      "objective": "2.5 Network Tools",
+      "question": "A technician needs to identify which specific ethernet port on a patch panel corresponds to an unlabeled RJ45 wall jack in an office on another floor. Which network tool set should be used?",
+      "options": [
+        "A) Cable Tester",
+        "B) Tone Generator and Probe (Fox & Hound)",
+        "C) Optical Time-Domain Reflectometer (OTDR)",
+        "D) Loopback Plug"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "A tone generator connects to the target jack to inject an analog signal through the wire pair, while an inductive probe emits an audible tone when placed against the correct cable terminating at the patch panel."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Networking",
+      "objective": "2.4 Network Configurations & Services",
+      "question": "Which network service translates human-readable fully qualified domain names (such as www.comptia.org) into numerical IPv4 or IPv6 internet protocol addresses?",
+      "options": [
+        "A) Dynamic Host Configuration Protocol (DHCP)",
+        "B) Domain Name System (DNS)",
+        "C) Network Address Translation (NAT)",
+        "D) Address Resolution Protocol (ARP)"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "DNS operates over UDP/TCP port 53 to map host names to IPv4 (A records) and IPv6 (AAAA records) network addresses."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Hardware",
+      "objective": "3.1 Motherboard Architecture & Expansion",
+      "question": "A custom workstation requires installed storage drives capable of maximum real-world read/write bandwidth exceeding 7,000 MB/s. Which bus interface and Form Factor standard must be selected?",
+      "options": [
+        "A) SATA Rev 3.0 via 2.5-inch drive bay",
+        "B) PCIe Gen 4 x4 via M.2 NVMe slot",
+        "C) USB 3.2 Gen 1 via Type-A expansion header",
+        "D) SAS 12G via internal Mini-SAS cable"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "M.2 NVMe drives utilizing PCIe Gen 4 x4 interfaces exceed 7,000 MB/s transfer speeds by communicating directly over the PCI Express bus, bypassing the SATA revision 3 bottleneck of ~600 MB/s."
+    },
+    {
+      "exam": "220-1201",
+      "domain": "Hardware",
+      "objective": "3.

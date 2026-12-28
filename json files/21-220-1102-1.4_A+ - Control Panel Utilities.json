@@ -1,0 +1,908 @@
+{
+  "questions": [
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-001",
+      "question": "A user brings a personal Windows laptop to an office and connects to the guest Wi-Fi network. To ensure the device is not discoverable by other computers on the same wireless network and to block file and printer sharing, which network profile type should be configured?",
+      "options": [
+        "A) Public",
+        "B) Private",
+        "C) Domain",
+        "D) Metered"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Setting a network profile to Public hides the PC from other devices on the local network and disables network discovery and file/printer sharing."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-002",
+      "question": "A user is tethering a Windows laptop to a smartphone's mobile hotspot with a strict 5 GB monthly data cap and wants to prevent Windows Update and OneDrive from consuming background bandwidth. Which Windows network setting should be enabled?",
+      "options": [
+        "A) Metered connection",
+        "B) Airplane mode",
+        "C) Network discovery",
+        "D) Proxy auto-detection"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Enabling 'Metered connection' on a Wi-Fi or Ethernet interface restricts background data usage, preventing Windows Update from downloading non-critical updates automatically."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-003",
+      "question": "A technician needs to configure a Windows workstation to connect to a corporate VPN server so remote employees can access internal intranet resources securely. Which Windows Settings category contains the native VPN client configuration?",
+      "options": [
+        "A) Network & internet",
+        "B) Accounts",
+        "C) Privacy & security",
+        "D) Personalization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Built-in VPN connections, proxy settings, Wi-Fi, Ethernet, and mobile hotspot options are configured under Settings > Network & internet."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-004",
+      "question": "A company requires all outbound web browser traffic from Windows workstations to pass through a content-filtering server at `10.10.5.50` on port `8080`. Where in Windows Settings should a technician enter this IP address and port?",
+      "options": [
+        "A) Network & internet > Proxy > Manual proxy setup",
+        "B) Network & internet > VPN > Add VPN",
+        "C) System > Remote Desktop > Advanced settings",
+        "D) Time & language > Region > Administrative language settings"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Manual proxy server IP addresses and port numbers are configured under Settings > Network & internet > Proxy."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-005",
+      "question": "A graphic designer connects a second 4K monitor to a Windows workstation and wants to drag application windows seamlessly across both screens as one continuous workspace. Which multi-display mode should be selected in Display settings?",
+      "options": [
+        "A) Extend these displays",
+        "B) Duplicate these displays",
+        "C) Show only on 1",
+        "D) Show only on 2"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "'Extend these displays' combines multiple monitors into a single continuous desktop workspace, whereas 'Duplicate' mirrors the same image on both screens."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-006",
+      "question": "A user complains that text and icons on a new 27-inch 4K monitor appear tiny and difficult to read, even though the resolution is set to the recommended native 3840x2160. Which Display setting should the technician adjust without lowering image sharpness?",
+      "options": [
+        "A) Scale and layout (Scale percentage)",
+        "B) Display orientation",
+        "C) Refresh rate",
+        "D) Multiple displays"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Increasing the Scale percentage (e.g., from 100% to 150%) enlarges text, apps, and UI elements while keeping the display at its sharp native resolution."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-007",
+      "question": "A developer mounts a secondary widescreen monitor vertically on a rotating stand to view long blocks of source code. Which Display setting must be changed so Windows renders the desktop upright on that screen?",
+      "options": [
+        "A) Display orientation set to Portrait",
+        "B) Display resolution set to 1024x768",
+        "C) Night light set to On",
+        "D) HDR set to Off"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Changing 'Display orientation' from Landscape to Portrait (or Portrait flipped) rotates the video output 90 degrees for vertically mounted monitors."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-008",
+      "question": "A competitive gamer connects a 144 Hz monitor via DisplayPort to a Windows PC, but motion still feels choppy like a standard 60 Hz display. Where in Windows Settings should the technician verify and increase the panel's frame output?",
+      "options": [
+        "A) System > Display > Advanced display > Choose a refresh rate",
+        "B) Personalization > Lock screen > Screen timeout",
+        "C) Accessibility > Visual effects > Animation effects",
+        "D) System > Power & battery > Power mode"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "High-refresh-rate monitors often default to 60 Hz until manually changed under Settings > System > Display > Advanced display."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-009",
+      "question": "A user enters a meeting room and notices that toast pop-ups from email and chat applications appear on the shared projector screen during a presentation. Which Windows feature can temporarily silence and hide these pop-up alerts?",
+      "options": [
+        "A) Do not disturb / Focus assist",
+        "B) Storage Sense",
+        "C) Night light",
+        "D) User Account Control"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Do not disturb (formerly Focus assist in Windows 10) suppresses notification banners and sounds during presentations, gaming, or scheduled quiet hours."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-010",
+      "question": "A user connects a USB headset to a Windows desktop, but audio continues playing through the monitor's built-in speakers instead of the headset. Which Windows Settings area allows the user to switch the active playback device and adjust per-app volume levels?",
+      "options": [
+        "A) System > Sound",
+        "B) Bluetooth & devices > AutoPlay",
+        "C) Personalization > Themes",
+        "D) Privacy & security > Speech"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > System > Sound allows users to choose output/input devices, test microphones, and open the Volume mixer to control individual app audio."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-011",
+      "question": "A user's 256 GB NVMe boot drive is nearly full. Which built-in Windows feature can be configured to automatically delete temporary files, empty old items from the Recycle Bin, and clear unused Downloads on a schedule?",
+      "options": [
+        "A) Storage Sense",
+        "B) BitLocker",
+        "C) ReadyBoost",
+        "D) System Restore"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Storage Sense (under Settings > System > Storage) automatically frees up disk space by removing temporary files and Recycle Bin contents when disk space runs low or on a schedule."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-012",
+      "question": "A user plugs a USB flash drive containing executable installers into a corporate Windows workstation, and Windows automatically launches a setup file without user confirmation. Which Windows setting should a technician disable to stop automatic media execution?",
+      "options": [
+        "A) AutoPlay",
+        "B) Near Share",
+        "C) Game Mode",
+        "D) Clipboard history"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Disabling AutoPlay (under Settings > Bluetooth & devices > AutoPlay) prevents Windows from automatically running programs or opening media when removable drives are inserted."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-013",
+      "question": "A user wants to connect wireless headphones to a Windows laptop, but the laptop does not appear in pairing mode and cannot detect any nearby wireless accessories. Which two actions should the technician check first? (Select TWO)",
+      "options": [
+        "A) Verify that the Bluetooth toggle is switched On in Settings > Bluetooth & devices",
+        "B) Confirm that Airplane mode is turned Off",
+        "C) Enable Remote Desktop in System settings",
+        "D) Switch the network profile from Public to Private",
+        "E) Disable Windows Defender Firewall"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Bluetooth pairing requires the Bluetooth radio to be enabled under Bluetooth & devices and Airplane mode (which disables all wireless radios) to be turned off."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-014",
+      "question": "A user installs a new networked laser printer on a Windows PC, but every time the user prints from an application, jobs are sent to an old PDF writer instead. Which setting under Printers & scanners resolves this?",
+      "options": [
+        "A) Disable 'Let Windows manage my default printer' and set the laser printer as default",
+        "B) Enable 'Metered connection' on the Ethernet adapter",
+        "C) Turn on 'Print spooler isolation' in Accessibility",
+        "D) Clear the DNS resolver cache"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "When 'Let Windows manage my default printer' is enabled, Windows automatically changes the default printer to whichever printer was last used at the current location; turning it off lets the user lock a permanent default."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-015",
+      "question": "A left-handed user wants to swap the left and right mouse buttons on a Windows PC so the right button acts as the primary click. Where in Windows Settings is this configured?",
+      "options": [
+        "A) Bluetooth & devices > Mouse > Primary mouse button",
+        "B) Ease of Access / Accessibility > Narrator",
+        "C) System > Tablet mode",
+        "D) Personalization > Taskbar"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Primary mouse button assignment (Left or Right), cursor speed, and scroll wheel behavior are configured under Settings > Bluetooth & devices > Mouse."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-016",
+      "question": "A user notices that a Windows laptop takes nearly two minutes to reach a usable desktop after login because 15 third-party utilities launch automatically in the background. Which Windows Settings page allows the user to disable unnecessary boot-time programs?",
+      "options": [
+        "A) Apps > Startup",
+        "B) Apps > Default apps",
+        "C) System > Recovery",
+        "D) Accounts > Family & other users"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > Apps > Startup displays all applications configured to run at sign-in along with their startup impact and an On/Off toggle."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-017",
+      "question": "Whenever a user double-clicks a `.pdf` file in File Explorer, it opens in Microsoft Edge instead of the newly installed Adobe Acrobat Reader. Which Windows Settings page lets the user change the program assigned to `.pdf` files?",
+      "options": [
+        "A) Apps > Default apps",
+        "B) Apps > Optional features",
+        "C) Privacy & security > App permissions",
+        "D) System > Storage"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "File extension associations (such as `.pdf`, `.html`, or `.mp4`) and default protocol handlers are managed under Settings > Apps > Default apps."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-018",
+      "question": "A network administrator needs to install the OpenSSH Client and RSAT (Remote Server Administration Tools) on a Windows 11 Pro workstation without downloading third-party installers. Where in Windows Settings can these components be added?",
+      "options": [
+        "A) Apps > Optional features",
+        "B) System > About",
+        "C) Update & Security > Delivery Optimization",
+        "D) Personalization > Fonts"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Built-in Windows add-ons such as OpenSSH Client, Wireless Display, and RSAT tools are installed via Settings > Apps > Optional features."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-019",
+      "question": "A user wants to uninstall a bloated third-party application that was installed from an `.exe` file, or repair a corrupted Microsoft Store app. Which Windows Settings page provides Uninstall, Modify, and Reset/Repair options?",
+      "options": [
+        "A) Apps > Installed apps (Apps & features)",
+        "B) System > Troubleshoot",
+        "C) Gaming > Captures",
+        "D) Accounts > Access work or school"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > Apps > Installed apps (called Apps & features in Windows 10) lists installed desktop and Store applications with options to uninstall, modify, repair, or reset them."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-020",
+      "question": "A user receives a new corporate laptop equipped with an infrared (IR) camera and a fingerprint reader, and wants to sign into Windows without typing a password each time. Which Windows Settings page configures biometric and PIN sign-in methods?",
+      "options": [
+        "A) Accounts > Sign-in options",
+        "B) Accounts > Email & accounts",
+        "C) Privacy & security > Windows Security",
+        "D) Personalization > Lock screen"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows Hello facial recognition, fingerprint recognition, PIN, security key, and password changes are configured under Settings > Accounts > Sign-in options."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-021",
+      "question": "A security-conscious user frequently walks away from their desk while carrying a paired Bluetooth smartphone and wants Windows to automatically lock the workstation screen whenever the phone moves out of range. Which feature under Sign-in options enables this?",
+      "options": [
+        "A) Dynamic lock",
+        "B) SmartScreen",
+        "C) BitLocker",
+        "D) Credential Guard"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Dynamic lock (under Settings > Accounts > Sign-in options) uses a paired Bluetooth device to detect when the user steps away and automatically locks the PC."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-022",
+      "question": "A user has a personal Windows laptop signed in with a personal Microsoft account and needs to enroll the device in their employer's Microsoft Entra ID (Azure AD) / MDM environment to access company email and SharePoint. Which Windows Settings page should be used?",
+      "options": [
+        "A) Accounts > Access work or school",
+        "B) Accounts > Family & other users",
+        "C) Network & internet > Dial-up",
+        "D) System > Activation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > Accounts > Access work or school allows users to connect a Windows PC to an organization's Microsoft Entra ID (Azure AD), local Active Directory domain, or MDM server."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-023",
+      "question": "A user sets up a shared home Windows PC and wants to create a separate local account for a roommate without linking a Microsoft account, ensuring the roommate cannot install software or modify system settings. Which account type should be assigned?",
+      "options": [
+        "A) Standard User",
+        "B) Administrator",
+        "C) Power User",
+        "D) System"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A Standard User account allows normal application usage and personal file storage while preventing system-wide configuration changes or software installation without admin credentials."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-024",
+      "question": "A user signs into a new Windows PC with their Microsoft account and wants their desktop wallpaper, Edge bookmarks, language preferences, and saved Wi-Fi passwords to carry over automatically from their old PC. Which feature under Accounts controls this?",
+      "options": [
+        "A) Windows backup / Sync your settings",
+        "B) Dynamic lock",
+        "C) Assigned access",
+        "D) Storage Sense"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows backup / Sync your settings (under Settings > Accounts) synchronizes user preferences, themes, passwords, and settings across Windows devices linked to the same Microsoft account."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-025",
+      "question": "A user frequently travels across time zones with a Windows laptop, and meeting times in Outlook appear off by three hours because the system clock did not adjust upon landing. Which two settings under Time & language > Date & time fix this automatically? (Select TWO)",
+      "options": [
+        "A) Set time automatically",
+        "B) Set time zone automatically",
+        "C) Adjust for daylight saving time manually",
+        "D) Add clocks for different time zones",
+        "E) Change country or region"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Enabling both 'Set time automatically' (NTP sync) and 'Set time zone automatically' (using location services) keeps the system clock accurate when traveling."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-026",
+      "question": "A bilingual employee needs to type documents in both English and Spanish on a Windows PC and switch quickly between keyboard layouts using `Win + Spacebar`. Where in Windows Settings should the Spanish keyboard layout be added?",
+      "options": [
+        "A) Time & language > Language & region",
+        "B) Accessibility > Keyboard",
+        "C) Personalization > Text input",
+        "D) System > Clipboard"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Display languages, preferred language packs, and additional keyboard input layouts are added and managed under Settings > Time & language > Language & region."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-027",
+      "question": "A Windows workstation is reporting incorrect timestamps on Kerberos authentication tickets and failing to log into an Active Directory domain. Upon checking Settings > Time & language > Date & time, a technician finds the clock is 12 minutes behind. Which action immediately synchronizes the clock with the configured time server?",
+      "options": [
+        "A) Click 'Sync now' under Additional settings",
+        "B) Change the Regional format to English (United Kingdom)",
+        "C) Enable Sticky Keys",
+        "D) Run Storage Sense"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Clicking 'Sync now' in Date & time settings forces an immediate time synchronization with the configured NTP/domain time server, resolving Kerberos time-skew issues."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-028",
+      "question": "A user installs a video conferencing app, but during a call, colleagues cannot hear the user and the webcam stays black, even though both devices work in other apps. Which Windows Settings section should the technician check to verify the app is allowed to use the camera and microphone?",
+      "options": [
+        "A) Privacy & security > App permissions (Camera / Microphone)",
+        "B) System > Notifications",
+        "C) Gaming > Xbox Game Bar",
+        "D) Network & internet > Advanced network settings"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > Privacy & security controls global and per-app access permissions for hardware sensors including Camera, Microphone, and Location."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-029",
+      "question": "A user needs to find a misplaced Windows laptop that was left in a coffee shop and wants to view its last reported GPS/Wi-Fi location and remotely lock the device from their Microsoft account portal. Which Windows privacy/security feature must have been enabled beforehand?",
+      "options": [
+        "A) Find my device",
+        "B) Dynamic lock",
+        "C) Controlled folder access",
+        "D) Delivery Optimization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Find my device (under Settings > Privacy & security > Find my device) periodically records the laptop's location and allows remote locking via account.microsoft.com."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-030",
+      "question": "A user complains that Windows 11 reboots in the middle of the workday to install cumulative patches while the user is actively editing spreadsheets. Which Windows Update setting lets the user define the hours they normally use their PC so Windows will not automatically restart during that window?",
+      "options": [
+        "A) Active hours",
+        "B) Pause updates",
+        "C) Delivery Optimization",
+        "D) Optional updates"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Configuring 'Active hours' in Windows Update tells Windows when the device is normally in use so automatic update restarts occur outside those hours."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-031",
+      "question": "A branch office has 40 Windows workstations sharing a slow WAN link, and monthly Patch Tuesday downloads saturate the Internet connection. Which Windows Update feature allows PCs on the same local LAN to share downloaded update packages peer-to-peer?",
+      "options": [
+        "A) Delivery Optimization (Allow downloads from other PCs on the local network)",
+        "B) Metered connection",
+        "C) Windows Insider Program",
+        "D) System Restore"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Delivery Optimization reduces external WAN bandwidth consumption by allowing Windows PCs on the local network to download parts of updates from peer PCs on the same LAN."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-032",
+      "question": "A user installed a feature update three days ago, and a critical legacy accounting application has stopped working properly. Which Windows Settings recovery option lets the user revert Windows to the previous build without losing personal files?",
+      "options": [
+        "A) Go back (under System > Recovery / Update & Security > Recovery)",
+        "B) Reset this PC > Remove everything",
+        "C) Format C: drive",
+        "D) Disk Cleanup"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Within 10 days of installing a major Windows feature update, the 'Go back' option in Recovery settings restores the previous Windows version."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-033",
+      "question": "A technician needs to prepare a company-owned Windows laptop for reassignment to a new employee and wants to wipe all existing user accounts, installed programs, and personal data while reinstalling a clean copy of Windows. Which Recovery option should be selected?",
+      "options": [
+        "A) Reset this PC > Remove everything",
+        "B) Reset this PC > Keep my files",
+        "C) Advanced startup > Startup Repair",
+        "D) Storage Sense > Clean now"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "'Reset this PC' with 'Remove everything' performs a clean reinstallation of Windows while erasing all personal files, apps, and user profiles."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-034",
+      "question": "A technician needs to boot a Windows 11 workstation into Safe Mode or access the UEFI firmware settings screen without pressing a function key during POST. Which Recovery setting reboots the PC directly into the Windows Recovery Environment (WinRE) boot options menu?",
+      "options": [
+        "A) Advanced startup > Restart now",
+        "B) Go back",
+        "C) Fix problems without resetting your PC",
+        "D) Delivery Optimization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Selecting 'Restart now' next to 'Advanced startup' in Recovery settings reboots the PC directly into WinRE, where Startup Settings (Safe Mode) and UEFI Firmware Settings can be accessed."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-035",
+      "question": "A user with low vision has difficulty reading small text on screen and needs a built-in Windows tool that enlarges specific portions of the display and follows the mouse pointer or keyboard focus. Which Accessibility feature should be enabled?",
+      "options": [
+        "A) Magnifier",
+        "B) Narrator",
+        "C) Sticky Keys",
+        "D) Live captions"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Magnifier (activated via Accessibility settings or `Win + Plus`) zooms in on part or all of the screen to improve readability for users with visual impairments."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-036",
+      "question": "A blind user relies on a built-in screen reader that reads aloud on-screen text, buttons, and window events without installing third-party software. Which Windows Accessibility feature provides this capability?",
+      "options": [
+        "A) Narrator",
+        "B) Magnifier",
+        "C) Mono audio",
+        "D) Filter Keys"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Narrator (`Win + Ctrl + Enter`) is Windows' built-in screen-reading utility that narrates on-screen text and user interface elements."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-037",
+      "question": "A user with limited hand mobility cannot press `Ctrl + Alt + Del` or `Ctrl + C` simultaneously and needs to press modifier keys one at a time in sequence instead of holding them down together. Which Accessibility keyboard feature enables this?",
+      "options": [
+        "A) Sticky Keys",
+        "B) Filter Keys",
+        "C) Toggle Keys",
+        "D) On-Screen Keyboard"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Sticky Keys allows a user to press a modifier key (Shift, Ctrl, Alt, or Windows key) and have it remain active until the next key is pressed."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-038",
+      "question": "A user with hand tremors accidentally presses the same keyboard key repeatedly in rapid succession, resulting in duplicate characters like 'hhhhhello'. Which Accessibility keyboard feature tells Windows to ignore brief or repeated keystrokes?",
+      "options": [
+        "A) Filter Keys",
+        "B) Sticky Keys",
+        "C) Toggle Keys",
+        "D) Narrator"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Filter Keys adjusts keyboard repeat rates and instructs Windows to ignore brief, accidental, or repeated keystrokes."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-039",
+      "question": "A user with visual sensitivity to glare wants to switch the entire Windows desktop—including File Explorer, Settings, and supported apps—to a dark color scheme, and pin a frequently used application to the bottom bar. Which Windows Settings category contains these options?",
+      "options": [
+        "A) Personalization",
+        "B) Gaming",
+        "C) Privacy & security",
+        "D) Accounts"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Backgrounds, Dark/Light color modes, Themes, Lock screen, Start menu layout, and Taskbar behavior are configured under Settings > Personalization."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-040",
+      "question": "A user wants to check whether their Windows 11 Pro workstation is running a 64-bit OS, see how much physical RAM is installed, and rename the PC from `DESKTOP-89A12B` to `FINANCE-WS04`. Which Windows Settings page displays all of these details and controls?",
+      "options": [
+        "A) System > About",
+        "B) System > Storage",
+        "C) Accounts > Your info",
+        "D) Network & internet > Status"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > System > About displays device specifications (CPU, installed RAM, system type), Windows specifications (edition, version, OS build), and the 'Rename this PC' button."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-041",
+      "question": "A remote support technician needs to connect to an employee's Windows 11 Pro desktop over the corporate network using the built-in Remote Desktop Protocol (RDP). Which Windows Settings page allows the technician to enable incoming RDP connections and verify the PC's name?",
+      "options": [
+        "A) System > Remote Desktop",
+        "B) System > Nearby sharing",
+        "C) Network & internet > VPN",
+        "D) Apps > Default apps"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > System > Remote Desktop enables incoming RDP sessions (available on Windows Pro, Enterprise, and Education editions) and lists the PC name required to connect."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-042",
+      "question": "A user with a new Windows laptop complains that the battery drains rapidly even when running light office tasks, and wants to prioritize battery life over maximum CPU clock speed. Which setting under System > Power & battery should be adjusted?",
+      "options": [
+        "A) Set Power mode to 'Best power efficiency' and enable Battery saver",
+        "B) Set Power mode to 'Best performance' and disable Screen timeout",
+        "C) Enable Game Mode in Gaming settings",
+        "D) Turn off Storage Sense"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Setting Power mode to 'Best power efficiency' and enabling Battery saver reduces background activity, screen brightness, and CPU power draw to extend battery runtime."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-043",
+      "question": "A user is playing a demanding PC game on Windows 11 and wants Windows to prioritize frame-rate stability by suppressing background Windows Update installations and driver notifications during gameplay. Which setting under Gaming should be turned on?",
+      "options": [
+        "A) Game Mode",
+        "B) Captures",
+        "C) Dynamic lock",
+        "D) Filter Keys"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Game Mode (under Settings > Gaming > Game Mode) optimizes system resources for gaming by preventing Windows Update from installing drivers or sending restart notifications while gaming."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-044",
+      "question": "A user wants to quickly copy multiple separate snippets of text and images and paste any of them later by pressing `Win + V`. Which setting under System must be enabled first?",
+      "options": [
+        "A) Clipboard history",
+        "B) Snap windows",
+        "C) Nearby sharing",
+        "D) Storage Sense"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Enabling 'Clipboard history' under Settings > System > Clipboard stores multiple copied items in memory so they can be recalled with `Win + V`."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-045",
+      "question": "Two coworkers sitting at adjacent desks want to wirelessly transfer a 50 MB presentation between their Windows 11 laptops using Bluetooth and Wi-Fi without uploading it to cloud storage or emailing it. Which Windows Settings feature enables direct peer-to-peer file sharing?",
+      "options": [
+        "A) Nearby sharing",
+        "B) Remote Desktop",
+        "C) Delivery Optimization",
+        "D) Mobile hotspot"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Nearby sharing (under Settings > System > Nearby sharing) uses Bluetooth and Wi-Fi to send files and links directly to nearby Windows devices."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-046",
+      "question": "A user with hearing loss in their left ear uses stereo headphones and misses dialogue panned exclusively to the left audio channel. Which Accessibility setting merges the left and right audio channels into a single combined signal sent to both ears?",
+      "options": [
+        "A) Mono audio",
+        "B) Live captions",
+        "C) Narrator",
+        "D) Audio enhancements"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Enabling 'Mono audio' (under Accessibility > Audio) combines the left and right stereo channels into one mono stream so no audio is lost when listening with one ear."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-047",
+      "question": "A user working late at night experiences eye strain from bright blue-light emissions on their monitor and wants Windows to automatically shift the display toward warmer colors between 9:00 PM and 6:00 AM. Which Display setting provides this schedule?",
+      "options": [
+        "A) Night light",
+        "B) HDR",
+        "C) High contrast theme",
+        "D) AutoPlay"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Night light (under Settings > System > Display) reduces blue light output by applying warmer color temperatures on a custom schedule or from sunset to sunrise."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-048",
+      "question": "A user purchases a digital product key to upgrade a workstation from Windows 11 Home to Windows 11 Pro in order to join an Active Directory domain. Where in Windows Settings should the technician enter the 25-character product key?",
+      "options": [
+        "A) System > Activation > Change product key",
+        "B) Accounts > Access work or school > Enroll",
+        "C) Privacy & security > For developers",
+        "D) Network & internet > Advanced network settings"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > System > Activation shows the current Windows activation state and provides 'Change product key' to activate Windows or perform an in-place edition upgrade."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-049",
+      "question": "A workstation's audio stops working immediately after a Windows update, and the user wants to run an automated diagnostic wizard to detect and reset misconfigured audio services. Which Windows Settings page contains built-in diagnostic utilities?",
+      "options": [
+        "A) System > Troubleshoot > Other troubleshooters",
+        "B) System > Recovery > Go back",
+        "C) Personalization > Device usage",
+        "D) Gaming > Captures"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Settings > System > Troubleshoot > Other troubleshooters provides automated Windows diagnostic tools for audio, network adapters, printers, Windows Update, and Bluetooth."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.6 Configure Microsoft Windows Settings",
+      "id": "1202-1-4-A-CONTROL-PANEL-UTILITIES-050",
+      "question": "A developer needs to sideload and test unsigned UWP/MSIX applications on a Windows 11 workstation without publishing them to the Microsoft Store. Which Windows Settings option must be enabled?",
+      "options": [
+        "A) Developer Mode (under Privacy & security > For developers or System > For developers)",
+        "B) Controlled folder access",
+        "C) Dynamic lock",
+        "D) Metered connection"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Enabling 'Developer Mode' in Windows Settings permits sideloading and debugging of custom, unsigned applications during software development."
+    }
+  ]
+}

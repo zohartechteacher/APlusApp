@@ -1,0 +1,477 @@
+{
+  "questions": [
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-001",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician installs a Type 2 hypervisor on a Windows 11 workstation, creates a virtual machine, and attempts to power it on. An error indicates that hardware acceleration is unavailable. What should the technician do FIRST to resolve this issue?",
+      "options": [
+        "A) Enable Intel VT-x or AMD-V in the BIOS/UEFI firmware",
+        "B) Convert the virtual disk from .vdi to .vhdx",
+        "C) Change the VM network adapter from NAT to Bridged",
+        "D) Allocate more than 50% of the host CPU cores to the VM"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Hardware-assisted virtualization features such as Intel VT-x or AMD-V must be explicitly enabled in the motherboard's BIOS/UEFI firmware before a Type 2 hypervisor can run virtual machines."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-002",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which type of hypervisor runs directly on the host computer's physical hardware without requiring an underlying host operating system?",
+      "options": [
+        "A) Type 1 (bare-metal)",
+        "B) Type 2 (hosted)",
+        "C) Client-side sandbox",
+        "D) Application emulator"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A Type 1 (native or bare-metal) hypervisor installs directly onto the physical hardware with no underlying host OS, offering higher performance for data centers and cloud servers."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-003",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A school computer lab needs every student to receive a clean, identical desktop image each time they log in, with all local changes wiped upon logout. Which VDI model best meets this requirement?",
+      "options": [
+        "A) Non-persistent VDI",
+        "B) Persistent VDI",
+        "C) Thick client virtualization",
+        "D) Cross-platform virtualization"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Non-persistent VDI provides a fresh desktop from a master image at every login and discards user changes upon logout, making it ideal for school labs and high-security environments."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-004",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which of the following is the primary difference between a container and a traditional virtual machine (VM)?",
+      "options": [
+        "A) Containers share the host's OS kernel rather than including an entire guest OS",
+        "B) Containers require a Type 1 bare-metal hypervisor to execute",
+        "C) Containers emulate different CPU architectures for legacy software",
+        "D) Containers cannot save data using persistent volumes"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Containers package only the application user space (code, runtime, bins, and libraries) and share the host OS kernel, making them much lighter and faster to start than full VMs."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-005",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician needs to configure a virtual machine so that it receives its own IP address directly from the local network's DHCP server and can be accessed by other physical computers on the LAN. Which virtual networking mode should be selected?",
+      "options": [
+        "A) Bridged",
+        "B) NAT",
+        "C) Host-only",
+        "D) No networking"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Bridged networking connects the VM directly to the host's physical network adapter, allowing the VM to obtain its own IP address on the LAN and communicate directly with other network devices."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-006",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A security analyst receives a suspicious executable file and wants to run it to observe its behavior without risking infection to the host operating system. Which technology is best suited for this task?",
+      "options": [
+        "A) Sandbox",
+        "B) Bridged virtual switch",
+        "C) Zero client",
+        "D) Dynamic storage allocation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A sandbox provides a tightly controlled, disposable 'digital test tube' that isolates untrusted applications and discards any changes or malware when closed."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-007",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which of the following are examples of Type 2 (hosted) hypervisors? (Select TWO)",
+      "options": [
+        "A) Oracle VM VirtualBox",
+        "B) VMware Workstation",
+        "C) VMware ESXi",
+        "D) KVM",
+        "E) Microsoft Hyper-V on Windows Server"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Oracle VM VirtualBox and VMware Workstation run as applications inside an existing host operating system, classifying them as Type 2 hypervisors."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-008",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A software developer uses a utility on a Windows 11 PC to play classic Super Nintendo games compiled for different hardware without using a hypervisor. What technology is being used?",
+      "options": [
+        "A) Emulation",
+        "B) Bare-metal virtualization",
+        "C) Containerization",
+        "D) Persistent VDI"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Emulation uses software to reproduce different hardware and operating environments without a hypervisor, translating commands so software can run on hardware it was not designed for."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-009",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which virtual disk file extension is natively associated with Microsoft Hyper-V?",
+      "options": [
+        "A) .vhdx",
+        "B) .vmdk",
+        "C) .vdi",
+        "D) .iso"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Hyper-V uses the .vhdx format for virtual hard disks, whereas VMware uses .vmdk and VirtualBox uses .vdi."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-010",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician wants multiple virtual machines on a single workstation to communicate with each other and the host OS, while completely blocking them from accessing the internet or external LAN. Which network mode should be configured?",
+      "options": [
+        "A) Host-only",
+        "B) Bridged",
+        "C) NAT",
+        "D) External switch"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Host-only networking creates an isolated virtual private network on the host allowing VMs to communicate with each other and the host, without external network connectivity."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-011",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "What is the biggest operational risk when hosting multiple critical virtual machines on a single physical server?",
+      "options": [
+        "A) If the physical host fails, all virtual machines running on it immediately go offline",
+        "B) If one guest VM crashes, the physical host hardware will permanently fail",
+        "C) Guest VMs automatically share all files and malware with the host OS by default",
+        "D) A Type 1 hypervisor cannot be updated without reinstalling all guest OSs"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Because all guest VMs depend on the underlying physical hardware and host/hypervisor layer, a hardware or host OS failure brings down every VM on that server simultaneously."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-012",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A technician is configuring storage for a new virtual machine on a laptop with limited free hard drive space. Which virtual disk allocation method allows the disk file to start small and grow as data is added up to a specified limit?",
+      "options": [
+        "A) Dynamic configuration",
+        "B) Static configuration",
+        "C) Fixed-size partitioning",
+        "D) Persistent volume mapping"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Dynamic configuration saves space on the host drive by allowing the virtual disk file to grow only as needed, up to the maximum size configured."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-013",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which VDI endpoint device contains no local operating system of its own and is specifically designed to connect to a single VDI protocol?",
+      "options": [
+        "A) Zero client",
+        "B) Thick client",
+        "C) Thin client",
+        "D) Virtual workstation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A zero client has no local OS and relies entirely on specialized firmware/hardware built for a specific VDI protocol to connect to a remote server."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-014",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Before installing major updates inside a critical virtual machine, an administrator wants to preserve the VM's exact current state, data, and hardware configuration so it can be rolled back if the update fails. What feature should the administrator use?",
+      "options": [
+        "A) Snapshot / Checkpoint",
+        "B) Extensible switch",
+        "C) Emulation layer",
+        "D) Dynamic memory"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A Virtual Machine Snapshot (or Checkpoint in Hyper-V) captures a point-in-time copy of the VM's state, data, and hardware configuration for quick restoration."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-015",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which command-line utility in Windows allows a technician to verify whether CPU virtualization extensions and SLAT are supported and enabled for Hyper-V?",
+      "options": [
+        "A) systeminfo",
+        "B) ipconfig /all",
+        "C) msconfig",
+        "D) chkdsk"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Running systeminfo in Command Prompt or PowerShell displays a 'Hyper-V Requirements' section at the bottom indicating whether firmware virtualization and SLAT are enabled."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-016",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Why must anti-malware software be installed inside each individual guest virtual machine even when the host machine already runs enterprise antivirus?",
+      "options": [
+        "A) The host machine cannot scan inside the virtualized environments of running VMs for viruses",
+        "B) Guest VMs bypass the host's network interface card completely",
+        "C) Hypervisors automatically disable host antivirus while VMs are powered on",
+        "D) Malware inside a VM can only target the motherboard BIOS/UEFI"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Because VMs operate in isolated virtual environments, the host OS's anti-malware cannot scan inside guest OSs; each networked VM requires its own anti-malware, firewall, and updates."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-017",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which default VM networking mode allows a guest OS to access the internet using the host computer's IP address while keeping the guest on a separate private internal subnet?",
+      "options": [
+        "A) Network Address Translation (NAT)",
+        "B) Bridged networking",
+        "C) Host-only networking",
+        "D) Private virtual switch"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "NAT assigns the guest VM an IP address on an internal private network and translates outbound traffic so it appears to originate from the host's IP address."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-018",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "An organization uses both Oracle VirtualBox and VMware Workstation across different departments and requires technicians to share and run VM disk images across both platforms. What concept does this describe?",
+      "options": [
+        "A) Cross-platform virtualization",
+        "B) Bare-metal clustering",
+        "C) Non-persistent VDI",
+        "D) Hardware emulation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Cross-platform virtualization enables an organization using multiple virtualization programs to share images and run software across different hypervisors or OS platforms."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-019",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which of the following are recommended security best practices when hardening a virtual machine? (Select THREE)",
+      "options": [
+        "A) Disable unnecessary virtual hardware such as USB ports and optical drives",
+        "B) Apply the Principle of Least Privilege (POLP) to user accounts",
+        "C) Keep the hypervisor, host OS, and guest OS patched and updated",
+        "D) Allocate 100% of host CPU threads to the VM",
+        "E) Enable bridged networking on all VMs by default"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "multi_select": true,
+      "explanation": "Hardening VMs includes disabling unused virtual devices, enforcing POLP, and keeping the host, hypervisor, and guest OSs updated."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-020",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "What is the industry-standard tool used by developers and DevOps teams to build, package, and manage lightweight application containers?",
+      "options": [
+        "A) Docker",
+        "B) Snes9X",
+        "C) VirtualBox Extension Pack",
+        "D) GRUB"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Docker is the primary industry-standard platform for creating, deploying, and managing containers."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-021",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "When allocating CPU resources to a guest virtual machine on a workstation, what is the general rule of thumb to prevent the host and VM from competing for processing power?",
+      "options": [
+        "A) Do not allocate more than 50% of the host's CPU power to the VM",
+        "B) Always assign all available physical cores to the guest OS",
+        "C) Disable multi-threading in the host BIOS/UEFI",
+        "D) Limit every 64-bit guest OS to a single virtual thread"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Allocating no more than 50% of the host's CPU capacity ensures the host operating system retains sufficient resources to run smoothly without severe contention."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-022",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A user notices that when a single tab crashes in Google Chrome or Microsoft Edge, the rest of the browser windows remain open and responsive. Which virtualization/isolation concept makes this possible?",
+      "options": [
+        "A) Browser tab sandboxing",
+        "B) Type 1 hypervisor failover",
+        "C) Persistent VDI",
+        "D) Dynamic disk expansion"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Modern web browsers sandbox individual tabs so that a crash or malicious script in one tab is isolated from other tabs and the host file system."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-023",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "Which term is another name for a hypervisor?",
+      "options": [
+        "A) Virtual Machine Manager (VMM)",
+        "B) Virtual Desktop Infrastructure (VDI)",
+        "C) Virtual Private Cloud (VPC)",
+        "D) Extensible Virtual Switch"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A hypervisor is also formally known as a Virtual Machine Manager (VMM), the software layer that creates and manages virtual machines."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-024",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "What two essential components must be included in a complete virtual machine backup to ensure the VM can be fully restored?",
+      "options": [
+        "A) Configuration files and virtual disks",
+        "B) Host BIOS image and ISO installation media",
+        "C) Extensible switch logs and host pagefile",
+        "D) Guest anti-malware definitions and host registry"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A proper VM backup requires both the VM's configuration files (settings/hardware definitions) and its virtual disk files (stored OS and data)."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-025",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.1 Virtualization Concepts",
+      "question": "A remote employee uses a standard, full-featured laptop capable of running local office applications while also connecting to a corporate Virtual Desktop Infrastructure (VDI). How is this endpoint classified?",
+      "options": [
+        "A) Thick client",
+        "B) Thin client",
+        "C) Zero client",
+        "D) Bare-metal host"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A thick client is a standard, powerful PC with its own OS and local processing capabilities that is also used to access a VDI environment."
+    },
+    {
+      "id": "1201-4.1-4.2-VIRTUALIZATION-CLOUD-026",
+      "exam": "220-1201",
+      "domain": "Virtualization and Cloud Computing",
+      "objective": "4.2 Cloud Computing Concepts",
+      "question": "A startup company wants to deploy a custom web application without buying physical servers or managing the underlying operating systems, runtime environments, or hardware maintenance. Which cloud service model should they choose?",
+      "options": [
+        "A) Platform as a Service (PaaS)",
+        "B) Infrastructure as a Service (IaaS)",
+        "C) Software as a Service (SaaS)",
+        "D) On-premises private cloud"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "PaaS provides a cloud platform with hardware and software tools for developers to build, test, and deploy applications without managing the underlying OS or server infrastructure."
+    }
+  ]
+}

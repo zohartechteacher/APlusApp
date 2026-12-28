@@ -1,0 +1,916 @@
+{
+  "questions": [
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-001",
+      "question": "A technician needs to perform administrative tasks from the command line on a Windows workstation, including managing disk partitions and repairing system files. Which method opens an elevated Command Prompt session?",
+      "options": [
+        "A) Right-click the Start button and select Command Prompt (Admin)",
+        "B) Open the Run dialog box and type cmd /standard",
+        "C) Press Ctrl+Shift+Esc and select New Task without checking administrative privileges",
+        "D) Type winver in the Windows Search bar and press Enter"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Certain administrative commands require elevated (administrator) privileges, which can be launched by right-clicking the Start button and selecting Command Prompt (Admin) or right-clicking Command Prompt and choosing Run as administrator."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-002",
+      "question": "Which Windows command-line environment combines traditional Command Prompt utilities with an object-oriented scripting language capable of automating administrative tasks and integrating executables?",
+      "options": [
+        "A) PowerShell",
+        "B) DiskPart",
+        "C) System File Checker",
+        "D) Local Security Policy"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "PowerShell combines standard command-line functionality with a full scripting language to automate administrative tasks using scripts, cmdlets, and executables."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-003",
+      "question": "A technician navigates to C:\\Program Files\\Adobe in Command Prompt and wants to view a graphical text representation of all subfolders beneath that directory. Which command should the technician run?",
+      "options": [
+        "A) tree",
+        "B) dir /w",
+        "C) ls -l",
+        "D) chkdsk /f"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "The `tree` command displays a hierarchical visual diagram of all directories and subdirectories within the current path."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-004",
+      "question": "A user has hundreds of log files in a single folder and wants to list only the files ending in `.csv` in Command Prompt. Which command and wildcard syntax should the user enter?",
+      "options": [
+        "A) dir *.csv",
+        "B) dir ?.csv",
+        "C) dir /w .csv",
+        "D) tree *.csv"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "The asterisk (`*`) wildcard represents any number of characters, so `dir *.csv` matches and lists every file ending with the `.csv` extension."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-005",
+      "question": "A technician runs `dir` in a directory containing thousands of files, causing the output to scroll past the top of the screen too quickly to read. Which switches can be used to make the directory listing readable? (Select TWO)",
+      "options": [
+        "A) /p",
+        "B) /w",
+        "C) /r",
+        "D) /mir",
+        "E) /flushdns"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Using `dir /p` pauses the output one screen (page) at a time, while `dir /w` displays filenames in a compact wide horizontal format."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-006",
+      "question": "What is the fundamental difference between the Windows `copy` command and the `move` command?",
+      "options": [
+        "A) `copy` leaves the original file in the source directory, whereas `move` removes it from the source.",
+        "B) `copy` can transfer files across network shares, whereas `move` only works on local drives.",
+        "C) `move` preserves NTFS permissions, whereas `copy` converts files to FAT32.",
+        "D) `copy` works only on empty folders, whereas `move` works only on hidden system files."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Both `copy` and `move` can transfer and rename files, but `copy` duplicates the file while keeping the original intact, whereas `move` relocates the file and removes it from the source."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-007",
+      "question": "A technician uses `xcopy C:\\ D:\\ /H /S /E /K /C /R` to back up data from one drive to another. What do the `/H` and `/E` switches accomplish in this command? (Select TWO)",
+      "options": [
+        "A) Copies hidden and system files",
+        "B) Copies all directories and subdirectories, including empty ones",
+        "C) Overwrites read-only destination files without prompting",
+        "D) Mirrors the destination by deleting extra files not present in the source",
+        "E) Continues copying even if read/write errors occur"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "In `xcopy`, `/H` includes hidden and system files, and `/E` copies all subdirectories even if they are empty."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-008",
+      "question": "A systems administrator needs to synchronize a local folder `C:\\Users\\inigo\\sharedfiles` to a network share `\\\\stanton-fs\\users` so the destination is an exact replica, deleting any destination files that no longer exist in the source. Which command should be used?",
+      "options": [
+        "A) robocopy C:\\Users\\inigo\\sharedfiles \\\\stanton-fs\\users /mir",
+        "B) xcopy C:\\Users\\inigo\\sharedfiles \\\\stanton-fs\\users /s /e",
+        "C) copy C:\\Users\\inigo\\sharedfiles \\\\stanton-fs\\users /y",
+        "D) move C:\\Users\\inigo\\sharedfiles \\\\stanton-fs\\users /f"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`robocopy` with the `/mir` (mirror) switch replicates the entire directory tree over the network and purges files from the destination that are no longer in the source."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-009",
+      "question": "A technician adds a new secondary hard drive to a Windows PC and needs to initialize it, create a 10 GB primary partition, format it as NTFS, and assign a drive letter strictly from the command line. Which utility should the technician launch?",
+      "options": [
+        "A) diskpart",
+        "B) chkdsk",
+        "C) defrag",
+        "D) sfc"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`diskpart` is the Windows command-line disk partitioning utility used to select disks, create/delete/extend partitions, format volumes, and assign drive letters."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-010",
+      "question": "Within the `diskpart` utility, a technician selects Disk 0 and wants to create a 10 GB primary partition. Which command syntax accomplishes this?",
+      "options": [
+        "A) create partition primary size=10000",
+        "B) create partition primary size=10",
+        "C) format fs=ntfs size=10000",
+        "D) extend size=10000"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In `diskpart`, the `size` parameter is specified in megabytes (MB), so `size=10000` creates an approximately 10 GB partition."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-011",
+      "question": "A technician attempts to run `defrag.exe` from Command Prompt on a fragmented HDD volume, but the utility reports that there is insufficient free space (less than 15%). Which switch forces defragmentation to run anyway?",
+      "options": [
+        "A) defrag -f",
+        "B) defrag /r",
+        "C) defrag /mir",
+        "D) defrag /p"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows `defrag` normally requires at least 15% free space on a volume, but running `defrag -f` forces defragmentation even when free space is low."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-012",
+      "question": "A Windows workstation boots to a 'Missing operating system' error after an unexpected power outage. After verifying the boot priority in UEFI, a technician boots into the Windows Recovery Environment command prompt. Which command should the technician run to locate bad sectors and repair file system errors on the drive?",
+      "options": [
+        "A) chkdsk C: /f /r",
+        "B) gpupdate /force",
+        "C) ipconfig /flushdns",
+        "D) netstat -a"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`chkdsk /f` fixes logical file system errors on the disk, while `/r` locates physical bad sectors and recovers readable information."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-013",
+      "question": "A user reports that built-in Windows applications crash frequently and suspects core operating system DLL files have become corrupted or overwritten. Which command scans all protected Windows system files and automatically replaces corrupted versions?",
+      "options": [
+        "A) sfc /scannow",
+        "B) sfc /verifyonly",
+        "C) chkdsk /r",
+        "D) diskpart /clean"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "System File Checker (`sfc /scannow`) immediately scans all protected system files and replaces corrupted or missing files with cached good copies, logging results to `CBS.log`."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-014",
+      "question": "A technician runs `sfc /scannow` on a Windows workstation and wants to inspect the detailed results of which files were checked or repaired. Where is the generated log file located?",
+      "options": [
+        "A) %systemroot%\\Logs\\CBS\\CBS.log",
+        "B) C:\\Program Files\\WindowsApps\\sfc.log",
+        "C) %userprofile%\\AppData\\Local\\Temp\\chkdsk.log",
+        "D) C:\\Windows\\System32\\drivers\\etc\\hosts"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "System File Checker records detailed scan and repair operations in `CBS.log`, stored inside `%systemroot%\\Logs\\CBS`."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-015",
+      "question": "A help desk agent needs to quickly verify the exact Windows edition (e.g., Pro vs. Home), feature version (e.g., 21H1), and OS build number via a graphical dialog launched from the Run prompt or Command Prompt. Which command should the agent type?",
+      "options": [
+        "A) winver",
+        "B) ver",
+        "C) hostname",
+        "D) whoami"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`winver` opens the 'About Windows' graphical window showing the Windows edition, version, OS build number, and licensing information."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-016",
+      "question": "A technician working inside a PowerShell console needs to check the installed PowerShell engine version, PSEdition, and build version. Which command or variable displays this table?",
+      "options": [
+        "A) $psversiontable",
+        "B) ver",
+        "C) winver",
+        "D) gpresult /r"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In PowerShell, typing `$psversiontable` outputs a table listing `PSVersion`, `PSEdition`, `BuildVersion`, and compatible versions."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-017",
+      "question": "An Active Directory administrator needs to verify which Group Policy Objects (GPOs) are currently applied to a remote workstation named `PIXEL-DC02` from an administrative Command Prompt. Which command should be executed?",
+      "options": [
+        "A) gpresult /s PIXEL-DC02 /r",
+        "B) gpupdate /s PIXEL-DC02 /force",
+        "C) secpol.msc /remote PIXEL-DC02",
+        "D) net view PIXEL-DC02 /gpo"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`gpresult /s [computer_name] /r` queries and displays the Resultant Set of Policy (RSoP) summary data for a remote computer."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-018",
+      "question": "An administrator modifies a password policy in the Local Group Policy Editor (`gpedit.msc`) and wants the changes to take effect immediately without logging off or rebooting the workstation. Which command should be run?",
+      "options": [
+        "A) gpupdate /force",
+        "B) gpresult /r",
+        "C) sfc /scannow",
+        "D) net start policy"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`gpupdate /force` immediately reapplies all local and domain Group Policy settings without requiring a user logoff or system restart."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-019",
+      "question": "A technician needs to power off a Windows workstation immediately from Command Prompt with zero timeout delay and without warning dialogs. Which command accomplishes this?",
+      "options": [
+        "A) shutdown /p",
+        "B) shutdown /s",
+        "C) shutdown -c",
+        "D) shutdown -H"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "On Windows, `shutdown /s` initiates a shutdown after a default delay, whereas `shutdown /p` turns off the local computer immediately with no time-out or warning."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-020",
+      "question": "A user can ping local LAN servers by IP address and can ping `8.8.8.8`, but web browsers fail to load any websites with a 'DNS_PROBE_FINISHED_NXDOMAIN' error. Which command should a technician run first as a quick fix to clear stale local name resolution entries?",
+      "options": [
+        "A) ipconfig /flushdns",
+        "B) ipconfig /release",
+        "C) arp -a",
+        "D) netstat -n"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`ipconfig /flushdns` purges the local DNS resolver cache, removing corrupted or outdated DNS records."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-021",
+      "question": "A technician inspects the output of `ipconfig /all` on a workstation that has no Internet access and observes an IPv4 address of `169.254.105.12`, a subnet mask of `255.255.0.0`, and a blank Default Gateway. Which network service has failed?",
+      "options": [
+        "A) DHCP",
+        "B) DNS",
+        "C) ARP",
+        "D) SMB"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "An address in the `169.254.0.0/16` range is an Automatic Private IP Addressing (APIPA) address, assigned automatically by Windows when it cannot reach a DHCP server."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-022",
+      "question": "A workstation was recently moved to a new VLAN and still holds an IP lease from the old subnet. Which sequence of commands should the technician run to discard the old IP configuration and request a fresh lease from the DHCP server?",
+      "options": [
+        "A) ipconfig /release followed by ipconfig /renew",
+        "B) ipconfig /flushdns followed by ping loopback",
+        "C) arp -d followed by netstat -a",
+        "D) nslookup followed by tracert -d"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`ipconfig /release` relinquishes the current DHCP lease, and `ipconfig /renew` broadcasts a request to obtain a new valid IP configuration from the DHCP server."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-023",
+      "question": "Which command-line switches allow a technician to display a workstation's physical MAC address and configured DNS server IP addresses? (Select TWO)",
+      "options": [
+        "A) ipconfig /all",
+        "B) getmac",
+        "C) ipconfig",
+        "D) ping -a",
+        "E) hostname"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "While basic `ipconfig` only shows IP, subnet mask, and default gateway, `ipconfig /all` displays full adapter details including physical (MAC) addresses, DHCP status, and DNS servers, and `getmac` specifically retrieves MAC addresses."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-024",
+      "question": "A technician wants to verify whether the TCP/IP protocol stack is functioning locally on an un-networked Windows PC using IPv4. Which command tests the IPv4 loopback address?",
+      "options": [
+        "A) ping 127.0.0.1",
+        "B) ping ::1",
+        "C) ping 169.254.0.1",
+        "D) ping 255.255.255.0"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`127.0.0.1` is the standard IPv4 loopback address (`::1` is IPv6), which tests the local TCP/IP stack without requiring physical network connectivity."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-025",
+      "question": "A technician runs `ping loopback` on a Windows 10 PC and notices it defaults to pinging `::1`. Which switch forces the `ping` command to test the IPv4 loopback address (`127.0.0.1`) instead?",
+      "options": [
+        "A) ping -4 loopback",
+        "B) ping -a loopback",
+        "C) ping -t loopback",
+        "D) ping -l 4 loopback"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Adding the `-4` switch forces `ping` to resolve and communicate using IPv4 (`127.0.0.1`), whereas `-6` forces IPv6 (`::1`)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-026",
+      "question": "A network technician suspects a patch cable is intermittently dropping packets when moved. Which `ping` command sends continuous ICMP echo requests until manually stopped with Ctrl+C?",
+      "options": [
+        "A) ping -t 192.168.0.1",
+        "B) ping -n 192.168.0.1",
+        "C) ping -a 192.168.0.1",
+        "D) ping -l 192.168.0.1"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "The `-t` switch causes `ping` to run continuously against the target host until interrupted, making it ideal for monitoring intermittent link stability."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-027",
+      "question": "A network engineer wants to establish a monthly performance baseline for a core router at `192.168.0.1` by sending 450 echo requests, each carrying a 1500-byte payload instead of the default 32 bytes. Which command syntax is correct?",
+      "options": [
+        "A) ping -n 450 -l 1500 192.168.0.1",
+        "B) ping -t 450 -a 1500 192.168.0.1",
+        "C) ping -l 450 -n 1500 192.168.0.1",
+        "D) pathping -q 450 -d 1500 192.168.0.1"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In Windows `ping`, `-n` sets the number of echo requests to send (`450`) and `-l` sets the send buffer size in bytes (`1500`)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-028",
+      "question": "A security analyst sees an unfamiliar IP address `138.123.240.163` in firewall logs and wants to perform a reverse lookup to see its associated hostname while testing reachability. Which `ping` switch resolves the IP address to a hostname?",
+      "options": [
+        "A) ping -a 138.123.240.163",
+        "B) ping -d 138.123.240.163",
+        "C) ping -n 138.123.240.163",
+        "D) ping -4 138.123.240.163"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`ping -a` performs reverse name resolution on the target IP address to display its hostname alongside the ping results."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-029",
+      "question": "A technician runs `tracert example.com` to map each router hop between a workstation and a web server, but reverse DNS lookups are slowing down the output. Which switch speeds up `tracert` by skipping hostname resolution?",
+      "options": [
+        "A) tracert -d example.com",
+        "B) tracert -a example.com",
+        "C) tracert -n example.com",
+        "D) tracert -t example.com"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`tracert -d` prevents `tracert` from attempting to resolve intermediate router IP addresses to hostnames, returning hop IP addresses much faster."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-030",
+      "question": "Users at a branch office report that their cloud-based software frequently times out after login, even though `tracert` shows a complete path to the server. Which command-line tool sends multiple packets over several minutes to measure packet loss percentages at each individual hop?",
+      "options": [
+        "A) pathping",
+        "B) netstat",
+        "C) arp",
+        "D) nslookup"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`pathping` combines `tracert` and `ping`, sending 100 packets per hop over a 300-second window to calculate cumulative and per-node packet loss statistics."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-031",
+      "question": "A technician reviews `pathping` results and observes 0% packet loss at Hop 1 (`192.168.1.1`), 22% packet loss in both 'Source to Here' and 'This Node/Link' at Hop 2 (`10.0.0.1`), and 22% cumulative loss at Hops 3 through 5 with 0% node loss. Where is the network degradation occurring?",
+      "options": [
+        "A) At Hop 2 (10.0.0.1), an internal network device before the ISP backbone",
+        "B) At Hop 5, the destination cloud server",
+        "C) At Hop 0, the local workstation's network adapter",
+        "D) At Hop 3, the ISP's external backbone router"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Because Hop 2 introduces 22% 'This Node/Link' loss and that 22% carries cumulatively through all subsequent hops without increasing, the fault lies at Hop 2 (`10.0.0.1`)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-032",
+      "question": "A technician needs to rename a Windows workstation from the command-line environment without opening the Settings GUI. Which statement is true regarding changing the computer's hostname?",
+      "options": [
+        "A) It can be renamed using a PowerShell cmdlet followed by a reboot, whereas `hostname` in CMD only displays the current name.",
+        "B) Typing `hostname NEW-PC` in Command Prompt immediately renames the computer without a restart.",
+        "C) The computer name is permanently burned into the motherboard BIOS and cannot be modified.",
+        "D) Running `ipconfig /rename` updates both the NetBIOS name and DNS suffix."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In Command Prompt, `hostname` only displays the computer's name; renaming via CLI requires PowerShell (e.g., `Rename-Computer`) and a system restart."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-033",
+      "question": "A security technician suspects malware is maintaining active outbound TCP and UDP connections on a workstation and wants to view all active connections and listening ports in numerical IP/port format. Which command should be used?",
+      "options": [
+        "A) netstat -an",
+        "B) arp -a",
+        "C) nslookup -all",
+        "D) net view /all"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`netstat -a` displays all active TCP connections and listening TCP/UDP ports, while `-n` formats addresses and port numbers numerically rather than resolving names."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-034",
+      "question": "A technician needs to manually query a DNS server to verify the IPv4 and IPv6 A/AAAA records for `example.com`. Which Windows command is designed for this purpose?",
+      "options": [
+        "A) nslookup example.com",
+        "B) arp -a example.com",
+        "C) net use example.com",
+        "D) pathping example.com"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`nslookup` (Name Server Lookup) queries DNS servers directly to retrieve domain name resolution records (the Windows counterpart to Linux `dig`)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-035",
+      "question": "A technician needs to map a network drive letter `J:` to a shared folder named `data1` hosted on a server named `Jupiter-Server` from Command Prompt. Which syntax is correct?",
+      "options": [
+        "A) net use J: \\\\Jupiter-Server\\data1",
+        "B) net share J: \\Jupiter-Server\\data1",
+        "C) net view J:\\\\Jupiter-Server\\data1",
+        "D) robocopy J: \\\\Jupiter-Server\\data1"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`net use [drive:] \\\\[computername]\\[sharename]` maps a local drive letter to a remote network share using Universal Naming Convention (UNC) syntax."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-036",
+      "question": "A local administrator needs to create a new local user account named `clark.kent` and ensure the account is enabled from an elevated Command Prompt. Which commands accomplish this? (Select TWO)",
+      "options": [
+        "A) net user /add clark.kent",
+        "B) net user clark.kent /active:yes",
+        "C) net group /add clark.kent",
+        "D) whoami /add clark.kent",
+        "E) net use clark.kent /enable"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "`net user /add [username]` creates a local user account, and `net user [username] /active:yes` activates/enables the account."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-037",
+      "question": "Which `net` subcommands are used to start and stop Windows background services directly from Command Prompt? (Select TWO)",
+      "options": [
+        "A) net start",
+        "B) net stop",
+        "C) net view",
+        "D) net share",
+        "E) net user"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "`net start [service]` and `net stop [service]` allow administrators to control Windows services from the command line."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-038",
+      "question": "A network technician wants to inspect the local system's cache of resolved IP-to-MAC address mappings for devices it has recently communicated with on the LAN. Which command displays this table?",
+      "options": [
+        "A) arp -a",
+        "B) netstat -r",
+        "C) nslookup -a",
+        "D) ipconfig /flushdns"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`arp -a` displays the Address Resolution Protocol (ARP) cache table containing IP addresses and their corresponding physical MAC addresses."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-039",
+      "question": "A technician gets an 'Access is Denied' error while attempting to modify a protected folder from Command Prompt and wants to verify which user account is currently active and which security groups that account belongs to. Which commands should be run? (Select TWO)",
+      "options": [
+        "A) whoami",
+        "B) whoami /groups",
+        "C) net view",
+        "D) hostname",
+        "E) ver"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "`whoami` outputs the current domain/computer and username (e.g., `DOOF-OFFICE\\Guest`), while `whoami /groups` lists all security group memberships to help diagnose permission issues."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-040",
+      "question": "A technician runs `whoami` and sees `DOOF-OFFICE\\Admin`, confirming they are logged into an administrator account, yet running `sfc /scannow` still fails with an elevation error. What is the most likely reason?",
+      "options": [
+        "A) The technician opened a standard Command Prompt session instead of selecting 'Run as administrator'.",
+        "B) The `Admin` account must first be added to the local Guest group.",
+        "C) `sfc /scannow` can only be executed from PowerShell ISE.",
+        "D) Group Policy has disabled TCP/IP loopback communication."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Due to User Account Control (UAC), even when logged in as an administrator, processes run with standard privileges unless explicitly launched via 'Run as administrator'."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-041",
+      "question": "A technician wants to launch `ipconfig` from the Windows Run dialog (`Win+R`) and ensure the Command Prompt window stays open after displaying the output instead of closing immediately. Which syntax should be used?",
+      "options": [
+        "A) cmd /k ipconfig",
+        "B) cmd /c ipconfig",
+        "C) powershell /exit ipconfig",
+        "D) start /wait ipconfig"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Running `cmd /k [command]` executes the specified command and keeps (`/k`) the Command Prompt window open afterward."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-042",
+      "question": "While troubleshooting an unreachable web server, a technician sees an asterisk (`*`) in the second latency column of hop 5 in `tracert` output, followed by normal millisecond responses at hops 6 and 7. What does the asterisk indicate?",
+      "options": [
+        "A) One of the three ICMP probes timed out or was rate-limited at that router hop.",
+        "B) The destination web server has blocked all DNS traffic.",
+        "C) The local computer's NIC has reverted to an APIPA address.",
+        "D) The route exceeded the maximum 30-hop limit and terminated."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`tracert` sends three probes per hop; an asterisk (`*`) indicates that a specific probe timed out waiting for a reply from that router."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-043",
+      "question": "A technician needs to view the list of available parameters and usage syntax for `robocopy` directly inside Command Prompt. Which command displays the built-in help documentation?",
+      "options": [
+        "A) robocopy /?",
+        "B) man robocopy",
+        "C) robocopy --info",
+        "D) help -r robocopy"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In Windows Command Prompt, appending `/?` to a command (such as `robocopy /?` or `xcopy /?`) displays its syntax and available switches."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-044",
+      "question": "A technician is writing a Windows batch script (`change.bat`) to create a folder and populate two text files, and wants to add descriptive comments that will be ignored during execution. Which keyword starts a comment line in a Windows batch file?",
+      "options": [
+        "A) REM",
+        "B) echo",
+        "C) md",
+        "D) grep"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In Windows `.bat` batch scripts, `REM` (Remark) denotes a comment line that is ignored by the command interpreter."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-045",
+      "question": "A user can send and receive email normally and confirms they have proper NTFS/share permissions for a file server, yet they cannot connect to a mapped network share. Which command should the technician use first to inspect and troubleshoot the mapped drive connection?",
+      "options": [
+        "A) net use",
+        "B) sfc /scannow",
+        "C) chkdsk /f",
+        "D) defrag"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Since general network connectivity and permissions are already verified, running `net use` checks the status of mapped network drives and lets the technician disconnect or remap the share."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-046",
+      "question": "In `diskpart`, a technician selects Disk 0 and Volume 0, and wants to expand the volume to consume all contiguous unallocated space immediately following it on the same disk. Which command should be executed?",
+      "options": [
+        "A) extend",
+        "B) clean",
+        "C) active",
+        "D) list partition"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "After selecting the target volume in `diskpart`, typing `extend` (without a `size=` parameter) expands the volume into all contiguous unallocated space on the disk."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-047",
+      "question": "Which command-line tool opens the Microsoft Management Console snap-in used to view and configure password policies, account lockout policies, and user rights assignments on a standalone Windows Pro workstation?",
+      "options": [
+        "A) secpol.msc",
+        "B) gpresult /r",
+        "C) diskpart",
+        "D) winver"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`secpol.msc` launches the Local Security Policy editor, which is a subset of the Local Group Policy Editor (`gpedit.msc`)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-048",
+      "question": "A technician runs `ipconfig /all` on a workstation that can communicate with local LAN computers but cannot browse external websites. The technician notices the client's IPv4 address is `192.168.72.10` (subnet mask `255.255.255.0`), while the Default Gateway is listed as `192.168.50.1`. What is causing the issue?",
+      "options": [
+        "A) The Default Gateway is on a different subnet than the client's IP address.",
+        "B) The client has self-assigned an APIPA address.",
+        "C) NetBIOS over TCP/IP is enabled on the adapter.",
+        "D) The local ARP cache needs to be flushed with `ipconfig /flushdns`."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A workstation's Default Gateway must reside on the same local IP subnet as the client computer; otherwise, traffic destined for external networks cannot be routed."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-049",
+      "question": "A technician needs to check the Windows OS version string directly inside a standard Command Prompt console without opening any pop-up GUI windows. Which command should be run?",
+      "options": [
+        "A) ver",
+        "B) winver",
+        "C) hostname",
+        "D) pathping"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Typing `ver` in Command Prompt prints the Windows version and build number directly inside the console text output."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.5 Microsoft Command Line Tools",
+      "id": "1202-1-2-A-COMMAND-LINE-050",
+      "question": "A technician is troubleshooting a Windows workstation that has lost all connectivity to local printers, shared drives, and the Internet. Which command should the technician run to verify basic Layer 3 IP connectivity to the local loopback, default gateway, and remote hosts?",
+      "options": [
+        "A) ping",
+        "B) netstat",
+        "C) net use",
+        "D) nslookup"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "`ping` is the foundational connectivity testing tool used to test the local TCP/IP stack (`127.0.0.1`), default gateway, local servers, and external IP addresses."
+    }
+  ]
+}

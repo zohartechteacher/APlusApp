@@ -1,0 +1,913 @@
+{
+  "questions": [
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-001",
+      "question": "Which component of an operating system is loaded first during boot, runs in privileged mode, and directly manages CPU, memory, and device driver interactions?",
+      "options": [
+        "A) Shell",
+        "B) Kernel",
+        "C) Hypervisor",
+        "D) File allocation table"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "The kernel is the core of an operating system that runs in privileged mode, is loaded first during startup, and acts as the interface between software applications and physical hardware."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-002",
+      "question": "Which of the following are primary responsibilities of an operating system kernel? (Select THREE)",
+      "options": [
+        "A) Memory management",
+        "B) Process scheduling",
+        "C) Rendering web pages in a browser",
+        "D) System call handling",
+        "E) Compiling high-level user scripts"
+      ],
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "multi_select": true,
+      "explanation": "Core responsibilities of the kernel include memory management, process management/scheduling, device driver frameworks, file system management, and providing a system call interface."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-003",
+      "question": "A technician is troubleshooting an unfamiliar Windows desktop workstation at a client's office. Why can the technician apply a consistent troubleshooting methodology regardless of the specific Windows desktop version installed?",
+      "options": [
+        "A) Windows versions share similar architectures, built-in utilities, and command-line behavior.",
+        "B) Windows uses a monolithic open-source Linux kernel across all builds.",
+        "C) Windows versions do not rely on device drivers to communicate with hardware.",
+        "D) Windows restricts all administrative tools to cloud-based web consoles."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Different versions of Microsoft Windows are architecturally similar from a user and administrative standpoint, meaning built-in programs and command-line utilities operate in largely the same way."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-004",
+      "question": "Which workstation operating system is proprietary to Apple hardware, was previously branded as OS X, and integrates natively with iPhone and Apple Watch devices?",
+      "options": [
+        "A) iPadOS",
+        "B) Chrome OS",
+        "C) macOS",
+        "D) Ubuntu"
+      ],
+      "answer": [
+        "C"
+      ],
+      "multi_select": false,
+      "explanation": "macOS (formerly OS X) is Apple's proprietary desktop/laptop OS designed specifically for Macintosh computers and seamless ecosystem integration with iOS/watchOS devices."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-005",
+      "question": "A graphic designer is purchasing internal PCIe expansion cards meant for standard Windows desktop PCs to install inside an Intel-based Apple desktop computer. Why will this approach fail?",
+      "options": [
+        "A) Macintosh computers do not support 64-bit operating systems.",
+        "B) Macintosh computers are not standard PCs and are incompatible with PC add-on hardware.",
+        "C) macOS only recognizes storage devices formatted with FAT32.",
+        "D) Intel-based Macs cannot run proprietary Apple operating systems."
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Even when equipped with Intel processors, Apple Macintosh systems are not PCs and are not compatible with standard PC add-on hardware."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-006",
+      "question": "A security analyst needs a workstation OS specifically packaged for penetration testing and security auditing. Which Linux distribution best fits this requirement?",
+      "options": [
+        "A) Kali",
+        "B) Chrome OS",
+        "C) iPadOS",
+        "D) Windows 11"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Kali Linux is a specialized Linux distribution (distro) designed for cybersecurity, penetration testing, and digital forensics."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-007",
+      "question": "A developer modifies the source code of a Linux distribution and plans to distribute the resulting custom OS to the public. Under the General Public License (GPL), what requirement must the developer follow?",
+      "options": [
+        "A) Pay a per-seat royalty fee to Linus Torvalds.",
+        "B) Distribute the derived work under the same GPL license terms.",
+        "C) Convert the operating system into a closed-source commercial product.",
+        "D) Restrict installation exclusively to enterprise mainframe hardware."
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Linux is licensed under the General Public License (GPL), which mandates that any derived works distributed to others must also be released under the same license terms."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-008",
+      "question": "A school district wants to deploy lightweight laptops where students accomplish almost all tasks inside a web browser while still retaining access to Google Play Store apps. Which OS meets this need?",
+      "options": [
+        "A) Chrome OS",
+        "B) macOS",
+        "C) Red Hat Enterprise Linux",
+        "D) iOS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Chrome OS is designed by Google primarily around the Chrome web browser for web-based applications and also supports Android apps via the Google Play Store."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-009",
+      "question": "Which statement accurately describes the licensing and architecture of the Android mobile operating system?",
+      "options": [
+        "A) It is a closed-source OS maintained exclusively by Apple Inc.",
+        "B) It is an open-source OS based on the Linux kernel and maintained by AOSP.",
+        "C) It prohibits hardware manufacturers from creating customized user interfaces.",
+        "D) It requires an Apple Developer SDK license to compile installation packages."
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Android is an open-source mobile OS built on the Linux kernel, developed by the Open Handset Alliance, and maintained through the Android Open Source Project (AOSP)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-010",
+      "question": "A mobile software engineer is packaging an application for installation on Android smartphones. Which file format is used to distribute and install this software?",
+      "options": [
+        "A) .dmg",
+        "B) .apk",
+        "C) .exe",
+        "D) .ipa"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Android applications are packaged and distributed using the Android Application Package (APK) format."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-011",
+      "question": "A user wants to check the current OS version running on an Android smartphone. Which navigation path should the user follow?",
+      "options": [
+        "A) Settings > General > About",
+        "B) Home > Settings > About",
+        "C) Control Panel > System > Version",
+        "D) Finder > Utilities > System Information"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "On Android devices, the OS version and build details are located under Home > Settings > About (or About phone)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-012",
+      "question": "Which of the following characteristics accurately describe Apple's iOS? (Select TWO)",
+      "options": [
+        "A) It is closed-source, vendor-specific software.",
+        "B) It can be freely modified and redistributed by third-party phone vendors.",
+        "C) Developers build apps for it using the iOS Software Developer Kit (SDK).",
+        "D) It is built directly on the open-source Linux kernel.",
+        "E) It is the primary workstation OS used on MacBook Pro laptops."
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "multi_select": true,
+      "explanation": "iOS is closed-source software restricted exclusively to Apple hardware, and developers create applications using the official iOS SDK."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-013",
+      "question": "A help desk technician asks an iPhone user to read back their current iOS version number over the phone. Where should the technician instruct the user to look?",
+      "options": [
+        "A) Settings > General > About",
+        "B) Settings > System > Developer options",
+        "C) App Store > Account > Purchases",
+        "D) Settings > Privacy & Security > Analytics"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "On iOS and iPadOS devices, the software version is viewed by navigating to Settings > General > About."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-014",
+      "question": "Starting with version 13, Apple introduced a dedicated tablet operating system derived from iOS. Which feature specifically differentiates this OS for tablet workflows?",
+      "options": [
+        "A) Native support for running Windows .exe files without virtualization",
+        "B) Ability to act as a secondary display and drawing tablet for a Mac",
+        "C) Full open-source access to the underlying Darwin kernel",
+        "D) Default formatting of internal flash storage using NTFS"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "iPadOS (introduced with version 13) optimizes screen real estate for tablets and enables using an iPad as a secondary monitor or drawing tablet connected to a Mac."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-015",
+      "question": "In open-source software terminology, what does the distinction 'libre, not gratis' indicate?",
+      "options": [
+        "A) The software is free of charge to download, but its source code is locked.",
+        "B) The software grants freedom to view, modify, and distribute source code, regardless of cost.",
+        "C) The software is strictly a 30-day free trial that converts to a paid license.",
+        "D) The software can only be installed on government or educational hardware."
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Open-source software emphasizes liberty ('libre')—the freedom to inspect, modify, and share source code—rather than merely being zero-cost ('gratis')."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-016",
+      "question": "A technician is deploying a new Windows workstation and needs a file system for the C: drive that supports file-level encryption (EFS), granular permissions, and large volume sizes. Which file system should be selected?",
+      "options": [
+        "A) FAT32",
+        "B) NTFS",
+        "C) exFAT",
+        "D) ext4"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "NTFS (NT File System) is the standard Windows system partition file system, offering security permissions, stability, backup integration, and Encrypting File System (EFS) support."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-017",
+      "question": "A storage administrator installs a 4 TB hard drive in an older Windows system using an MBR partition table and formats it with NTFS, but the OS only recognizes 2 TB. What is the cause of this limitation?",
+      "options": [
+        "A) NTFS has a hard architectural maximum partition size of 2 TB.",
+        "B) Older Master Boot Record (MBR) partition tables limit individual volumes to 2 TB.",
+        "C) NTFS requires exFAT to address partitions larger than 32 GB.",
+        "D) The drive was formatted using a Quick Format instead of a Full Format."
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "While NTFS supports partitions up to 16 TB or 256 TB, older MBR-based partition tables impose a 2 TB limit per basic volume."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-018",
+      "question": "In a File Allocation Table (FAT) file system, what is the smallest unit of storage space that can be allocated to hold a file?",
+      "options": [
+        "A) Sector",
+        "B) Cluster",
+        "C) Inode",
+        "D) Block clone"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "FAT divides storage space into clusters, which represent the smallest unit of disk space that can be allocated to a file, and uses an index table to track cluster chains."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-019",
+      "question": "A video editor needs to format a 128 GB USB flash drive to transfer single 25 GB raw video files between a Windows PC and a macOS laptop without partition size restrictions. Which file system is best suited for this task?",
+      "options": [
+        "A) FAT32",
+        "B) exFAT",
+        "C) ext3",
+        "D) ReFS"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "exFAT (FAT64) is specifically designed for removable flash media, supporting partitions well beyond 32 GB and massive individual file sizes across platforms."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-020",
+      "question": "An enterprise storage engineer is configuring a dedicated high-capacity data volume on Windows Server that requires automatic corruption detection, self-healing, and near-instantaneous file duplication via block cloning. Which file system should be used?",
+      "options": [
+        "A) ReFS",
+        "B) FAT32",
+        "C) exFAT",
+        "D) HFS+"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Resilient File System (ReFS) is Microsoft's modern enterprise file system featuring automatic integrity checking/self-healing, massive scalability, and block cloning for instant file copies."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-021",
+      "question": "Which of the following are limitations of Microsoft's Resilient File System (ReFS) compared to NTFS? (Select TWO)",
+      "options": [
+        "A) It cannot be used as the primary bootable C: drive for Windows.",
+        "B) It does not support built-in file compression to save disk space.",
+        "C) It limits individual file sizes to a maximum of 4 GB.",
+        "D) It lacks any mechanism to detect silent data corruption.",
+        "E) It cannot scale beyond 32 GB partitions."
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Despite its resilience and scalability, ReFS cannot be used as the primary Windows boot volume (C:) and does not support NTFS file-level compression."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-022",
+      "question": "A technician formats a 2 TB mechanical hard disk drive using the Full Format option in Windows Disk Management. How does a Full Format differ from a Quick Format?",
+      "options": [
+        "A) It only deletes the file system index table without touching data sectors.",
+        "B) It writes zeros across the entire partition and scans the drive for bad sectors.",
+        "C) It converts an MBR partition table automatically into GPT.",
+        "D) It enables Encrypting File System (EFS) on all existing user folders."
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "A Quick Format simply removes access to files by clearing the file table, whereas a Full Format overwrites the entire partition with zeros and scans for bad sectors."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-023",
+      "question": "A technician suspects a secondary NTFS data drive (D:) has physical bad sectors and wants to check its integrity before deciding whether to reformat it. Which Windows command should the technician run?",
+      "options": [
+        "A) df -T",
+        "B) chkdsk /r",
+        "C) lsblk",
+        "D) diskutil list"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Running `chkdsk /r` on Windows locates bad sectors on the volume and recovers readable information."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-024",
+      "question": "Which Linux file system is the standard default for most modern Linux installations and supports volume sizes up to 1 exabyte (EB)?",
+      "options": [
+        "A) ext4",
+        "B) APFS",
+        "C) NTFS",
+        "D) ReFS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "ext4 (Fourth Extended File System) is the most common native Linux file system and supports volumes up to 1 EB."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-025",
+      "question": "A Linux administrator wants to allow client workstations on a local network to mount and access shared directories over the network seamlessly. Which distributed file system protocol is built for this purpose?",
+      "options": [
+        "A) NFS",
+        "B) exFAT",
+        "C) APFS",
+        "D) FAT32"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "NFS (Network File System) is a distributed file system protocol that enables client computers to access files over a network as if they were local."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-026",
+      "question": "A technician is reviewing the storage layout on a Linux workstation and wants to display mounted filesystems along with their specific filesystem types (such as ext4 or vfat). Which command should be executed?",
+      "options": [
+        "A) df -T",
+        "B) chkdsk /f",
+        "C) ipconfig /all",
+        "D) format /q"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In Linux, `df -T` reports disk space usage alongside the file system type (`-T`) for each mounted partition."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-027",
+      "question": "While examining a Linux workstation's device directory, a technician sees the path `/dev/sdb2`. What does this device identifier represent?",
+      "options": [
+        "A) The first partition on the first SATA/SCSI drive",
+        "B) The second partition on the second SATA/SCSI drive",
+        "C) A virtual RAM disk mounted in `/dev/shm`",
+        "D) A network share mounted via NFS"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Linux labels physical disks alphabetically (`sda` for first drive, `sdb` for second drive) and appends the partition number (`2` for the second partition)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-028",
+      "question": "A Linux technician runs `lsblk` and observes a partition labeled `[SWAP]` on `/dev/sda5`. What is the equivalent feature in Microsoft Windows?",
+      "options": [
+        "A) The Windows Registry",
+        "B) The Windows paging file",
+        "C) The Master Boot Record",
+        "D) Volume Shadow Copy"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "A Linux SWAP partition provides virtual memory overflow space on disk, functioning just like the Windows paging file (`pagefile.sys`)."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-029",
+      "question": "Which file system is currently used by modern versions of macOS, replacing the legacy Hierarchical File System Plus (HFS+)?",
+      "options": [
+        "A) APFS",
+        "B) ext4",
+        "C) ReFS",
+        "D) exFAT"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Apple File System (APFS) is the modern default file system for macOS, replacing the older HFS+ file system."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-030",
+      "question": "A macOS support specialist opens Terminal to view internal storage containers, physical stores, and synthesized APFS volumes. Which command should the specialist run?",
+      "options": [
+        "A) diskutil list",
+        "B) lsblk -f",
+        "C) diskpart",
+        "D) fdisk -l"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "In macOS Terminal, `diskutil list` displays physical disks, GUID partition schemes, and synthesized APFS containers and volumes."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-031",
+      "question": "Where does macOS store virtual memory swap files on the local file system?",
+      "options": [
+        "A) /private/var/vm",
+        "B) /dev/sda5",
+        "C) C:\\pagefile.sys",
+        "D) /etc/fstab"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "macOS dynamically creates and manages virtual memory swap files inside the `/private/var/vm` directory."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-032",
+      "question": "What is the primary security risk to an organization that continues operating workstations running an OS past its vendor-published End-of-Life (EOL) date?",
+      "options": [
+        "A) The operating system automatically erases all local user data at midnight on the EOL date.",
+        "B) The vendor stops releasing security patches and bug fixes, leaving newly discovered vulnerabilities unpatched.",
+        "C) The hardware BIOS immediately locks the CPU clock speed to 1 GHz.",
+        "D) Network interface cards disable TCP/IPv4 support after EOL."
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "Once an OS reaches End-of-Life (EOL) or end-of-support, the manufacturer discontinues updates and security patches, exposing the system to unmitigated exploits."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-033",
+      "question": "An IT manager is budgeting software refresh cycles for an internal business application whose vendor has not published a formal End-of-Life (EOL) schedule. What typical software lifespan should the manager assume for planning?",
+      "options": [
+        "A) 6 to 12 months",
+        "B) 3 to 5 years",
+        "C) 10 to 15 years",
+        "D) 20 years"
+      ],
+      "answer": [
+        "B"
+      ],
+      "multi_select": false,
+      "explanation": "A typical software lifecycle is three to five years; if no specific EOL date is published, IT organizations should plan upgrades within that 3–5 year window."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-034",
+      "question": "A technician is evaluating a fleet of older desktop computers for an in-place upgrade to Windows 11. Which minimum processor specification is required for Windows 11 compatibility?",
+      "options": [
+        "A) 1 GHz or faster with 2 or more cores on a compatible 64-bit processor",
+        "B) 800 MHz single-core 32-bit x86 processor",
+        "C) Any ARMv6 processor with at least 512 MB of cache",
+        "D) Dual-socket Xeon server CPU with 16 or more physical cores"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Windows 11 requires a compatible 64-bit processor running at 1 GHz or faster with at least 2 cores, preventing upgrades on older 32-bit or single-core hardware."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-035",
+      "question": "A company upgrades all employee laptops to a new operating system version and discovers that existing USB barcode scanners and docking stations no longer function, requiring new hardware purchases. Which lifecycle concept does this illustrate?",
+      "options": [
+        "A) Hidden costs of OS updates",
+        "B) Block cloning overhead",
+        "C) Open-source GPL inheritance",
+        "D) MBR partition exhaustion"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "OS upgrades often introduce hidden costs, such as needing to replace legacy peripherals, accessories, or incompatible software licenses."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-036",
+      "question": "Why do many enterprise IT departments standardize on a single operating system vendor ('single-shop house') across their workstations?",
+      "options": [
+        "A) To eliminate cross-platform application, file-sharing, and authentication compatibility issues",
+        "B) Because TCP/IP networking cannot route packets between Windows and Linux hosts",
+        "C) Because single-vendor networks do not require firewalls or endpoint antivirus",
+        "D) To bypass vendor End-of-Life (EOL) support deadlines indefinitely"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Introducing multiple OS platforms increases complexity around cross-platform apps, file sharing, domain authentication, and security management."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-037",
+      "question": "A network administrator manages a mixed environment containing Windows Server domain controllers, Linux workstations, and legacy Android tablets. Which compatibility challenges should the administrator anticipate? (Select TWO)",
+      "options": [
+        "A) Authenticating Linux workstations against a Microsoft Active Directory domain",
+        "B) Connecting older Android OS versions to updated Windows domain infrastructure",
+        "C) Converting APFS system partitions into FAT32 over Wi-Fi",
+        "D) Running macOS Big Sur natively on Android smartphones",
+        "E) Formatting NTFS volumes using the Linux `df -T` utility"
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "multi_select": true,
+      "explanation": "Cross-platform environments frequently face challenges with cross-OS authentication (e.g., Linux joining a Windows domain) and legacy mobile OS versions interacting with newer domain controllers."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-038",
+      "question": "A student wants to install a full desktop operating system on a refurbished PC without paying licensing fees or facing trial expiration timers. Which OS should the student choose?",
+      "options": [
+        "A) Ubuntu",
+        "B) Windows 11 Pro",
+        "C) macOS",
+        "D) iPadOS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Ubuntu is a free, open-source Linux distribution that can be downloaded and used permanently without license fees or evaluation period restrictions."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-039",
+      "question": "A company owns a fleet of Apple iPads manufactured in 2022. Which operating system is installed on these devices?",
+      "options": [
+        "A) iPadOS",
+        "B) iOS",
+        "C) Chrome OS",
+        "D) Android"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "iPads released from 2019 (version 13) onward run iPadOS, whereas older iPads originally ran iOS."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-040",
+      "question": "A technician is deploying a legacy 32-bit x86 inventory application onto a modern 64-bit Windows 11 workstation. What will occur when the technician installs and runs the program?",
+      "options": [
+        "A) The application will run normally because 64-bit Windows supports both 32-bit and 64-bit apps.",
+        "B) The installation will fail because 64-bit operating systems can only execute 64-bit code.",
+        "C) The workstation must be reformatted with FAT32 before running 32-bit software.",
+        "D) The application will automatically recompile itself into an Android APK."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "64-bit versions of Windows include backward compatibility (WOW64) that allows them to run 32-bit applications alongside native 64-bit applications."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-041",
+      "question": "What is the maximum amount of RAM that a 32-bit CPU and 32-bit operating system architecture can theoretically address?",
+      "options": [
+        "A) 4 GB",
+        "B) 32 GB",
+        "C) 256 GB",
+        "D) 16 TB"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A 32-bit memory address space ($2^{32}$ bytes) is limited to a maximum of 4 GB of RAM, whereas 64-bit architectures support vastly larger memory capacities."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-042",
+      "question": "Which programming languages are operating system kernels typically written in to achieve direct hardware access and high performance?",
+      "options": [
+        "A) C and assembly language",
+        "B) HTML and CSS",
+        "C) SQL and JSON",
+        "D) PHP and PowerShell"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Operating system kernels are low-level software components written primarily in C and assembly language to interact directly with CPU registers and hardware."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-043",
+      "question": "When an operating system shuts down normally, in what order is the kernel unloaded relative to user-level applications and services?",
+      "options": [
+        "A) The kernel is the last piece of software unloaded from memory.",
+        "B) The kernel is unloaded first before closing user applications.",
+        "C) The kernel remains permanently stored in CPU L1 cache while powered off.",
+        "D) The kernel is converted into a swap file before applications close."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Just as the kernel is the first piece of software loaded during boot, it is the very last piece of software unloaded from memory during shutdown."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-044",
+      "question": "Which operating system was created by combining concepts from mainframe UNIX with a kernel written by Linus Torvalds, and is widely used across servers, PCs, and IoT devices?",
+      "options": [
+        "A) Linux",
+        "B) macOS",
+        "C) Windows NT",
+        "D) iPadOS"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Linux derives its name from UNIX and its creator Linus Torvalds, powering everything from embedded IoT devices and smartphones to desktops and enterprise servers."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-045",
+      "question": "A user wants to run Linux, Android, and Windows applications on a single lightweight portable computer primarily designed around web apps. Which OS supports this ecosystem?",
+      "options": [
+        "A) Chrome OS",
+        "B) iOS",
+        "C) Windows 10 S Mode",
+        "D) FreeBSD"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Modern Chrome OS devices primarily run web applications in Chrome while also supporting Android apps (via Google Play), Linux containers, and select Windows app solutions."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-046",
+      "question": "A technician formats a 16 GB USB thumb drive using FAT32 so it can be read by an older car stereo. Why is FAT32 a suitable choice here?",
+      "options": [
+        "A) The drive is under the 32 GB partition limit and requires broad legacy compatibility.",
+        "B) FAT32 provides built-in EFS file encryption for removable media.",
+        "C) FAT32 supports individual video files larger than 16 GB.",
+        "D) FAT32 uses ReFS block cloning for faster audio playback."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "FAT32 works well for drives 32 GB or smaller when broad compatibility with legacy devices and older operating systems is needed."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-047",
+      "question": "Which Windows file system is also referred to as FAT64 and supports a theoretical maximum volume size of 64 zettabytes (ZB)?",
+      "options": [
+        "A) exFAT",
+        "B) NTFS",
+        "C) FAT32",
+        "D) ext3"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "exFAT (Extended File Allocation Table), also known as FAT64, supports a recommended partition size of 512 TB and a theoretical limit of 64 ZB."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-048",
+      "question": "A technician needs to prepare a brand-new internal mechanical hard drive for archival storage and wants to verify that there are no physical bad sectors before putting it into production. Which formatting method should be used?",
+      "options": [
+        "A) Full format",
+        "B) Quick format",
+        "C) Block clone",
+        "D) Swap allocation"
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "A Full Format should be used on a brand-new drive or when drive integrity is a concern because it writes zeros to every sector and scans for bad sectors."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-049",
+      "question": "Why should technicians avoid repeatedly running a Full Format on older magnetic hard disk drives unless integrity verification is necessary?",
+      "options": [
+        "A) Writing zeros across the entire platter puts heavy stress on the drive and can reduce its lifespan.",
+        "B) Full formatting permanently converts NTFS partitions into read-only ISO images.",
+        "C) Full formatting deletes the motherboard's UEFI firmware settings.",
+        "D) Full formatting disables SMART monitoring on SATA controllers."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "Because a Full Format writes to every single sector across the entire disk, it places substantial mechanical and read/write stress on magnetic hard drives, potentially shortening their lifespan."
+    },
+    {
+      "exam": "220-1202",
+      "domain": "Operating Systems",
+      "objective": "1.1 Explain common operating system (OS) types and their purposes",
+      "id": "1202-COMMONOS-050",
+      "question": "Which statement accurately compares the kernel and architecture of macOS to Linux?",
+      "options": [
+        "A) Both are Unix-based or Unix-like operating systems, though macOS is closed-source and Linux is open-source.",
+        "B) macOS is built on the Windows NT kernel, while Linux is built on MS-DOS.",
+        "C) Both operating systems are strictly closed-source and require Apple hardware.",
+        "D) Neither operating system supports command-line terminal utilities."
+      ],
+      "answer": [
+        "A"
+      ],
+      "multi_select": false,
+      "explanation": "macOS is a proprietary, closed-source Unix-based OS (using APFS), whereas Linux is an open-source Unix-like OS (commonly using ext4)."
+    }
+  ]
+}
